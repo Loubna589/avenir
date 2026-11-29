@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "Achil.": [
@@ -74,15 +74,9 @@
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
    },
    {
-    "titre": "Kuchnia japońska na fali. Ajinomoto wprowadza nową linię dań i zmienia design opakowań",
-    "source": "DlaHandlu.pl",
-    "date": "2026-11-26",
-    "url": "https://www.dlahandlu.pl/nowe-produkty/kuchnia-japonska-na-fali-ajinomoto-wprowadza-nowa-linie-dan-i-zmienia-design-opakowan,178562.html"
-   },
-   {
     "titre": "2802 - Ajinomoto Co., Inc.",
     "source": "Investing",
-    "date": "2026-11-19",
+    "date": "2026-11-25",
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
    },
    {
@@ -90,6 +84,12 @@
     "source": "Zonebourse",
     "date": "2026-11-09",
     "url": "https://ch.zonebourse.com/actualite-bourse/ajinomoto-co-inc-revise-ses-previsions-da-acompte-sur-dividende-pour-la-exercice-se-terminant-l-ce785fd3d18cf724"
+   },
+   {
+    "titre": "Test Ajinomoto : 292 produits Imo Mochi et Oyaki gratuits",
+    "source": "echantillonsclub",
+    "date": "2026-11-05",
+    "url": "https://www.echantillonsclub.com/222683-test-ajinomoto-produits-imo-mochi-oyaki-gratuits.html"
    }
   ],
   "Bureau des Talents": [
@@ -153,14 +153,44 @@
     "url": "https://presse.bpifrance.fr/fizimed-leve-4meur-aupres-du-fonds-patient-autonome-gere-par-bpifrance-uniqa-et-ui-investissement-afin-daccelerer-son-expansion-internationale"
    },
    {
-    "titre": "La femtech Fizimed lève 4 millions d’euros pour déployer ses dispositifs médicaux en Europe et aux États-Unis",
-    "source": "FrenchWeb",
-    "date": "2025-03-13",
-    "url": "https://www.frenchweb.fr/la-femtech-fizimed-leve-4-millions-deuros-pour-deployer-ses-dispositifs-medicaux-en-europe-et-aux-etats-unis/452062"
+    "titre": "Fizimed et Cephalgo récompensées à Strasbourg par le concours Digital InPulse de Huawei",
+    "source": "Maddyness",
+    "date": "2022-11-04",
+    "url": "https://www.maddyness.com/2022/11/04/digital-inpulse-fizimed-cephalgo-lille/"
    }
   ],
-  "Forums Talents Handicap": [],
-  "GALEC Services centraux": [],
+  "Forums Talents Handicap": [
+   {
+    "titre": "ELSAN participe à la 23ème édition du forum en ligne Talents Handicap",
+    "source": "elsan",
+    "date": "2026-10-20",
+    "url": "https://www.elsan.care/fr/nos-actualites/elsan-participe-la-23eme-edition-du-forum-en-ligne-talents-handicap"
+   },
+   {
+    "titre": "Talents Handicap : « N’importe quelle personne avec un handicap peut travailler »",
+    "source": "monaco-tribune",
+    "date": "2025-11-14",
+    "url": "https://www.monaco-tribune.com/2025/11/talents-handicap-nimporte-quelle-personne-avec-un-handicap-peut-travailler/"
+   },
+   {
+    "titre": "SEEPH et forums handicap: des tremplins pour booster sa carrière",
+    "source": "rebondir.fr",
+    "date": "2025-11-05",
+    "url": "https://rebondir.fr/seeph-et-forums-handicap-des-tremplins-pour-booster-sa-carriere/"
+   },
+   {
+    "titre": "Focus sur l'IT pour le 8e forum de l'emploi Talents Handicap",
+    "source": "Le Monde Informatique",
+    "date": "2024-06-06",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-focus-sur-l-it-pour-le-8e-forum-de-l-emploi-talents-handicap-93937.html"
+   },
+   {
+    "titre": "Talents Handicap recrute des milliers de personnes handicapées dans l'IT",
+    "source": "Le Monde Informatique",
+    "date": "2022-06-07",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-talents-handicap-recrute-des-milliers-de-personnes-handicapees-dans-l-it-87017.html"
+   }
+  ],
   "GENOWAY": [
    {
     "titre": "Comptes et résultats Genoway : chiffre d'affaires, résultat net et bilan",
@@ -266,10 +296,10 @@
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
    },
    {
-    "titre": "Horiba ABX Pentra 60C+ User manual",
+    "titre": "Horiba ABX Micros 60 User Manual",
     "source": "archive",
-    "date": "2020-05-19",
-    "url": "https://archive.org/details/manual_Horiba_ABX_Pentra_60C_User_manual"
+    "date": "2020-05-18",
+    "url": "https://archive.org/details/manual_Horiba_ABX_Micros_60_User_Manual"
    },
    {
     "titre": "Hématologie - Automate Yumizen H2500 - Horiba ABX - Information de sécurité",
@@ -290,7 +320,6 @@
     "url": "https://www.usinenouvelle.com/article/horiba-abx-mise-sur-les-reactifs.N19270"
    }
   ],
-  "IDS MEDIA": [],
   "KUEHNE+NAGEL": [
    {
     "titre": "Consensus Kuehne + Nagel International AG",
@@ -299,28 +328,28 @@
     "url": "https://www.zonebourse.com/cours/action/KUEHNE-NAGEL-INTERNATIONA-178766/consensus/"
    },
    {
-    "titre": "KUEHNE & NAGEL INTERNATIONAL AG",
-    "source": "Finanznachrichten",
-    "date": "2026-11-25",
-    "url": "https://www.finanznachrichten.de/nachrichten-aktien/kuehne-nagel-international-ag.htm"
+    "titre": "Actualités Kuehne + Nagel International AG",
+    "source": "Zonebourse",
+    "date": "2026-10-21",
+    "url": "https://www.zonebourse.com/cours/action/KUEHNE-NAGEL-INTERNATIONA-178766/actualite/"
    },
    {
-    "titre": "KUEHNE & NAGEL Aktie: BNP Paribas stuft auf Underperform ab und nennt CHF 200 als Kursziel",
-    "source": "goldesel",
-    "date": "2026-11-24",
-    "url": "https://goldesel.de/aktien/news/kuehne-nagel-aktie-bnp-paribas-stuft-auf-underperform-ab-und-nennt-chf-200-als-kursziel"
+    "titre": "Kühne+Nagel relève une fois de plus ses objectifs annuels",
+    "source": "MSN",
+    "date": "2026-10-21",
+    "url": "https://www.msn.com/fr-ch/finance/g%C3%A9n%C3%A9ral/k%C3%BChne-nagel-rel%C3%A8ve-une-fois-de-plus-ses-objectifs-annuels/ar-AA2fNm02"
    },
    {
-    "titre": "Kühne+Nagel-Aktien geben nach Bericht zu neuen US-Strafzöllen nach",
-    "source": "cash",
-    "date": "2026-11-24",
-    "url": "https://www.cash.ch/news/top-news/kuhnenagel-aktien-geben-nach-bericht-zu-neuen-us-strafzollen-nach-987756"
+    "titre": "Kühne + Nagel: Ex homme le plus riche de Suisse, Klaus-Michael Kühne est décédé - lematin.ch",
+    "source": "Le Matin",
+    "date": "2026-08-24",
+    "url": "https://www.lematin.ch/story/kuehne-nagel-ex-homme-le-plus-riche-de-suisse-klaus-michael-kuehne-est-decede-103621816"
    },
    {
-    "titre": "Kühne+Nagel implementiert FAIR@Link von allivate",
-    "source": "loginfo24",
-    "date": "2026-11-23",
-    "url": "https://loginfo24.com/2026/11/23/kuehnenagel-implementiert-fairlink-von-allivate/"
+    "titre": "Le milliardaire allemand Klaus-Michael Kuehne s'éteint à l'âge de 89 ans",
+    "source": "boursier.com",
+    "date": "2026-08-24",
+    "url": "https://www.boursier.com/actualites/reuters/le-milliardaire-allemand-klaus-michael-kuehne-s-eteint-a-l-age-de-89-ans-424853.html"
    }
   ],
   "LABORATOIRES URGO HEALTHCARE": [
@@ -352,6 +381,12 @@
     "url": "https://www.rhmatin.com/recrutement-talents/interim/recrutement-2026-un-demarrage-en-douceur-selon-manpower-france.html"
    },
    {
+    "titre": "Manpower France, une entreprise qui surfe sur la précarité.",
+    "source": "Bellaciao",
+    "date": "2023-11-06",
+    "url": "https://bellaciao.org/Manpower-France-une-entreprise-qui-surfe-sur-la-precarite"
+   },
+   {
     "titre": "Manpower France lance sa « semaine de l’aéronautique »",
     "source": "aeromorning",
     "date": "2023-06-15",
@@ -362,12 +397,6 @@
     "source": "irblog.prnewswire.com",
     "date": "2022-02-04",
     "url": "https://www.prnewswire.com/fr/communiques-de-presse/manpower-france-fait-confiance-a-kyndryl-pour-l-accompagner-dans-la-transformation-digitale-de-ses-applications-855509860.html"
-   },
-   {
-    "titre": "Manpower France veut monter en puissance dans l’apprentissage",
-    "source": "rhmatin",
-    "date": "2020-07-16",
-    "url": "https://www.rhmatin.com/formation/organisme-formation/manpower-france-veut-monter-en-puissance-dans-l-apprentissage.html"
    }
   ],
   "MAYOLY": [
@@ -418,10 +447,10 @@
     "url": "https://www.actumma.com/michael-venom-page-veut-se-racheter-apres-setre-fait-huer-a-lufc-paris/191249/"
    },
    {
-    "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
-    "source": "ufc-fr",
-    "date": "2026-09-05",
-    "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
+    "titre": "Michael Page",
+    "source": "rhmatin",
+    "date": "2015-07-05",
+    "url": "https://www.rhmatin.com/annuaires/recrutement-talents/michael-page.html"
    }
   ],
   "RH PARTNERS": [

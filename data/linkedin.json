@@ -1,7 +1,7 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "source": "Alertes e-mail LinkedIn, recopiées par Google Apps Script dans un Google Sheets publié en CSV",
- "lues": 144,
+ "lues": 159,
  "offres": [
   {
    "id": "li-4494695255",
@@ -94,6 +94,118 @@
    "recue_le": "2026-11-28",
    "url": "https://www.linkedin.com/jobs/view/4494680101",
    "alerte": "Offre d’emploi de Product Manager Junior (H/F) chez Hello Watt",
+   "vie": false,
+   "fonctions": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "li-4495070444",
+   "intitule": "Junior Product Manager",
+   "entreprise": "Youtrust",
+   "lieu": "Paris",
+   "pays": "France",
+   "france": true,
+   "salaire": "",
+   "recue_le": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4495070444",
+   "alerte": "À partir de 48 k € par an : Junior Product Manager chez Youtrust",
+   "vie": false,
+   "fonctions": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "li-4486700756",
+   "intitule": "Assistant(e) Chef de Produit / Achat H/F/X",
+   "entreprise": "Générale Pour l'Enfant",
+   "lieu": "Montreuil",
+   "pays": "France",
+   "france": true,
+   "salaire": "",
+   "recue_le": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4486700756",
+   "alerte": "À partir de 48 k € par an : Junior Product Manager chez Youtrust",
+   "vie": false,
+   "fonctions": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "li-4495031452",
+   "intitule": "Assistant(e) Chef Produit & Chargé(e) de Marketing-Communication",
+   "entreprise": "Lallemand France",
+   "lieu": "Blagnac",
+   "pays": "France",
+   "france": true,
+   "salaire": "",
+   "recue_le": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4495031452",
+   "alerte": "À partir de 48 k € par an : Junior Product Manager chez Youtrust",
+   "vie": false,
+   "fonctions": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "li-4486398964",
+   "intitule": "",
+   "entreprise": "Renault Group",
+   "lieu": "Boulogne-Billancourt",
+   "pays": "France",
+   "france": true,
+   "salaire": "",
+   "recue_le": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4486398964",
+   "alerte": "À partir de 48 k € par an : Junior Product Manager chez Youtrust",
+   "vie": false,
+   "fonctions": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "li-4465979945",
+   "intitule": "",
+   "entreprise": "Crédit Agricole Technologies et Services",
+   "lieu": "Lyon",
+   "pays": "France",
+   "france": true,
+   "salaire": "",
+   "recue_le": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4465979945",
+   "alerte": "Docaposte recrute au poste de Product Owner santé F/H",
+   "vie": false,
+   "fonctions": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "li-4495053405",
+   "intitule": "Product Owner",
+   "entreprise": "Marine Weather Intelligence (MWI)",
+   "lieu": "Auray",
+   "pays": "France",
+   "france": true,
+   "salaire": "",
+   "recue_le": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4495053405",
+   "alerte": "Docaposte recrute au poste de Product Owner santé F/H",
+   "vie": false,
+   "fonctions": [
+    "marketing"
+   ]
+  },
+  {
+   "id": "li-4493806339",
+   "intitule": "",
+   "entreprise": "NoveoCare",
+   "lieu": "Ville de Paris",
+   "pays": "France",
+   "france": true,
+   "salaire": "",
+   "recue_le": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4493806339",
+   "alerte": "Docaposte recrute au poste de Product Owner santé F/H",
    "vie": false,
    "fonctions": [
     "marketing"
@@ -882,6 +994,22 @@
    "fonctions": [
     "marketing",
     "digital"
+   ]
+  },
+  {
+   "id": "li-4470488899",
+   "intitule": "",
+   "entreprise": "Arthrex",
+   "lieu": "Naples, FL",
+   "pays": "États-Unis",
+   "france": false,
+   "salaire": "",
+   "recue_le": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4470488899",
+   "alerte": "Le poste de Associate Product Manager, Imaging de Arthrex pourrait vous convenir – Recrute activement",
+   "vie": false,
+   "fonctions": [
+    "marketing"
    ]
   },
   {

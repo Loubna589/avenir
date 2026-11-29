@@ -1,24 +1,24 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 91,
-   "lues": 91,
+   "annoncees": 90,
+   "lues": 90,
    "sante": 14
   },
   {
    "recherche": "pharma",
-   "annoncees": 12,
-   "lues": 12,
-   "sante": 10
+   "annoncees": 10,
+   "lues": 10,
+   "sante": 8
   },
   {
    "recherche": "santé",
-   "annoncees": 31,
-   "lues": 31,
-   "sante": 11
+   "annoncees": 29,
+   "lues": 29,
+   "sante": 10
   },
   {
    "recherche": "chef de produit",
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 150,
- "nb_sante": 30,
- "nb_sante_marketing": 12,
- "nb_fonctions": 62,
+ "nb_offres": 146,
+ "nb_sante": 28,
+ "nb_sante_marketing": 11,
+ "nb_fonctions": 61,
  "offres": [
   {
    "id": "247818",
@@ -74,28 +74,6 @@
    "publiee": "2026-11-17",
    "expire": "2026-12-17",
    "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "247706",
-   "entreprise": "CVO-EUROPE",
-   "intitule": "Assistant Project Manager Pharma h-f (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247706",
-   "extrait": "VIE - GESTION DE PROJET PHARMA H-F Fondé en 2013, Efor a su en 10 ans se positionner comme l'acteur européen de référence du conseil spécialisé en Life Sciences. Avec plus de 2000 collaborateurs répartis au sein de 19 agences en France, en Belgique, en...",
-   "sante": true,
-   "fonctions": [
-    "gestion de projet"
-   ],
-   "recherches": [
-    "pharma",
-    "santé"
-   ],
-   "publiee": "2026-10-29",
-   "expire": "2026-11-28",
-   "debut": "2027-01-01",
    "marketing": true
   },
   {
@@ -1630,38 +1608,6 @@
    "marketing": false
   },
   {
-   "id": "247709",
-   "entreprise": "UCB PHARMA",
-   "intitule": "Capital Project Performance Analyst (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247709",
-   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247688",
-   "entreprise": "9S58",
-   "intitule": "AUDIT/ contrôle de gestion / Financements et modèles économiques (H/F)",
-   "lieu": "COTE D'IVOIRE - ABIDJAN",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247688",
-   "extrait": "Contexte de la mission : Winwin Afrique est une entreprise qui fait du sport et de la culture des leviers pour le développement économique et social en Afrique. En Côte d’Ivoire, nous opérons pour le compte du gouvernement, dans le cadre d’un contrat de coopération...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248378",
    "entreprise": "ACALY",
    "intitule": "DESSINATEUR MECANIQUE (H/F)",
@@ -2012,22 +1958,6 @@
    "fonctions": [],
    "recherches": [
     "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "246027",
-   "entreprise": "COMPAGNIE DE SAINT-GOBAIN",
-   "intitule": "Analyste Achats Stratégiques Production (H/F)",
-   "lieu": "AUSTRALIE - SYDNEY",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246027",
-   "extrait": "Rejoignez l'équipe Achats Production de Saint-Gobain en Australie et participez à l'analyse des marchés matières premières et à l'élaboration des stratégies achats au sein d'un environnement international et multiculturel. Rattaché(e) au Production Procurement Manager, vous contribuerez à l'optimisa",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
    ],
    "marketing": false
   },

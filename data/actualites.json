@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "Achil.": [
@@ -76,7 +76,7 @@
    {
     "titre": "2802 - Ajinomoto Co., Inc.",
     "source": "Investing",
-    "date": "2026-11-25",
+    "date": "2026-11-26",
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
    },
    {
@@ -114,16 +114,16 @@
     "url": "https://www.usinenouvelle.com/editorial/collective-work-leve-7-millions-pour-accelerer-une-nouvelle-organisation-du-travail.N1168377"
    },
    {
-    "titre": "Collective.work",
-    "source": "Maddyness",
-    "date": "2021-12-10",
-    "url": "https://www.maddyness.com/entreprise/collective-work/"
-   },
-   {
     "titre": "[SEED] Collective.work lève 7 millions d’euros pour permettre aux freelances de travailler en équipe",
     "source": "FrenchWeb",
     "date": "2021-12-08",
     "url": "https://www.frenchweb.fr/seed-collective-work-leve-7-millions-deuros-pour-permettre-aux-freelances-de-travailler-en-equipe/430796"
+   },
+   {
+    "titre": "Collective.work renforce son offre de services pour les collectifs de freelances",
+    "source": "Maddyness",
+    "date": "2021-12-08",
+    "url": "https://www.maddyness.com/2021/12/09/collective-work-offre-freelance-levee/"
    }
   ],
   "DIGITAL MED": [],
@@ -159,50 +159,13 @@
     "url": "https://www.maddyness.com/2022/11/04/digital-inpulse-fizimed-cephalgo-lille/"
    }
   ],
-  "Forums Talents Handicap": [
-   {
-    "titre": "ELSAN participe à la 23ème édition du forum en ligne Talents Handicap",
-    "source": "elsan",
-    "date": "2026-10-20",
-    "url": "https://www.elsan.care/fr/nos-actualites/elsan-participe-la-23eme-edition-du-forum-en-ligne-talents-handicap"
-   },
-   {
-    "titre": "Talents Handicap : « N’importe quelle personne avec un handicap peut travailler »",
-    "source": "monaco-tribune",
-    "date": "2025-11-14",
-    "url": "https://www.monaco-tribune.com/2025/11/talents-handicap-nimporte-quelle-personne-avec-un-handicap-peut-travailler/"
-   },
-   {
-    "titre": "SEEPH et forums handicap: des tremplins pour booster sa carrière",
-    "source": "rebondir.fr",
-    "date": "2025-11-05",
-    "url": "https://rebondir.fr/seeph-et-forums-handicap-des-tremplins-pour-booster-sa-carriere/"
-   },
-   {
-    "titre": "Focus sur l'IT pour le 8e forum de l'emploi Talents Handicap",
-    "source": "Le Monde Informatique",
-    "date": "2024-06-06",
-    "url": "https://www.lemondeinformatique.fr/actualites/lire-focus-sur-l-it-pour-le-8e-forum-de-l-emploi-talents-handicap-93937.html"
-   },
-   {
-    "titre": "Talents Handicap recrute des milliers de personnes handicapées dans l'IT",
-    "source": "Le Monde Informatique",
-    "date": "2022-06-07",
-    "url": "https://www.lemondeinformatique.fr/actualites/lire-talents-handicap-recrute-des-milliers-de-personnes-handicapees-dans-l-it-87017.html"
-   }
-  ],
+  "Forums Talents Handicap": [],
   "GENOWAY": [
    {
     "titre": "Comptes et résultats Genoway : chiffre d'affaires, résultat net et bilan",
     "source": "Idéal Investisseur",
     "date": "2026-11-20",
     "url": "https://www.ideal-investisseur.fr/actions/genoway-FR0004053510-comptes.html"
-   },
-   {
-    "titre": "Alexandre Fraichard, directeur général genOway : « Accélération du déploiement commercial mondial »",
-    "source": "Lyon décideurs",
-    "date": "2026-11-16",
-    "url": "https://lyondecideurs.com/2026/11/videos/alexandre-fraichard-directeur-general-genoway-acceleration-du-deploiement-commercial-mondial/"
    },
    {
     "titre": "genOway fait le point",
@@ -221,38 +184,26 @@
     "source": "Idéal Investisseur",
     "date": "2026-09-24",
     "url": "https://www.ideal-investisseur.fr/actions-b/genoway-marge-brute-des-activites-historiques-maintenue-a-60-au-premier-semestre-2026-objectif-de-50-m-confirme/25667.html"
+   },
+   {
+    "titre": "genOway annonce un accord de distribution stratégique exclusif avec Taconic Biosciences pour devenir le leader des modèles humanisés aux Etats-Unis",
+    "source": "ActusNews",
+    "date": "2026-09-23",
+    "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
    }
   ],
   "GLOBAL D": [
-   {
-    "titre": "Naxicap offre à Global D son indépendance",
-    "source": "capitalfinance.lesechos",
-    "date": "2024-11-13",
-    "url": "https://capitalfinance.lesechos.fr/deals/lbo/naxicap-offre-a-global-d-son-independance-2131351"
-   },
-   {
-    "titre": "Global D",
-    "source": "dentaire365",
-    "date": "2022-10-05",
-    "url": "https://www.dentaire365.fr/exposant/global-d/"
-   },
-   {
-    "titre": "Global D",
-    "source": "Caducee",
-    "date": "2016-10-05",
-    "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
-   },
-   {
-    "titre": "Global D – TRANSFERTS NUMERIQUES GLOBAL D",
-    "source": "dentaire365",
-    "date": "2014-11-24",
-    "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
-   },
    {
     "titre": "Le lyonnais Global D innove dans les implants dentaires",
     "source": "Les Echos Patrimoine",
     "date": "2013-11-05",
     "url": "https://www.lesechos.fr/2013/11/le-lyonnais-global-d-innove-dans-les-implants-dentaires-331040"
+   },
+   {
+    "titre": "Global D regroupe ses activités dentaires",
+    "source": "L'Usine Nouvelle",
+    "date": "2013-07-11",
+    "url": "https://www.usinenouvelle.com/article/global-d-regroupe-ses-activites-dentaires.N201295"
    }
   ],
   "GROUPE LEPINE": [
@@ -296,12 +247,6 @@
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
    },
    {
-    "titre": "Horiba ABX Micros 60 User Manual",
-    "source": "archive",
-    "date": "2020-05-18",
-    "url": "https://archive.org/details/manual_Horiba_ABX_Micros_60_User_Manual"
-   },
-   {
     "titre": "Hématologie - Automate Yumizen H2500 - Horiba ABX - Information de sécurité",
     "source": "ansm.sante",
     "date": "2018-12-16",
@@ -318,6 +263,12 @@
     "source": "L'Usine Nouvelle",
     "date": "2007-07-03",
     "url": "https://www.usinenouvelle.com/article/horiba-abx-mise-sur-les-reactifs.N19270"
+   },
+   {
+    "titre": "Horiba ABX Inc",
+    "source": "clpmag",
+    "date": "2006-04-29",
+    "url": "https://clpmag.com/diagnostic-technologies/clinical-chemistry/horiba-abx-inc/"
    }
   ],
   "KUEHNE+NAGEL": [
@@ -334,22 +285,22 @@
     "url": "https://www.zonebourse.com/cours/action/KUEHNE-NAGEL-INTERNATIONA-178766/actualite/"
    },
    {
-    "titre": "Kühne+Nagel relève une fois de plus ses objectifs annuels",
-    "source": "MSN",
-    "date": "2026-10-21",
-    "url": "https://www.msn.com/fr-ch/finance/g%C3%A9n%C3%A9ral/k%C3%BChne-nagel-rel%C3%A8ve-une-fois-de-plus-ses-objectifs-annuels/ar-AA2fNm02"
-   },
-   {
     "titre": "Kühne + Nagel: Ex homme le plus riche de Suisse, Klaus-Michael Kühne est décédé - lematin.ch",
     "source": "Le Matin",
     "date": "2026-08-24",
     "url": "https://www.lematin.ch/story/kuehne-nagel-ex-homme-le-plus-riche-de-suisse-klaus-michael-kuehne-est-decede-103621816"
    },
    {
-    "titre": "Le milliardaire allemand Klaus-Michael Kuehne s'éteint à l'âge de 89 ans",
-    "source": "boursier.com",
-    "date": "2026-08-24",
-    "url": "https://www.boursier.com/actualites/reuters/le-milliardaire-allemand-klaus-michael-kuehne-s-eteint-a-l-age-de-89-ans-424853.html"
+    "titre": "Kuehne+Nagel relève ses prévisions 2026 de 9% au-dessus du consensus",
+    "source": "Investing",
+    "date": "2026-07-23",
+    "url": "https://fr.investing.com/news/earnings/kuehnenagel-releve-ses-previsions-2026-de-9-audessus-du-consensus-3511743"
+   },
+   {
+    "titre": "SOISSONS : Kuehne+Nagel gère le transport et la logistique de Tropicana",
+    "source": "presseagence",
+    "date": "2025-09-17",
+    "url": "https://presseagence.fr/soissons-kuehnenagel-gere-le-transport-et-la-logistique-de-tropicana/"
    }
   ],
   "LABORATOIRES URGO HEALTHCARE": [
@@ -364,6 +315,38 @@
     "source": "cbnews.fr",
     "date": "2018-01-21",
     "url": "https://www.cbnews.fr/conseil/les-laboratoires-urgo-healthcare-choisissent-rpca"
+   }
+  ],
+  "LHH RECRUITMENT SOLUTIONS": [
+   {
+    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
+    "source": "accessnewswire.com",
+    "date": "2026-08-06",
+    "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/lhh-recruitment-solutions-named-leader-and-star-performer-in-eve-1201812"
+   },
+   {
+    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest’s U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
+    "source": "USA Today",
+    "date": "2026-08-06",
+    "url": "https://www.usatoday.com/press-release/story/39419/lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-u-s-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026/"
+   },
+   {
+    "titre": "LHH Recruitment Solutions",
+    "source": "agence-api.ouest-france",
+    "date": "2026-07-01",
+    "url": "https://agence-api.ouest-france.fr/annuaire/societe/lhh-recruitment-solutions-247b41d0-b7de-4e3f-b3e8-587e7af549db"
+   },
+   {
+    "titre": "LHH RECRUITMENT SOLUTIONS NAMED BY FORBES AS ONE OF AMERICA'S DREAM EMPLOYERS 2025",
+    "source": "irblog.prnewswire.com",
+    "date": "2024-12-02",
+    "url": "https://www.prnewswire.com/news-releases/lhh-recruitment-solutions-named-by-forbes-as-one-of-americas-dream-employers-2025-302319755.html"
+   },
+   {
+    "titre": "Anthony Maldera, LHH Recruitment Solutions : « Les candidats répondent huit fois plus aux offres d’emploi affichant une rémunération »",
+    "source": "cadremploi",
+    "date": "2023-01-15",
+    "url": "https://www.cadremploi.fr/editorial/actualites/actu-emploi/paroles-de-pro-anthony-maldera-lhh-recruitment-solutions-recrutements-2023"
    }
   ],
   "Le Mercato de l'Emploi": [],
@@ -435,6 +418,24 @@
   "MMLS- M2LS- M2I LIFE SCIENCES": [],
   "Michael Page": [
    {
+    "titre": "Michael Page busca Responsable de Desarrollo y Captación en Zaragoza",
+    "source": "Extradigital",
+    "date": "2026-11-29",
+    "url": "https://www.extradigital.es/michael-page-busca-responsable-de-desarrollo-y-captacion-en-zaragoza-empleo-aragon/"
+   },
+   {
+    "titre": "Is Michael Page (LSE:PAGE) Reasonable Based On Future Cash Flow?",
+    "source": "Yahoo Finance",
+    "date": "2026-11-18",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-page-lse-page-reasonable-221408445.html"
+   },
+   {
+    "titre": "Michael Page plc maintient ses prévisions de bénéfices pour l’exercice 2026",
+    "source": "Zonebourse",
+    "date": "2026-10-13",
+    "url": "https://www.zonebourse.com/actualite-bourse/michael-page-plc-maintient-ses-previsions-de-benefices-pour-la-exercice-2026-ce785ddddc8ef12d"
+   },
+   {
     "titre": "Dana White tranche définitivement sur l’avenir de Michael Page à l’UFC",
     "source": "actumma",
     "date": "2026-09-09",
@@ -445,12 +446,6 @@
     "source": "actumma",
     "date": "2026-09-07",
     "url": "https://www.actumma.com/michael-venom-page-veut-se-racheter-apres-setre-fait-huer-a-lufc-paris/191249/"
-   },
-   {
-    "titre": "Michael Page",
-    "source": "rhmatin",
-    "date": "2015-07-05",
-    "url": "https://www.rhmatin.com/annuaires/recrutement-talents/michael-page.html"
    }
   ],
   "RH PARTNERS": [
@@ -534,16 +529,18 @@
     "url": "https://ansm.sante.fr/informations-de-securite/lentille-intra-oculaire-injecteur-ophta-ject-symatese-device"
    },
    {
-    "titre": "Diazépam rectal : comment gérer la pénurie de canules",
-    "source": "le Moniteur des pharmacie",
-    "date": "2022-08-28",
-    "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/diazepam-rectal-comment-gerer-la-penurie-de-canules"
-   },
-   {
     "titre": "Cette action de sécurité est enregistrée à l’ANSM sous le n° R2111968.",
     "source": "ansm.sante",
     "date": "2021-06-20",
     "url": "https://ansm.sante.fr/informations-de-securite/lentille-intra-oculaire-injecteur-injecteurs-clip-inject-references-0231nl-et-0231nm-symatese-device"
+   }
+  ],
+  "TOUTADOM": [
+   {
+    "titre": "Toutadom Services - Philippe Souquières - Franchise Expo Paris 2024",
+    "source": "Observatoire de la franchise",
+    "date": "2024-04-08",
+    "url": "https://www.observatoiredelafranchise.fr/interviews-tout-a-dom-services/toutadom-services-philippe-souquieres-franchise-expo-paris-2024-1901-9666.htm"
    }
   ],
   "VYV EQUIPEMENT MEDICAL": [

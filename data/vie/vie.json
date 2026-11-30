@@ -1,11 +1,11 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 90,
-   "lues": 90,
+   "annoncees": 89,
+   "lues": 89,
    "sante": 14
   },
   {
@@ -16,9 +16,9 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 29,
-   "lues": 29,
-   "sante": 10
+   "annoncees": 28,
+   "lues": 28,
+   "sante": 9
   },
   {
    "recherche": "chef de produit",
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 146,
+ "nb_offres": 145,
  "nb_sante": 28,
- "nb_sante_marketing": 11,
- "nb_fonctions": 61,
+ "nb_sante_marketing": 12,
+ "nb_fonctions": 63,
  "offres": [
   {
    "id": "247818",
@@ -139,6 +139,27 @@
    "publiee": "2026-11-18",
    "expire": "2026-12-18",
    "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
+   "id": "248888",
+   "entreprise": "LABORATOIRES MAYOLY SPINDLER",
+   "intitule": "APAC Export Business Analyst & Project Manager (H/F)",
+   "lieu": "THAILANDE - BANGKOK",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248888",
+   "extrait": "The APAC Export Business Analyst & Project Manager supports the development and execution of Mayoly’s export business across APAC markets. The role combines business analytics, operational performance monitoring, and project management to support regional partnerships, improve business planning and ",
+   "sante": true,
+   "fonctions": [
+    "gestion de projet"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-11-30",
+   "expire": "2026-12-30",
+   "debut": "2027-04-01",
    "marketing": true
   },
   {
@@ -308,6 +329,27 @@
    "publiee": "2026-11-02",
    "expire": "2026-12-02",
    "debut": "2027-01-01",
+   "marketing": true
+  },
+  {
+   "id": "248932",
+   "entreprise": "ARCELORMITTAL FRANCE",
+   "intitule": "Communication Specialist (H/F)",
+   "lieu": "LUXEMBOURG - ESCH SUR ALZETTE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248932",
+   "extrait": "Job Profile: Collaborating with the ArcelorMittal Steligence® team (~100 people worldwide) on various administrative tasks related to website design, social media presence, event organization, project tracking, brochures, and other marketing materials. Job Description: Ensuring the delivery of high-",
+   "sante": false,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-11-30",
+   "expire": "2026-12-30",
+   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -604,6 +646,27 @@
    "publiee": "2026-11-09",
    "expire": "2026-12-02",
    "debut": "2027-06-01",
+   "marketing": true
+  },
+  {
+   "id": "248873",
+   "entreprise": "ESCAL ESCARGOT D'ALSACE",
+   "intitule": "Chef de Produit Junior - Marchés Germanophones (H/F)",
+   "lieu": "ALLEMAGNE - KEHL",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248873",
+   "extrait": "Escal est un groupe indépendant qui fabrique depuis 50 ans des spécialités alimentaires surgelées. Ses produits sont vendus en grande distribution dans toute l’Europe sous plusieurs marques. Le groupe compte plus de 200 collaborateurs sur plusieurs sites et figure parmi les principaux acteurs de ses",
+   "sante": false,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "chef de produit"
+   ],
+   "publiee": "2026-11-30",
+   "expire": "2026-12-30",
+   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -1226,27 +1289,6 @@
    "marketing": true
   },
   {
-   "id": "247771",
-   "entreprise": "TOTALENERGIES MARKETING SERVICES",
-   "intitule": "VIE – Assistant Marketing H/F – Portugal (H/F)",
-   "lieu": "PORTUGAL - LISBONNE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247771",
-   "extrait": "Rejoignez la branche Marketing & Services de TotalEnergies dans sa filiale au Portugal. TotalEnergies Marketing Portugal est une filiale à taille humaine. L’activité est dédiée aux lubrifiants sur le marché B2B. La filiale est intégrée au hub ibérique Espagne-Portugal. Vous travaillez avec les équip",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-10-30",
-   "expire": "2026-11-29",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
    "id": "247297",
    "entreprise": "V02 GROUP",
    "intitule": "CONSULTANT FONCTIONNEL CRM SALESFORCE (H/F)",
@@ -1381,23 +1423,6 @@
    "marketing": false
   },
   {
-   "id": "247759",
-   "entreprise": "LABORATOIRES URGO HEALTHCARE",
-   "intitule": "Business Controller (H/F)",
-   "lieu": "ITALIE - BOLOGNE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247759",
-   "extrait": "Agave est une filiale du Groupe Urgo spécialisée dans les dispositifs médicaux à destination des professionnels de santé. Dans un contexte de croissance de l'activité et de transformation de ses outils de gestion, Agave renforce son équipe Finance et recherche un(e) V.I.E Business Controller pour...",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "marketing",
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
    "id": "244238",
    "entreprise": "MEDIFF",
    "intitule": "Chargé de coordination opérationnelle (H/F)",
@@ -1527,6 +1552,22 @@
    "marketing": false
   },
   {
+   "id": "248975",
+   "entreprise": "UCB PHARMA",
+   "intitule": "Ingénieur(e) Amélioration Continue – Optimisation des Rendements (H/F)",
+   "lieu": "BELGIQUE - BRAINE L ALLEUD",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248975",
+   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "pharma"
+   ],
+   "marketing": false
+  },
+  {
    "id": "247284",
    "entreprise": "UCB PHARMA",
    "intitule": "Business Excellence Data Analyst (H/F)",
@@ -1592,22 +1633,6 @@
    "marketing": false
   },
   {
-   "id": "247752",
-   "entreprise": "UCB PHARMA",
-   "intitule": "Process Engineer (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247752",
-   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248378",
    "entreprise": "ACALY",
    "intitule": "DESSINATEUR MECANIQUE (H/F)",
@@ -1620,38 +1645,6 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247751",
-   "entreprise": "AIRBUS",
-   "intitule": "External Communications Advisor (H/F)",
-   "lieu": "AUSTRALIE - BANKSTOWN",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247751",
-   "extrait": "Un poste sous contrat VIE External Communications Officer (F/M) est à pourvoir au sein d’Airbus à Bankstown (Australie). Vous rejoindrez l'équipe de communication. Rejoignez l'équipe de communication d'Airbus et représentez nos activités dans la région Pacifique ! Basé(e) à Bankstown, vous jouerez u",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "246909",
-   "entreprise": "AJSTAGE",
-   "intitule": "Talent Acquisition Specialist (H/F)",
-   "lieu": "PORTUGAL - LISBONNE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246909",
-   "extrait": "Dans un marché où les attentes des candidats et les enjeux des entreprises évoluent sans cesse, Eiquem construit une approche du recrutement centrée sur l’humain. Pour accompagner notre croissance et continuer d’offrir un service de qualité à nos clients comme à nos candidats, nous recherchons...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },
@@ -2250,6 +2243,22 @@
    "marketing": false
   },
   {
+   "id": "248953",
+   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
+   "intitule": "Chargé(e) de mission Universitaire et Scientifique (H/F)",
+   "lieu": "PHILIPPINES - MANILLE",
+   "type": "VIA",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248953",
+   "extrait": "Le/la VIA en charge de cette mission assure le suivi et le développement des coopérations bilatérales universitaires et scientifiques ainsi que des mobilités étudiantes vers la France. A la marge, il/elle apportera son soutien au déploiement de la langue française dans l’enseignement secondaire et s",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "248639",
    "entreprise": "MY PIE",
    "intitule": "CHEF DE SECTEUR BELGIQUE (H/F)",
@@ -2262,6 +2271,22 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "248933",
+   "entreprise": "NAOS",
+   "intitule": "Graphic Designer (H/F)",
+   "lieu": "CANADA - MONTREAL -QC",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248933",
+   "extrait": "Le Graphic Designer – AI & Social Content est le moteur visuel des marques NAOS en Amérique du Nord. Ce rôle stratégique fusionne design graphique traditionnel, création de contenu social media et maîtrise avancée de l'intelligence artificielle pour produire des visuels innovants et performants à...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -2370,22 +2395,6 @@
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/245989",
    "extrait": "This role focuses on managing the complete Order-to-Cash process, ensuring customer orders are accurately processed from receipt through delivery and invoicing. It serves as the primary point of contact for customers regarding order status, deliveries, invoicing, returns, and claims. The position re",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248754",
-   "entreprise": "QUADPACK FRANCE",
-   "intitule": "Chargé de relation clients (H/F)",
-   "lieu": "ETATS-UNIS - DALLAS -TX-",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248754",
-   "extrait": "1 - Gestion des comptes – Ventes Prise en charge de quelques petits clients régionaux : - suivi des commandes (dans les délais et dans leur intégralité) - organisation de réunions pour présenter de nouvelles solutions - fourniture de toutes les informations nécessaires à l'équipe...",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -2681,22 +2690,6 @@
    "fonctions": [],
    "recherches": [
     "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248719",
-   "entreprise": "WHEELABRATOR GROUP",
-   "intitule": "INGENIEUR MECANIQUE H/F (H/F)",
-   "lieu": "CHINE - CHANGZHOU",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248719",
-   "extrait": "Et si VOTRE aventure avec NOUS commençait ?! Vous êtes à la recherche d’un nouveau challenge ? Vous aimez le travail en équipe, vous êtes motivé(e) par des projets d’ampleur et à l’aise pour transformer les exigences clients en réalité technique ? Nous vous proposons...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
    ],
    "marketing": false
   }

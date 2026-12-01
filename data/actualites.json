@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "Achil.": [
@@ -62,22 +62,22 @@
   ],
   "Ajinomoto": [
    {
-    "titre": "Ajinomoto (Malaysia) Berhad publie ses résultats pour le deuxième trimestre et le semestre clos le 30 septembre 2026",
-    "source": "Zonebourse",
-    "date": "2026-11-26",
-    "url": "https://www.zonebourse.com/actualite-bourse/ajinomoto-malaysia-berhad-publie-ses-resultats-pour-le-deuxieme-trimestre-et-le-semestre-clos-le-3-ce7851d9d98af421"
-   },
-   {
     "titre": "Cours Ajinomoto Co., Inc.",
     "source": "Zonebourse",
-    "date": "2026-11-26",
+    "date": "2026-11-30",
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
    },
    {
     "titre": "2802 - Ajinomoto Co., Inc.",
     "source": "Investing",
-    "date": "2026-11-26",
+    "date": "2026-11-29",
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
+   },
+   {
+    "titre": "Ajinomoto (Malaysia) Berhad publie ses résultats pour le deuxième trimestre et le semestre clos le 30 septembre 2026",
+    "source": "Zonebourse",
+    "date": "2026-11-26",
+    "url": "https://www.zonebourse.com/actualite-bourse/ajinomoto-malaysia-berhad-publie-ses-resultats-pour-le-deuxieme-trimestre-et-le-semestre-clos-le-3-ce7851d9d98af421"
    },
    {
     "titre": "Ajinomoto Co., Inc. révise ses prévisions d’acompte sur dividende pour l’exercice se terminant le 31 mars 2027, payable le 2 décembre 2026",
@@ -114,16 +114,16 @@
     "url": "https://www.usinenouvelle.com/editorial/collective-work-leve-7-millions-pour-accelerer-une-nouvelle-organisation-du-travail.N1168377"
    },
    {
-    "titre": "[SEED] Collective.work lève 7 millions d’euros pour permettre aux freelances de travailler en équipe",
-    "source": "FrenchWeb",
-    "date": "2021-12-08",
-    "url": "https://www.frenchweb.fr/seed-collective-work-leve-7-millions-deuros-pour-permettre-aux-freelances-de-travailler-en-equipe/430796"
-   },
-   {
     "titre": "Collective.work renforce son offre de services pour les collectifs de freelances",
     "source": "Maddyness",
     "date": "2021-12-08",
     "url": "https://www.maddyness.com/2021/12/09/collective-work-offre-freelance-levee/"
+   },
+   {
+    "titre": "[SEED] Collective.work lève 7 millions d’euros pour permettre aux freelances de travailler en équipe",
+    "source": "FrenchWeb",
+    "date": "2021-12-08",
+    "url": "https://www.frenchweb.fr/seed-collective-work-leve-7-millions-deuros-pour-permettre-aux-freelances-de-travailler-en-equipe/430796"
    }
   ],
   "DIGITAL MED": [],
@@ -174,6 +174,12 @@
     "url": "https://www.boursier.com/actions/actualites/news/genoway-fait-le-point-997516.html"
    },
    {
+    "titre": "Partenariat de distribution exclusif aux Etats-Unis pour genOway",
+    "source": "BFM Bourse",
+    "date": "2026-11-03",
+    "url": "https://www.tradingsat.com/actualites/informations-societes/partenariat-de-distribution-exclusif-aux-etats-unis-pour-genoway-1173088.html"
+   },
+   {
     "titre": "Christian Grenier PDG de Genoway",
     "source": "Boursier.com",
     "date": "2026-11-01",
@@ -184,40 +190,46 @@
     "source": "Idéal Investisseur",
     "date": "2026-09-24",
     "url": "https://www.ideal-investisseur.fr/actions-b/genoway-marge-brute-des-activites-historiques-maintenue-a-60-au-premier-semestre-2026-objectif-de-50-m-confirme/25667.html"
-   },
-   {
-    "titre": "genOway annonce un accord de distribution stratégique exclusif avec Taconic Biosciences pour devenir le leader des modèles humanisés aux Etats-Unis",
-    "source": "ActusNews",
-    "date": "2026-09-23",
-    "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
    }
   ],
   "GLOBAL D": [
+   {
+    "titre": "Naxicap offre à Global D son indépendance",
+    "source": "capitalfinance.lesechos",
+    "date": "2024-11-13",
+    "url": "https://capitalfinance.lesechos.fr/deals/lbo/naxicap-offre-a-global-d-son-independance-2131351"
+   },
+   {
+    "titre": "Global D",
+    "source": "dentaire365",
+    "date": "2022-10-05",
+    "url": "https://www.dentaire365.fr/exposant/global-d/"
+   },
+   {
+    "titre": "Global D",
+    "source": "Caducee",
+    "date": "2016-10-05",
+    "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
+   },
+   {
+    "titre": "Global D – TRANSFERTS NUMERIQUES GLOBAL D",
+    "source": "dentaire365",
+    "date": "2014-11-24",
+    "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
+   },
    {
     "titre": "Le lyonnais Global D innove dans les implants dentaires",
     "source": "Les Echos Patrimoine",
     "date": "2013-11-05",
     "url": "https://www.lesechos.fr/2013/11/le-lyonnais-global-d-innove-dans-les-implants-dentaires-331040"
-   },
-   {
-    "titre": "Global D regroupe ses activités dentaires",
-    "source": "L'Usine Nouvelle",
-    "date": "2013-07-11",
-    "url": "https://www.usinenouvelle.com/article/global-d-regroupe-ses-activites-dentaires.N201295"
    }
   ],
   "GROUPE LEPINE": [
    {
-    "titre": "Rappel n° R2527307 destiné aux pharmacies d'usage intérieur",
+    "titre": "Information n° R2603233 destinée aux établissements de santé",
     "source": "ansm.sante",
-    "date": "2025-10-12",
-    "url": "https://ansm.sante.fr/informations-de-securite/materiel-ancillaire-genou-pins-de-fixation-filete-kneo-groupe-lepine-1"
-   },
-   {
-    "titre": "Information n° R2517812 destinée aux pharmacies d'usage intérieur",
-    "source": "ansm.sante",
-    "date": "2025-07-16",
-    "url": "https://ansm.sante.fr/informations-de-securite/materiel-ancillaire-genou-pins-de-fixation-filete-kneo-groupe-lepine"
+    "date": "2026-02-04",
+    "url": "https://ansm.sante.fr/informations-de-securite/implant-main-orthopedie-tige-metacarpienne-maia-t8s-groupe-lepine"
    },
    {
     "titre": "Nominations Arnaud Teulet, Patrick Casadessus, Lorraine Razafi... : les mouvements du jour",
@@ -247,6 +259,12 @@
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
    },
    {
+    "titre": "Horiba ABX Pentra 60C+ User manual",
+    "source": "archive",
+    "date": "2020-05-19",
+    "url": "https://archive.org/details/manual_Horiba_ABX_Pentra_60C_User_manual"
+   },
+   {
     "titre": "Hématologie - Automate Yumizen H2500 - Horiba ABX - Information de sécurité",
     "source": "ansm.sante",
     "date": "2018-12-16",
@@ -263,15 +281,15 @@
     "source": "L'Usine Nouvelle",
     "date": "2007-07-03",
     "url": "https://www.usinenouvelle.com/article/horiba-abx-mise-sur-les-reactifs.N19270"
-   },
-   {
-    "titre": "Horiba ABX Inc",
-    "source": "clpmag",
-    "date": "2006-04-29",
-    "url": "https://clpmag.com/diagnostic-technologies/clinical-chemistry/horiba-abx-inc/"
    }
   ],
   "KUEHNE+NAGEL": [
+   {
+    "titre": "KUEHNE & NAGEL INTERNATIONAL AG",
+    "source": "Finanznachrichten",
+    "date": "2026-11-30",
+    "url": "https://www.finanznachrichten.de/nachrichten-aktien/kuehne-nagel-international-ag.htm"
+   },
    {
     "titre": "Consensus Kuehne + Nagel International AG",
     "source": "Zonebourse",
@@ -279,28 +297,22 @@
     "url": "https://www.zonebourse.com/cours/action/KUEHNE-NAGEL-INTERNATIONA-178766/consensus/"
    },
    {
+    "titre": "KUEHNE & NAGEL Aktie: BNP Paribas stuft auf Underperform ab und nennt CHF 200 als Kursziel",
+    "source": "goldesel",
+    "date": "2026-11-24",
+    "url": "https://goldesel.de/aktien/news/kuehne-nagel-aktie-bnp-paribas-stuft-auf-underperform-ab-und-nennt-chf-200-als-kursziel"
+   },
+   {
+    "titre": "Kühne+Nagel implementiert FAIR@Link von allivate",
+    "source": "loginfo24",
+    "date": "2026-11-23",
+    "url": "https://loginfo24.com/2026/11/23/kuehnenagel-implementiert-fairlink-von-allivate/"
+   },
+   {
     "titre": "Actualités Kuehne + Nagel International AG",
     "source": "Zonebourse",
     "date": "2026-10-21",
     "url": "https://www.zonebourse.com/cours/action/KUEHNE-NAGEL-INTERNATIONA-178766/actualite/"
-   },
-   {
-    "titre": "Kühne + Nagel: Ex homme le plus riche de Suisse, Klaus-Michael Kühne est décédé - lematin.ch",
-    "source": "Le Matin",
-    "date": "2026-08-24",
-    "url": "https://www.lematin.ch/story/kuehne-nagel-ex-homme-le-plus-riche-de-suisse-klaus-michael-kuehne-est-decede-103621816"
-   },
-   {
-    "titre": "Kuehne+Nagel relève ses prévisions 2026 de 9% au-dessus du consensus",
-    "source": "Investing",
-    "date": "2026-07-23",
-    "url": "https://fr.investing.com/news/earnings/kuehnenagel-releve-ses-previsions-2026-de-9-audessus-du-consensus-3511743"
-   },
-   {
-    "titre": "SOISSONS : Kuehne+Nagel gère le transport et la logistique de Tropicana",
-    "source": "presseagence",
-    "date": "2025-09-17",
-    "url": "https://presseagence.fr/soissons-kuehnenagel-gere-le-transport-et-la-logistique-de-tropicana/"
    }
   ],
   "LABORATOIRES URGO HEALTHCARE": [
@@ -364,10 +376,10 @@
     "url": "https://www.rhmatin.com/recrutement-talents/interim/recrutement-2026-un-demarrage-en-douceur-selon-manpower-france.html"
    },
    {
-    "titre": "Manpower France, une entreprise qui surfe sur la précarité.",
-    "source": "Bellaciao",
-    "date": "2023-11-06",
-    "url": "https://bellaciao.org/Manpower-France-une-entreprise-qui-surfe-sur-la-precarite"
+    "titre": "Manpower « France » Rugby",
+    "source": "ffr.fr",
+    "date": "2023-06-27",
+    "url": "https://www.ffr.fr/actualites/partenariat/manpower-france-rugby"
    },
    {
     "titre": "Manpower France lance sa « semaine de l’aéronautique »",
@@ -418,22 +430,22 @@
   "MMLS- M2LS- M2I LIFE SCIENCES": [],
   "Michael Page": [
    {
-    "titre": "Michael Page busca Responsable de Desarrollo y Captación en Zaragoza",
-    "source": "Extradigital",
-    "date": "2026-11-29",
-    "url": "https://www.extradigital.es/michael-page-busca-responsable-de-desarrollo-y-captacion-en-zaragoza-empleo-aragon/"
-   },
-   {
-    "titre": "Is Michael Page (LSE:PAGE) Reasonable Based On Future Cash Flow?",
-    "source": "Yahoo Finance",
-    "date": "2026-11-18",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-page-lse-page-reasonable-221408445.html"
+    "titre": "Michael Page: contratação de temporários cresce dez vezes em uma década e chega a nível sênior",
+    "source": "globo",
+    "date": "2026-10-17",
+    "url": "https://epocanegocios.globo.com/futuro-do-trabalho/noticia/2026/10/michael-page-contratacao-de-temporarios-cresce-dez-vezes-em-uma-decada-e-chega-a-nivel-senior.ghtml"
    },
    {
     "titre": "Michael Page plc maintient ses prévisions de bénéfices pour l’exercice 2026",
     "source": "Zonebourse",
     "date": "2026-10-13",
     "url": "https://www.zonebourse.com/actualite-bourse/michael-page-plc-maintient-ses-previsions-de-benefices-pour-la-exercice-2026-ce785ddddc8ef12d"
+   },
+   {
+    "titre": "Michael Page (PAGE)",
+    "source": "Investing",
+    "date": "2026-10-13",
+    "url": "https://es.investing.com/equities/michael-page"
    },
    {
     "titre": "Dana White tranche définitivement sur l’avenir de Michael Page à l’UFC",
@@ -527,6 +539,12 @@
     "source": "ansm.sante",
     "date": "2023-01-31",
     "url": "https://ansm.sante.fr/informations-de-securite/lentille-intra-oculaire-injecteur-ophta-ject-symatese-device"
+   },
+   {
+    "titre": "Diazépam rectal : comment gérer la pénurie de canules",
+    "source": "le Moniteur des pharmacie",
+    "date": "2022-08-28",
+    "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/diazepam-rectal-comment-gerer-la-penurie-de-canules"
    },
    {
     "titre": "Cette action de sécurité est enregistrée à l’ANSM sous le n° R2111968.",

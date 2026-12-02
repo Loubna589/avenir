@@ -1,12 +1,12 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 89,
-   "lues": 89,
-   "sante": 14
+   "annoncees": 87,
+   "lues": 87,
+   "sante": 13
   },
   {
    "recherche": "pharma",
@@ -16,9 +16,9 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 28,
-   "lues": 28,
-   "sante": 9
+   "annoncees": 26,
+   "lues": 26,
+   "sante": 8
   },
   {
    "recherche": "chef de produit",
@@ -28,32 +28,11 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 145,
- "nb_sante": 28,
- "nb_sante_marketing": 12,
- "nb_fonctions": 63,
+ "nb_offres": 141,
+ "nb_sante": 26,
+ "nb_sante_marketing": 10,
+ "nb_fonctions": 61,
  "offres": [
-  {
-   "id": "247818",
-   "entreprise": "ASTRAZENECA",
-   "intitule": "SPECIALISTE ENGAGEMENT DIGITAL - (H/F)",
-   "lieu": "BELGIQUE - GROOT-BIJGAARDEN",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247818",
-   "extrait": "AstraZeneca (AZ) is a global, science-led, patient-focused pharmaceutical company that focuses on the discovery, development, and commercialization of prescription medicines for some of the world’s most serious diseases. As we evolve our digital transformation forward, changing the way we interact w",
-   "sante": true,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-02",
-   "expire": "2026-12-02",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
   {
    "id": "247270",
    "entreprise": "BIODEVAS LABORATOIRES",
@@ -74,27 +53,6 @@
    "publiee": "2026-11-17",
    "expire": "2026-12-17",
    "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "248308",
-   "entreprise": "ELIXIRTRIALS FRANCE",
-   "intitule": "Chargé(e) de développement commercial et de partenariats stratégiques (H/F)",
-   "lieu": "ETATS-UNIS - CHICAGO -IL-",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248308",
-   "extrait": "Vous souhaitez développer des partenariats qui font progresser l’accès aux traitements innovants ? Rejoignez ElixirTrials à Chicago et contribuez à construire un réseau de recherche clinique au plus près des patients. ElixirTrials est une Public Benefit Company américaine qui conjugue innovation et ",
-   "sante": true,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "santé"
-   ],
-   "publiee": "2026-11-17",
-   "expire": "2026-12-17",
-   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -147,7 +105,7 @@
    "intitule": "APAC Export Business Analyst & Project Manager (H/F)",
    "lieu": "THAILANDE - BANGKOK",
    "type": "VIE",
-   "duree": "18 mois",
+   "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/248888",
    "extrait": "The APAC Export Business Analyst & Project Manager supports the development and execution of Mayoly’s export business across APAC markets. The role combines business analytics, operational performance monitoring, and project management to support regional partnerships, improve business planning and ",
    "sante": true,
@@ -1729,22 +1687,6 @@
    "marketing": false
   },
   {
-   "id": "248555",
-   "entreprise": "B2C ENGINEERING",
-   "intitule": "Business Developer (H/F)",
-   "lieu": "BELGIQUE - BRUXELLES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248555",
-   "extrait": "Qui sommes-nous ? B2C Group accompagne les entreprises industrielles dans leurs projets d’automation, d’électricité et de digitalisation. Présent en Belgique, en France, au Luxembourg et en Suisse, le groupe développe ses activités autour de deux métiers complémentaires : B2C Engineering, dédié à la",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248527",
    "entreprise": "BEAUTE PRESTIGE INTERNATIONAL",
    "intitule": "Demand Planning Specialist (H/F)",
@@ -1983,22 +1925,6 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248310",
-   "entreprise": "ELIXIRTRIALS FRANCE",
-   "intitule": "Chargé(e) de stratégie et d’opérations auprès du dirigeant (H/F)",
-   "lieu": "ETATS-UNIS - CHICAGO -IL-",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248310",
-   "extrait": "Vous souhaitez découvrir l’entrepreneuriat de l’intérieur tout en contribuant à un meilleur accès aux traitements innovants ? À Chicago, accompagnez directement la direction d’ElixirTrials sur les projets qui structurent notre croissance. ElixirTrials est une Public Benefit Company américaine qui co",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },

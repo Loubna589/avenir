@@ -1,37 +1,37 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 87,
-   "lues": 87,
-   "sante": 13
+   "annoncees": 86,
+   "lues": 86,
+   "sante": 12
   },
   {
    "recherche": "pharma",
-   "annoncees": 10,
-   "lues": 10,
-   "sante": 8
+   "annoncees": 11,
+   "lues": 11,
+   "sante": 9
   },
   {
    "recherche": "santé",
-   "annoncees": 26,
-   "lues": 26,
+   "annoncees": 27,
+   "lues": 27,
    "sante": 8
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 37,
-   "lues": 37,
+   "annoncees": 34,
+   "lues": 34,
    "sante": 2
   }
  ],
  "incompletes": [],
- "nb_offres": 141,
+ "nb_offres": 139,
  "nb_sante": 26,
  "nb_sante_marketing": 10,
- "nb_fonctions": 61,
+ "nb_fonctions": 58,
  "offres": [
   {
    "id": "247270",
@@ -244,48 +244,6 @@
    ],
    "publiee": "2026-11-16",
    "expire": "2026-12-01",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "242147",
-   "entreprise": "ALDEBARAN GROUP",
-   "intitule": "BUSINESS MANAGER PAYS-BAS (H/F)",
-   "lieu": "PAYS-BAS - AMSTERDAM",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/242147",
-   "extrait": "BUSINESS MANAGER PAYS-BAS (VIE) – ref JOB-1559 Référence à rappeler: JOB-1559 Poste basé aux Pays-Bas à Rotterdam, durée de 12 mois renouvelable une fois, avant un recrutement long terme. Ce poste n’est ouvert qu’aux candidats : - parlant anglais couramment (niveau C1) - parlant hollandais...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-02",
-   "expire": "2026-12-02",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "238307",
-   "entreprise": "ALDEBARAN GROUP",
-   "intitule": "BUSINESS MANAGER PAYS-BAS (H/F)",
-   "lieu": "PAYS-BAS - ROTTERDAM",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/238307",
-   "extrait": "BUSINESS MANAGER PAYS-BAS (VIE) – ref JOB-1553 Référence à rappeler: JOB-1553 Poste basé aux Pays-Bas à Rotterdam, durée de 12 mois renouvelable une fois. Ce poste n’est ouvert qu’aux candidats : - parlant anglais couramment (niveau C1) - parlant hollandais (niveau B2 ou C1) QUI...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-02",
-   "expire": "2026-12-02",
    "debut": "2027-01-01",
    "marketing": true
   },
@@ -818,48 +776,6 @@
    "marketing": true
   },
   {
-   "id": "236538",
-   "entreprise": "J2S3",
-   "intitule": "Strategic Account Executive (H/F)",
-   "lieu": "PORTUGAL - LISBONNE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/236538",
-   "extrait": "En tant que Sales Account Executive junior, tu feras partie d’une équipe de 5 sales et KAM qui sont des tops *performers* et experts de la vente saas B2B. Ton rôle sera de générer des leads, de répondre aux besoins du prospect puis de les...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-02",
-   "expire": "2026-12-02",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "236537",
-   "entreprise": "J2S3",
-   "intitule": "Strategic Account Manager (H/F)",
-   "lieu": "PORTUGAL - LISBONNE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/236537",
-   "extrait": "# Le poste En relation directe avec le CEO de MerciApp et l’équipe KAM, ton rôle sera de réaliser différentes missions liées à la relation client et de prendre en main un portefeuille de clients pour le faire grandir. Voici la répartition de ton temps...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "chef de produit"
-   ],
-   "publiee": "2026-11-02",
-   "expire": "2026-12-02",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
    "id": "246537",
    "entreprise": "KYKA GROUP",
    "intitule": "Growth Manager (H/F)",
@@ -1181,6 +1097,27 @@
    "marketing": true
   },
   {
+   "id": "249022",
+   "entreprise": "SAFT",
+   "intitule": "CRM Analyst (H/F)",
+   "lieu": "ESPAGNE - ALCOBENDAS",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249022",
+   "extrait": "Au sein de l'activité Energy Storage Solutions (ESS), le/la Analyst CRM contribue à la stratégie, l'évolution et la performance des outils CRM et Business Intelligence. Véritable interface entre les équipes commerciales, marketing, métiers et informatiques, il/elle veille à l'adéquation des solution",
+   "sante": false,
+   "fonctions": [
+    "digital"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-02",
+   "expire": "2026-12-04",
+   "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
    "id": "239998",
    "entreprise": "SCALIAN",
    "intitule": "PROJECT MANAGEMENT OFFICER AERONAUTIQUE (H/F)",
@@ -1494,18 +1431,18 @@
    "marketing": false
   },
   {
-   "id": "248150",
-   "entreprise": "SERVIER INTERNATIONAL",
-   "intitule": "PROCUREMENT ANALYST (H/F)",
-   "lieu": "ARGENTINE - BUENOS AIRES",
+   "id": "249069",
+   "entreprise": "UCB PHARMA",
+   "intitule": "Raw Materials Associate Scientist (H/F)",
+   "lieu": "BELGIQUE - BRAINE L ALLEUD",
    "type": "VIE",
    "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248150",
-   "extrait": "Leading French independent pharmaceutical Company, specialised in ethical medicinal products. 92% of Servier’s sales are achieved internationally, with several subsidiary companies abroad. We are looking for V.I.E’s, for our subsidiary in ARGENTINA Description of the mission:  Centralized Managemen",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249069",
+   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
    "sante": true,
    "fonctions": [],
    "recherches": [
-    "marketing"
+    "pharma"
    ],
    "marketing": false
   },
@@ -1603,6 +1540,22 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249047",
+   "entreprise": "AFRICA MOBILITY SOLUTIONS FRANCE",
+   "intitule": "ADJOINT(E) PIÈCES & SERVICES (H/F)",
+   "lieu": "CONGO - POINTE NOIRE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249047",
+   "extrait": "Présentation de la société : Le groupe CFAO contribue à la croissance du continent africain, à son industrialisation et à l'émergence de la classe moyenne. Avec un chiffre d'affaires de plus de 8,4 milliards d'euros, un accès à 45 des 54 pays du continent et...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
    ],
    "marketing": false
   },
@@ -1716,6 +1669,22 @@
    "recherches": [
     "santé",
     "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249021",
+   "entreprise": "BEL",
+   "intitule": "Formulation Scientist (H/F)",
+   "lieu": "ETATS-UNIS - NAMPA -ID-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249021",
+   "extrait": "Job Description Summary The VIE Research and Development (R&D) Food Formulation Scientist will play a critical role in creating, improving, and optimizing innovative food products that align with consumer trends, regulatory standards, and company goals. This role involves leveraging advanced scienti",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -1897,6 +1866,22 @@
    "marketing": false
   },
   {
+   "id": "249050",
+   "entreprise": "D2X EXPERTISE",
+   "intitule": "Talent Acquisition Specialist (H/F)",
+   "lieu": "BELGIQUE - WATERMAEL-BOITSFORT",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249050",
+   "extrait": "What you will do We are looking for a Talent Acquisition Officer to reinforce our growing organization. Based in Brussels, you will recruit for both Belgium and Switzerland. You are part of our Talent Management department and you work in close collaboration with the Business...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
    "id": "232756",
    "entreprise": "EFE INTERNATIONAL",
    "intitule": "INGENIEUR QUALITE H/F (H/F)",
@@ -1957,22 +1942,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247658",
-   "entreprise": "EXTIA",
-   "intitule": "Documentation Drafting & Matching Analyst - Lisbon (H/F)",
-   "lieu": "PORTUGAL - LISBONNE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247658",
-   "extrait": "Dans le cadre du développement de nos activités bancaires internationales, nous recrutons un(e) Documentation Drafting & Matching Analyst (F/H) en contrat V.I.E pour accompagner l'un de nos clients grands comptes, acteur majeur du secteur bancaire d’investissement basé à Lisbonne. Contexte & Rôle ch",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
    ],
    "marketing": false
   },
@@ -2053,22 +2022,6 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247770",
-   "entreprise": "IDEX SERVICES",
-   "intitule": "Business Developer Allemagne – Photovoltaïque F/H (H/F)",
-   "lieu": "ALLEMAGNE - COLOGNE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247770",
-   "extrait": "La direction Energies Solaires du groupe IDEX accompagne les entreprises dans leur transition énergétique grâce à des solutions photovoltaïques clés en main (ombrières, toitures, stockage, IRVE). Notre mission : permettre à nos clients (industrie, tertiaire, logistique) de produire et consommer leur",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
    ],
    "marketing": false
   },
@@ -2169,14 +2122,14 @@
    "marketing": false
   },
   {
-   "id": "248953",
+   "id": "249081",
    "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
-   "intitule": "Chargé(e) de mission Universitaire et Scientifique (H/F)",
-   "lieu": "PHILIPPINES - MANILLE",
+   "intitule": "Chargé(e) de mission (scientifique) (H/F)",
+   "lieu": "ETATS-UNIS - WASHINGTON -DC-",
    "type": "VIA",
    "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248953",
-   "extrait": "Le/la VIA en charge de cette mission assure le suivi et le développement des coopérations bilatérales universitaires et scientifiques ainsi que des mobilités étudiantes vers la France. A la marge, il/elle apportera son soutien au déploiement de la langue française dans l’enseignement secondaire et s",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249081",
+   "extrait": "Sous l’autorité hiérarchique de Mr Didier MARTY-DESSUS, Conseiller pour la Science et la Technologie et de M. James DAT, Attaché pour la Science et la Technologie (Rappel : L’ensemble du service scientifique est sous l’autorité du Conseiller pour la Science et la Technologie) Le/la VIA...",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -2213,22 +2166,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "245450",
-   "entreprise": "NORCAN",
-   "intitule": "Field Engineer (H/F)",
-   "lieu": "ALLEMAGNE - HANOVRE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/245450",
-   "extrait": "Depuis plus de 35 ans, NORCAN conçoit des solutions sur mesure pour l’industrie et la logistique, en s’appuyant sur une expertise reconnue en aménagement de postes de travail et en optimisation des flux. Au cœur de cette offre, le robot SHERPA℗ incarne une nouvelle génération...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
    ],
    "marketing": false
   },
@@ -2389,6 +2326,22 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249019",
+   "entreprise": "SEB DEVELOPPEMENT",
+   "intitule": "VIE - Junior Analytical Engineer (H/F)",
+   "lieu": "ALLEMAGNE - FRANKFURT AM MAIN",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249019",
+   "extrait": "Tefal, WMF, Krups, Rowenta, Moulinex, Emsa… These brands are part of the daily life of millions of consumers in more than 150 countries. With 32,000 employees and €8,3 billion sales in 2024, Groupe SEB is the leading worldwide manufacturer of small domestic appliances and cookware...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },

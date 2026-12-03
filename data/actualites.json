@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "Achil.": [
@@ -64,13 +64,13 @@
    {
     "titre": "Cours Ajinomoto Co., Inc.",
     "source": "Zonebourse",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
    },
    {
     "titre": "2802 - Ajinomoto Co., Inc.",
     "source": "Investing",
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
    },
    {
@@ -127,6 +127,7 @@
    }
   ],
   "DIGITAL MED": [],
+  "Fed Business": [],
   "Fizimed": [
    {
     "titre": "Fizimed, la start-up pionnière de la santé intime connectée",
@@ -162,12 +163,6 @@
   "Forums Talents Handicap": [],
   "GENOWAY": [
    {
-    "titre": "Comptes et résultats Genoway : chiffre d'affaires, résultat net et bilan",
-    "source": "Idéal Investisseur",
-    "date": "2026-11-20",
-    "url": "https://www.ideal-investisseur.fr/actions/genoway-FR0004053510-comptes.html"
-   },
-   {
     "titre": "genOway fait le point",
     "source": "Boursier.com",
     "date": "2026-11-03",
@@ -190,6 +185,12 @@
     "source": "Idéal Investisseur",
     "date": "2026-09-24",
     "url": "https://www.ideal-investisseur.fr/actions-b/genoway-marge-brute-des-activites-historiques-maintenue-a-60-au-premier-semestre-2026-objectif-de-50-m-confirme/25667.html"
+   },
+   {
+    "titre": "genOway annonce un accord de distribution stratégique exclusif avec Taconic Biosciences pour devenir le leader des modèles humanisés aux Etats-Unis",
+    "source": "ActusNews",
+    "date": "2026-09-23",
+    "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
    }
   ],
   "GLOBAL D": [
@@ -226,10 +227,16 @@
   ],
   "GROUPE LEPINE": [
    {
-    "titre": "Information n° R2603233 destinée aux établissements de santé",
+    "titre": "Rappel n° R2527307 destiné aux pharmacies d'usage intérieur",
     "source": "ansm.sante",
-    "date": "2026-02-04",
-    "url": "https://ansm.sante.fr/informations-de-securite/implant-main-orthopedie-tige-metacarpienne-maia-t8s-groupe-lepine"
+    "date": "2025-10-12",
+    "url": "https://ansm.sante.fr/informations-de-securite/materiel-ancillaire-genou-pins-de-fixation-filete-kneo-groupe-lepine-1"
+   },
+   {
+    "titre": "Information n° R2517812 destinée aux pharmacies d'usage intérieur",
+    "source": "ansm.sante",
+    "date": "2025-07-16",
+    "url": "https://ansm.sante.fr/informations-de-securite/materiel-ancillaire-genou-pins-de-fixation-filete-kneo-groupe-lepine"
    },
    {
     "titre": "Nominations Arnaud Teulet, Patrick Casadessus, Lorraine Razafi... : les mouvements du jour",
@@ -259,10 +266,10 @@
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
    },
    {
-    "titre": "Horiba ABX Pentra 60C+ User manual",
+    "titre": "Horiba ABX Micros 60 User Manual",
     "source": "archive",
-    "date": "2020-05-19",
-    "url": "https://archive.org/details/manual_Horiba_ABX_Pentra_60C_User_manual"
+    "date": "2020-05-18",
+    "url": "https://archive.org/details/manual_Horiba_ABX_Micros_60_User_Manual"
    },
    {
     "titre": "Hématologie - Automate Yumizen H2500 - Horiba ABX - Information de sécurité",
@@ -285,10 +292,10 @@
   ],
   "KUEHNE+NAGEL": [
    {
-    "titre": "KUEHNE & NAGEL INTERNATIONAL AG",
-    "source": "Finanznachrichten",
-    "date": "2026-11-30",
-    "url": "https://www.finanznachrichten.de/nachrichten-aktien/kuehne-nagel-international-ag.htm"
+    "titre": "Kühne+Nagel: Klaus-Michael Kühne, l’homme discret qui a bâti un empire",
+    "source": "Bilan",
+    "date": "2026-12-01",
+    "url": "https://www.bilan.ch/story/kuehne-nagel-klaus-michael-kuehne-lhomme-discret-qui-a-bati-un-empire-339284962464"
    },
    {
     "titre": "Consensus Kuehne + Nagel International AG",
@@ -297,22 +304,22 @@
     "url": "https://www.zonebourse.com/cours/action/KUEHNE-NAGEL-INTERNATIONA-178766/consensus/"
    },
    {
-    "titre": "KUEHNE & NAGEL Aktie: BNP Paribas stuft auf Underperform ab und nennt CHF 200 als Kursziel",
-    "source": "goldesel",
-    "date": "2026-11-24",
-    "url": "https://goldesel.de/aktien/news/kuehne-nagel-aktie-bnp-paribas-stuft-auf-underperform-ab-und-nennt-chf-200-als-kursziel"
-   },
-   {
-    "titre": "Kühne+Nagel implementiert FAIR@Link von allivate",
-    "source": "loginfo24",
-    "date": "2026-11-23",
-    "url": "https://loginfo24.com/2026/11/23/kuehnenagel-implementiert-fairlink-von-allivate/"
-   },
-   {
     "titre": "Actualités Kuehne + Nagel International AG",
     "source": "Zonebourse",
     "date": "2026-10-21",
     "url": "https://www.zonebourse.com/cours/action/KUEHNE-NAGEL-INTERNATIONA-178766/actualite/"
+   },
+   {
+    "titre": "Kühne + Nagel: Ex homme le plus riche de Suisse, Klaus-Michael Kühne est décédé - lematin.ch",
+    "source": "Le Matin",
+    "date": "2026-08-24",
+    "url": "https://www.lematin.ch/story/kuehne-nagel-ex-homme-le-plus-riche-de-suisse-klaus-michael-kuehne-est-decede-103621816"
+   },
+   {
+    "titre": "Kuehne+Nagel relève ses prévisions 2026 de 9% au-dessus du consensus",
+    "source": "Investing",
+    "date": "2026-07-23",
+    "url": "https://fr.investing.com/news/earnings/kuehnenagel-releve-ses-previsions-2026-de-9-audessus-du-consensus-3511743"
    }
   ],
   "LABORATOIRES URGO HEALTHCARE": [
@@ -332,9 +339,9 @@
   "LHH RECRUITMENT SOLUTIONS": [
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
-    "source": "accessnewswire.com",
+    "source": "Yahoo Finance",
     "date": "2026-08-06",
-    "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/lhh-recruitment-solutions-named-leader-and-star-performer-in-eve-1201812"
+    "url": "https://finance.yahoo.com/small-business/articles/lhh-recruitment-solutions-named-leader-170700427.html"
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest’s U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
@@ -355,10 +362,10 @@
     "url": "https://www.prnewswire.com/news-releases/lhh-recruitment-solutions-named-by-forbes-as-one-of-americas-dream-employers-2025-302319755.html"
    },
    {
-    "titre": "Anthony Maldera, LHH Recruitment Solutions : « Les candidats répondent huit fois plus aux offres d’emploi affichant une rémunération »",
-    "source": "cadremploi",
-    "date": "2023-01-15",
-    "url": "https://www.cadremploi.fr/editorial/actualites/actu-emploi/paroles-de-pro-anthony-maldera-lhh-recruitment-solutions-recrutements-2023"
+    "titre": "LHH RECRUITMENT SOLUTIONS EST RECONNU PAR FORBES COMME L'UN DES MEILLEURS EMPLOYEURS POUR LES FEMMES EN 2024",
+    "source": "Newswire",
+    "date": "2024-07-29",
+    "url": "https://www.newswire.ca/fr/news-releases/lhh-recruitment-solutions-est-reconnu-par-forbes-comme-l-un-des-meilleurs-employeurs-pour-les-femmes-en-2024-839966991.html"
    }
   ],
   "Le Mercato de l'Emploi": [],
@@ -430,12 +437,6 @@
   "MMLS- M2LS- M2I LIFE SCIENCES": [],
   "Michael Page": [
    {
-    "titre": "Michael Page: contratação de temporários cresce dez vezes em uma década e chega a nível sênior",
-    "source": "globo",
-    "date": "2026-10-17",
-    "url": "https://epocanegocios.globo.com/futuro-do-trabalho/noticia/2026/10/michael-page-contratacao-de-temporarios-cresce-dez-vezes-em-uma-decada-e-chega-a-nivel-senior.ghtml"
-   },
-   {
     "titre": "Michael Page plc maintient ses prévisions de bénéfices pour l’exercice 2026",
     "source": "Zonebourse",
     "date": "2026-10-13",
@@ -458,6 +459,12 @@
     "source": "actumma",
     "date": "2026-09-07",
     "url": "https://www.actumma.com/michael-venom-page-veut-se-racheter-apres-setre-fait-huer-a-lufc-paris/191249/"
+   },
+   {
+    "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
+    "source": "ufc-fr",
+    "date": "2026-09-05",
+    "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
    }
   ],
   "RH PARTNERS": [
@@ -533,32 +540,32 @@
     "url": "https://www.lejournaldesentreprises.com/breve/la-medtech-sounduct-laureat-des-trophees-inpi-2025-2131679"
    }
   ],
-  "Symatese Device": [
-   {
-    "titre": "Cette action de sécurité est enregistrée à l’ANSM sous le n° R2302195.",
-    "source": "ansm.sante",
-    "date": "2023-01-31",
-    "url": "https://ansm.sante.fr/informations-de-securite/lentille-intra-oculaire-injecteur-ophta-ject-symatese-device"
-   },
-   {
-    "titre": "Diazépam rectal : comment gérer la pénurie de canules",
-    "source": "le Moniteur des pharmacie",
-    "date": "2022-08-28",
-    "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/diazepam-rectal-comment-gerer-la-penurie-de-canules"
-   },
-   {
-    "titre": "Cette action de sécurité est enregistrée à l’ANSM sous le n° R2111968.",
-    "source": "ansm.sante",
-    "date": "2021-06-20",
-    "url": "https://ansm.sante.fr/informations-de-securite/lentille-intra-oculaire-injecteur-injecteurs-clip-inject-references-0231nl-et-0231nm-symatese-device"
-   }
-  ],
   "TOUTADOM": [
    {
     "titre": "Toutadom Services - Philippe Souquières - Franchise Expo Paris 2024",
     "source": "Observatoire de la franchise",
     "date": "2024-04-08",
     "url": "https://www.observatoiredelafranchise.fr/interviews-tout-a-dom-services/toutadom-services-philippe-souquieres-franchise-expo-paris-2024-1901-9666.htm"
+   }
+  ],
+  "Talents Commerciaux": [
+   {
+    "titre": "[Les Benchmarks du Business 2026] Les solutions de recrutement de talents commerciaux",
+    "source": "Actionco",
+    "date": "2026-04-01",
+    "url": "https://www.actionco.fr/strategie-commerciale-1218/les-benchmarks-du-business-2026-les-solutions-de-recrutement-de-talents-commerciaux-43007"
+   },
+   {
+    "titre": "Emploi Technico-commercial - Elven (56)",
+    "source": "cadremploi",
+    "date": "2025-08-01",
+    "url": "https://www.cadremploi.fr/emploi/liste_offres?fct=30112&ville=elven-56"
+   },
+   {
+    "titre": "Que faire pour combattre la fuite des talents commerciaux?",
+    "source": "Actionco",
+    "date": "2008-01-31",
+    "url": "https://www.actionco.fr/Action-Commerciale/Article/Que-faire-pour-combattre-la-fuite-des-talents-commerciaux--23511-1.htm"
    }
   ],
   "VYV EQUIPEMENT MEDICAL": [

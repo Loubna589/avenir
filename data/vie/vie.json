@@ -1,23 +1,23 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 86,
-   "lues": 86,
+   "annoncees": 84,
+   "lues": 84,
    "sante": 12
   },
   {
    "recherche": "pharma",
-   "annoncees": 11,
-   "lues": 11,
-   "sante": 9
+   "annoncees": 10,
+   "lues": 10,
+   "sante": 8
   },
   {
    "recherche": "santé",
-   "annoncees": 27,
-   "lues": 27,
+   "annoncees": 25,
+   "lues": 25,
    "sante": 8
   },
   {
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 139,
- "nb_sante": 26,
- "nb_sante_marketing": 10,
- "nb_fonctions": 58,
+ "nb_offres": 134,
+ "nb_sante": 25,
+ "nb_sante_marketing": 9,
+ "nb_fonctions": 56,
  "offres": [
   {
    "id": "247270",
@@ -160,27 +160,6 @@
    "publiee": "2026-10-29",
    "expire": "2026-11-28",
    "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "248867",
-   "entreprise": "SANOFI WINTHROP INDUSTRIE",
-   "intitule": "Junior Global Marketing Coordinator (H/F)",
-   "lieu": "ALLEMAGNE - BERLIN",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248867",
-   "extrait": "About the job As Junior Global Marketing Coordinator VIE within our Marketing team, you’ll ensure campaigns are executed with the depth and consistency that both global and local stakeholders need. Join the team protecting half a billion lives every year with next-gen science, mRNA innovation,...",
-   "sante": true,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-27",
-   "expire": "2026-12-27",
-   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -1097,27 +1076,6 @@
    "marketing": true
   },
   {
-   "id": "249022",
-   "entreprise": "SAFT",
-   "intitule": "CRM Analyst (H/F)",
-   "lieu": "ESPAGNE - ALCOBENDAS",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249022",
-   "extrait": "Au sein de l'activité Energy Storage Solutions (ESS), le/la Analyst CRM contribue à la stratégie, l'évolution et la performance des outils CRM et Business Intelligence. Véritable interface entre les équipes commerciales, marketing, métiers et informatiques, il/elle veille à l'adéquation des solution",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-12-02",
-   "expire": "2026-12-04",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
    "id": "239998",
    "entreprise": "SCALIAN",
    "intitule": "PROJECT MANAGEMENT OFFICER AERONAUTIQUE (H/F)",
@@ -1270,6 +1228,22 @@
    "marketing": true
   },
   {
+   "id": "249084",
+   "entreprise": "BIOCODEX",
+   "intitule": "Supply chain Analyst - All Genders (H/F)",
+   "lieu": "CANADA - MONTREAL -QC",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249084",
+   "extrait": "Act with purpose. Innovate with care. At Biocodex, we believe we can be global without being impersonal, demanding without being rigid, and innovative without losing sight of care. As a human-sized pharmaceutical company, we operate with high standards, a strong team mindset, and a clear...",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
    "id": "243256",
    "entreprise": "CEVA SANTE ANIMALE",
    "intitule": "Project Manager, Engineering (H/F)",
@@ -1298,22 +1272,6 @@
    "fonctions": [],
    "recherches": [
     "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248423",
-   "entreprise": "IPSEN PHARMA",
-   "intitule": "Finance Analyst/Controller Neuroscience & Aesthetics (H/F)",
-   "lieu": "ETATS-UNIS - CAMBRIDGE -MA-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248423",
-   "extrait": "Your Mission As a V.I.E Finance Analyst / Controller, you will join our Neuroscience Finance team in Cambridge. Working closely with Finance teams across the US, France and the UK, you will support financial planning, controlling and business partnering activities, contributing to strategic decision",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
    ],
    "marketing": false
   },
@@ -2122,22 +2080,6 @@
    "marketing": false
   },
   {
-   "id": "249081",
-   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
-   "intitule": "Chargé(e) de mission (scientifique) (H/F)",
-   "lieu": "ETATS-UNIS - WASHINGTON -DC-",
-   "type": "VIA",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249081",
-   "extrait": "Sous l’autorité hiérarchique de Mr Didier MARTY-DESSUS, Conseiller pour la Science et la Technologie et de M. James DAT, Attaché pour la Science et la Technologie (Rappel : L’ensemble du service scientifique est sous l’autorité du Conseiller pour la Science et la Technologie) Le/la VIA...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248639",
    "entreprise": "MY PIE",
    "intitule": "CHEF DE SECTEUR BELGIQUE (H/F)",
@@ -2262,38 +2204,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248298",
-   "entreprise": "RCI BANQUE",
-   "intitule": "BUSINESS & FINANCIAL CONTROLLER (H/F)",
-   "lieu": "SLOVENIE - LJUBLJANA",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248298",
-   "extrait": "Mobilize Financial Services, filiale de Renault Group, est une banque de financement solide, partenaire des constructeurs Renault et d’autres marques du secteur automobile. Nos 4 000 collaborateurs présents dans 35 pays, agissent ensemble au service de nos clients. Nous proposons à nos clients - par",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247845",
-   "entreprise": "RSL HOLDING",
-   "intitule": "Business Developer (H/F)",
-   "lieu": "BELGIQUE - BRUXELLES",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247845",
-   "extrait": "Reisel Consulting renforce son développement et recherche un Business Developer (H/F) basé à Bruxelles pour accompagner la croissance de son activité au cœur des secteurs d’avenir : mobilité, transition écologique, santé et industrie 4.0 1/ Mission générale : Le Business Developer (H/F) est particip",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },

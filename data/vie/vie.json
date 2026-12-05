@@ -1,37 +1,37 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 84,
-   "lues": 84,
-   "sante": 12
+   "annoncees": 79,
+   "lues": 79,
+   "sante": 11
   },
   {
    "recherche": "pharma",
-   "annoncees": 10,
-   "lues": 10,
-   "sante": 8
+   "annoncees": 9,
+   "lues": 9,
+   "sante": 7
   },
   {
    "recherche": "santé",
-   "annoncees": 25,
-   "lues": 25,
-   "sante": 8
+   "annoncees": 24,
+   "lues": 24,
+   "sante": 7
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 34,
-   "lues": 34,
+   "annoncees": 31,
+   "lues": 31,
    "sante": 2
   }
  ],
  "incompletes": [],
- "nb_offres": 134,
- "nb_sante": 25,
- "nb_sante_marketing": 9,
- "nb_fonctions": 56,
+ "nb_offres": 127,
+ "nb_sante": 23,
+ "nb_sante_marketing": 8,
+ "nb_fonctions": 51,
  "offres": [
   {
    "id": "247270",
@@ -52,28 +52,6 @@
    ],
    "publiee": "2026-11-17",
    "expire": "2026-12-17",
-   "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "247847",
-   "entreprise": "IPSEN PHARMA",
-   "intitule": "Oncology Business Insights Manager (H/F)",
-   "lieu": "ETATS-UNIS - CAMBRIDGE -MA-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247847",
-   "extrait": "Mission Description The V.I.E will join the US Oncology Business Unit and support the Business Insights team in generating meaningful insights to guide strategic decision-making. The role will involve analyzing market trends, customer insights, business performance data and competitive intelligence,",
-   "sante": true,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing",
-    "pharma"
-   ],
-   "publiee": "2026-11-04",
-   "expire": "2026-12-04",
    "debut": "2027-03-01",
    "marketing": true
   },
@@ -332,27 +310,6 @@
    "marketing": true
   },
   {
-   "id": "247934",
-   "entreprise": "CA INDOSUEZ",
-   "intitule": "Junior Marketing & Communication Officer (H/F)",
-   "lieu": "ITALIE - MILAN",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247934",
-   "extrait": "The selected candidate will work under the supervision of the local Head of Marketing and Communication providing support for the following activities: - Support the management of internal and external communication activities - Draft, edit, and proofread content for communication materials, includi",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-04",
-   "expire": "2026-12-04",
-   "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
    "id": "248154",
    "entreprise": "CAR DATA",
    "intitule": "CRM Consultant - Data analyst (H/F)",
@@ -413,28 +370,6 @@
    ],
    "publiee": "2026-10-28",
    "expire": "2026-11-27",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
-   "id": "245237",
-   "entreprise": "CHARBONNEAUX BRABANT SA",
-   "intitule": "REPRÉSENTANT COMMERCIAL ETATS-UNIS (H/F)",
-   "lieu": "ETATS-UNIS - SECAUCUS -NJ-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/245237",
-   "extrait": "Présentation de la mission : Groupe agroalimentaire familial français recherche un(e) VIE afin d'accompagner le développement de ses activités sur le marché américain. Intégré(e) au sein d'un partenaire commercial majeur aux États-Unis et rattaché(e) au Chef de Zone Export, vous participerez activem",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing",
-    "chef de produit"
-   ],
-   "publiee": "2026-11-04",
-   "expire": "2026-12-04",
    "debut": "2027-02-01",
    "marketing": true
   },
@@ -607,27 +542,6 @@
    "marketing": true
   },
   {
-   "id": "247893",
-   "entreprise": "EXTIA",
-   "intitule": "Product Owner - Bucarest (H/F)",
-   "lieu": "ROUMANIE - BUCAREST",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247893",
-   "extrait": "Au sein d’une équipe dédiée à l’ingénierie avancée, à la Data et à l’IA agentique, vous pilotez en tant que Product Owner l’outillage technique et les composants plateformes mis à disposition des développeurs et ingénieurs. Vous faites le pont entre les besoins métiers/ingénierie et les...",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "chef de produit"
-   ],
-   "publiee": "2026-11-17",
-   "expire": "2026-12-17",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
    "id": "248707",
    "entreprise": "GAINERIE 91",
    "intitule": "Sales Junior (H/F)",
@@ -713,27 +627,6 @@
    "marketing": true
   },
   {
-   "id": "247902",
-   "entreprise": "HELLO POMELO",
-   "intitule": "Product Builder e-commerce (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247902",
-   "extrait": "🚀 Tes missions Tu es à la fois l’expert métier e-commerce et le Product Manager du projet : c’est toi qui tiens le fil, du conseil au client jusqu’à la mise en production. Tu comprends le métier, tu portes la vision, tu prototypes le produit...",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-04",
-   "expire": "2026-12-04",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
    "id": "242577",
    "entreprise": "ISAGRI",
    "intitule": "INGÉNIEUR COMMERCIAL AUPRES D'AGRICULTEURS EN SUISSE ALEMANIQUE (H/F)",
@@ -751,27 +644,6 @@
    ],
    "publiee": "2026-11-10",
    "expire": "2026-12-10",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "246537",
-   "entreprise": "KYKA GROUP",
-   "intitule": "Growth Manager (H/F)",
-   "lieu": "PORTUGAL - PORTO",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246537",
-   "extrait": "Rattaché à la directrice marketing au sein de l’équipe Marketing vous contribuerez à la croissance du groupe de manière rentable; vous pilotez les canaux d'acquisition et arbitrez les budgets selon le CAC et la contribution, pour attirer les bons clients au meilleur coût. Vous développez...",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-13",
-   "expire": "2026-12-13",
    "debut": "2027-01-01",
    "marketing": true
   },
@@ -794,6 +666,27 @@
    "publiee": "2026-11-10",
    "expire": "2026-12-10",
    "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
+   "id": "246537",
+   "entreprise": "KYKA GROUP",
+   "intitule": "Growth Manager (H/F)",
+   "lieu": "PORTUGAL - PORTO",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/246537",
+   "extrait": "Rattaché à la directrice marketing au sein de l’équipe Marketing vous contribuerez à la croissance du groupe de manière rentable; vous pilotez les canaux d'acquisition et arbitrez les budgets selon le CAC et la contribution, pour attirer les bons clients au meilleur coût. Vous développez...",
+   "sante": false,
+   "fonctions": [
+    "digital"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-11-13",
+   "expire": "2026-12-13",
+   "debut": "2027-01-01",
    "marketing": true
   },
   {
@@ -1244,22 +1137,6 @@
    "marketing": false
   },
   {
-   "id": "243256",
-   "entreprise": "CEVA SANTE ANIMALE",
-   "intitule": "Project Manager, Engineering (H/F)",
-   "lieu": "ETATS-UNIS - VERONA",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/243256",
-   "extrait": "The Project Manager, Engineering is responsible for leading capital and operational projects including facility construction and renovation, equipment installation, and manufacturing process optimization. This role is accountable for managing scope, schedule, budget, and risk while ensuring projects",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
    "id": "245853",
    "entreprise": "EFE INTERNATIONAL",
    "intitule": "Ingénieur logiciel IA, Member of Technical Staff (H/F)",
@@ -1610,23 +1487,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247655",
-   "entreprise": "BEIERSDORF S.A.S",
-   "intitule": "ACHETEUR H/F (H/F)",
-   "lieu": "BELGIQUE - BRUXELLES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247655",
-   "extrait": "Chez Beiersdorf, nous voulons aider les gens à se sentir bien dans leur peau - et notre engagement va bien au-delà des soins de la peau. Depuis 140 ans, nous développons des produits de soins de la peau et du corps innovants pour des marques...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé",
-    "chef de produit"
    ],
    "marketing": false
   },
@@ -1984,6 +1844,22 @@
    "marketing": false
   },
   {
+   "id": "249124",
+   "entreprise": "HYDROGENE DE FRANCE",
+   "intitule": "Business developer (H/F)",
+   "lieu": "ETATS-UNIS - MIAMI -FL-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249124",
+   "extrait": "HDF Energy développe des centrales électriques à hydrogène et assemble des piles à combustible PEM de forte puissance. Pour accompagner son développement aux États-Unis, sa filiale HDF Energy Inc. recrute une ou un VIE. Contrat : VIE de 18 mois Démarrage : dès que possible...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
    "id": "248355",
    "entreprise": "INEO SCLE FERROVIAIRE",
    "intitule": "VIE Chargé(e) HSE (H/F)",
@@ -2024,22 +1900,6 @@
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/248687",
    "extrait": "Qui sommes-nous Cozycozy est un métamoteur de recherche d'hébergements qui agrège en temps réel plus de 20 millions d'annonces issues de plus de 100 sites de réservation : Airbnb, Booking.com, Abritel/VRBO, Hotels.com, mais aussi des plateformes spécialisées comme Agriturismo, Gîtes de France, Onefi",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247275",
-   "entreprise": "KUHN SAS",
-   "intitule": "INGÉNIEURS MÉCATRONIQUE OU SYSTÈMES ELECTRONIQUES EMBARQUÉS (H/F)",
-   "lieu": "ETATS-UNIS - BRODHEAD -WI-",
-   "type": "VIE",
-   "duree": "19 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247275",
-   "extrait": "Spécialisé dans la conception, la fabrication et la commercialisation de machines agricoles, nous recherchons pour notre filiale située à Brodhead, près de Madison aux Etats-Unis, un Ingénieur Mécatronique ou Systèmes Electroniques Embarqués h/f pour une durée de 19 mois (premier mois de formation s",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -2188,6 +2048,22 @@
    "fonctions": [],
    "recherches": [
     "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249156",
+   "entreprise": "PICADELI FRANCE",
+   "intitule": "BUSINESS DEVELOPER (H/F) – LUXEMBOURG",
+   "lieu": "LUXEMBOURG - LUXEMBOURG",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249156",
+   "extrait": "Business Developer (H/F) – LUXEMBOURG Envie de contribuer à un monde plus sain et plus durable ? Rejoins Picadeli ! Une startup foodtech en pleine croissance Picadeli, c’est une foodtech d’origine scandinave qui révolutionne le fast food sain en Europe avec plus de 2500 bars...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
    ],
    "marketing": false
   },
@@ -2443,22 +2319,6 @@
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/248260",
    "extrait": "Contexte et environnement Vous souhaitez démarrer votre parcours international avec une mission qui vous permette de comprendre le fonctionnement d’une entreprise dans sa globalité, à l’interface entre People, Business et Performance ? Rejoignez TotalEnergies au Luxembourg pour un VIE particulièreme",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247841",
-   "entreprise": "TOTALENERGIES MARKETING SERVICES",
-   "intitule": "Coordinateur Transformation Opérationnelle et Transport H/F (H/F)",
-   "lieu": "SINGAPOUR - SINGAPOUR",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247841",
-   "extrait": "Directement intégré à l’équipe Operations & Optimization de la filiale TotalEnergies Marketing & Services à Singapour, vos principales responsabilités sont de contribuer à l’amélioration des performances opérationnelles, d’accompagner les projets de digitalisation et de soutenir les activités transp",
    "sante": false,
    "fonctions": [],
    "recherches": [

@@ -1,11 +1,11 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 79,
-   "lues": 79,
+   "annoncees": 77,
+   "lues": 77,
    "sante": 11
   },
   {
@@ -16,22 +16,22 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 24,
-   "lues": 24,
+   "annoncees": 23,
+   "lues": 23,
    "sante": 7
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 31,
-   "lues": 31,
+   "annoncees": 29,
+   "lues": 29,
    "sante": 2
   }
  ],
  "incompletes": [],
- "nb_offres": 127,
+ "nb_offres": 123,
  "nb_sante": 23,
  "nb_sante_marketing": 8,
- "nb_fonctions": 51,
+ "nb_fonctions": 48,
  "offres": [
   {
    "id": "247270",
@@ -286,27 +286,6 @@
    "publiee": "2026-11-10",
    "expire": "2026-12-10",
    "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "248531",
-   "entreprise": "BNP PARIBAS",
-   "intitule": "V.I.E - Equity Sales H/F - Frankfurt (H/F)",
-   "lieu": "ALLEMAGNE - FRANCFORT",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248531",
-   "extrait": "Au quotidien, ça donne quoi ? BNP Paribas Corporate & Institutional Banking (CIB) sert une vaste clientèle, allant des grandes multinationales et des entreprises de taille moyenne aux investisseurs institutionnels et aux prestataires de services financiers. L'activité est l'un des principaux fournis",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-20",
-   "expire": "2026-11-27",
-   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -603,27 +582,6 @@
    "publiee": "2026-11-11",
    "expire": "2026-12-11",
    "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
-   "id": "247989",
-   "entreprise": "HELLO POMELO",
-   "intitule": "V .I.E – Product Builder UX / UI – E-commerce & IA (F/H) (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247989",
-   "extrait": "Nous proposons un V .I.E de 12 mois à Barcelone (Espagne) pour un(e) Product Builder UX / UI au sein de sa BU E-commerce, à partir de Janvier 2027. La personne recrutée sera amenée à concevoir des parcours e-commerce dans Figma et les intègre en...",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-05",
-   "expire": "2026-12-05",
-   "debut": "2027-01-01",
    "marketing": true
   },
   {
@@ -1052,28 +1010,6 @@
    ],
    "publiee": "2026-10-27",
    "expire": "2026-11-26",
-   "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "246959",
-   "entreprise": "VYGON",
-   "intitule": "Chef de projet industrialisation injection et outillage H/F (H/F)",
-   "lieu": "MAURICE - PAMPLEMOUSSES",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246959",
-   "extrait": "Vous souhaitez donner du sens à votre carrière en rejoignant une entreprise dont les produits contribuent chaque jour à sauver des vies ? Vous souhaitez évoluer dans un environnement industriel innovant, au sein d’un groupe international à taille humaine, reconnu pour son expertise dans les...",
-   "sante": false,
-   "fonctions": [
-    "gestion de projet"
-   ],
-   "recherches": [
-    "santé",
-    "chef de produit"
-   ],
-   "publiee": "2026-11-05",
-   "expire": "2026-12-05",
    "debut": "2027-03-01",
    "marketing": true
   },
@@ -2096,22 +2032,6 @@
    "fonctions": [],
    "recherches": [
     "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247987",
-   "entreprise": "SAFRAN NACELLES",
-   "intitule": "Pilote Transfert Industriel Externe F/H (H/F)",
-   "lieu": "MAROC - CASABLANCA",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247987",
-   "extrait": "Rejoignez la Direction des Achats en tant que Pilote Transfert Industriel Externe et devenez un acteur clé dans la performance de notre supply chain. Dans le cadre de votre mission de Volontariat International en Entreprise, vous travaillerez en étroite collaboration avec les équipes de Safran...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
    ],
    "marketing": false
   },

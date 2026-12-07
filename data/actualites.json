@@ -1,10 +1,78 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
-  "ANAP": [],
-  "Achil.": [],
+  "ANAP": [
+   {
+    "titre": "Avec son nouveau plan de performance, l’hôpital de Manosque veut remettre ses comptes rouge écarlate dans le vert",
+    "source": "La Provence",
+    "date": "2026-12-04",
+    "url": "https://www.laprovence.com/article/region/1452394062749414/avec-son-nouveau-plan-de-performance-l-hopital-de-manosque-veut-remettre-ses-comptes-rouge-ecarlate-dans-le-vert"
+   },
+   {
+    "titre": "Ruptures de parcours : l'Anap déploie sa boîte à outils",
+    "source": "ash",
+    "date": "2026-03-08",
+    "url": "https://www.ash.tm.fr/management-reseaux/ruptures-de-parcours-lanap-deploie-sa-boite-a-outils-972494.php"
+   },
+   {
+    "titre": "L'Anap aide à évaluer les coûts des travaux liés à l'amélioration des locaux sanitaires",
+    "source": "infirmiers.com",
+    "date": "2025-07-17",
+    "url": "https://www.infirmiers.com/services/cadre-de-sante/lanap-aide-evaluer-les-couts-des-travaux-lies-lamelioration-des-locaux-sanitaires"
+   },
+   {
+    "titre": "Gestion des plannings hospitaliers : l’IA remporte le Duel organisé par l’Anap",
+    "source": "Actu IA",
+    "date": "2025-04-02",
+    "url": "https://www.actuia.com/actualite/gestion-des-plannings-hospitaliers-lia-remporte-le-duel-organise-par-lanap/"
+   },
+   {
+    "titre": "L’Anap et la Commission nationale de psychiatrie s’engagent pour soutenir les établissements psychiatriques",
+    "source": "santementale",
+    "date": "2025-03-25",
+    "url": "https://www.santementale.fr/2025/03/lanap-et-la-commission-nationale-de-psychiatrie-cnp-sengagent-pour-soutenir-les-etablissements-psychiatriques/"
+   }
+  ],
+  "Achil.": [
+   {
+    "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
+    "source": "journaldesfemmes",
+    "date": "2026-07-24",
+    "url": "https://www.journaldesfemmes.fr/prenoms/achil/prenom-64199"
+   },
+   {
+    "titre": "Monocoque habitable | Achil 1300 Alu",
+    "source": "voilesetvoiliers.ouest-france",
+    "date": "2024-01-15",
+    "url": "https://voilesetvoiliers.ouest-france.fr/bateau/fiche-technique/voilier-monocoque-habitable-achil-1300-alu-v66/"
+   },
+   {
+    "titre": "Achil Côté",
+    "source": "hudl",
+    "date": "2022-10-06",
+    "url": "https://www.hudl.com/profile/17702628"
+   },
+   {
+    "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
+    "source": "Ladepeche.fr",
+    "date": "2019-03-01",
+    "url": "https://www.ladepeche.fr/2019/03/01/lachil-cafe-debranche-ses-guitares-et-ferme-son-rideau,8044098.php"
+   },
+   {
+    "titre": "SAVINES-LE-LAC / HOMMAGE Achil de Panaskhet, reconstructeur du village, est décédé... la disparition de l'architecte de Savines",
+    "source": "Le Dauphiné Libéré",
+    "date": "2010-05-08",
+    "url": "https://www.ledauphine.com/haute-provence/2010/05/08/achil-de-panaskhet-reconstructeur-du-village-est-decede...-la-disparition-de-l-architecte-de-savines"
+   }
+  ],
   "Advanced Medical Solutions (France) SAS": [
+   {
+    "titre": "Consensus Advanced Medical Solutions Group plc",
+    "source": "Zonebourse",
+    "date": "2026-09-30",
+    "url": "https://www.zonebourse.com/cours/action/ADVANCED-MEDICAL-SOLUTION-4002045/consensus/"
+   },
    {
     "titre": "Le britannique Advanced Medical Solutions s'envole après le rachat par H.B. Fuller",
     "source": "Boursorama",
@@ -22,12 +90,6 @@
     "source": "Zonebourse",
     "date": "2010-12-31",
     "url": "https://www.zonebourse.com/cours/action/ADVANCED-MEDICAL-SOLUTION-4002045/"
-   },
-   {
-    "titre": "Société Advanced Medical Solutions Group plc",
-    "source": "Zonebourse",
-    "date": "2010-12-31",
-    "url": "https://www.zonebourse.com/cours/action/ADVANCED-MEDICAL-SOLUTION-4002045/societe/"
    }
   ],
   "Ajinomoto": [
@@ -50,16 +112,16 @@
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
    },
    {
-    "titre": "Ajinomoto Co., Inc. révise ses prévisions d’acompte sur dividende pour l’exercice se terminant le 31 mars 2027, payable le 2 décembre 2026",
-    "source": "Zonebourse",
-    "date": "2026-11-09",
-    "url": "https://ch.zonebourse.com/actualite-bourse/ajinomoto-co-inc-revise-ses-previsions-da-acompte-sur-dividende-pour-la-exercice-se-terminant-l-ce785fd3d18cf724"
-   },
-   {
     "titre": "Test Ajinomoto : 292 produits Imo Mochi et Oyaki gratuits",
     "source": "echantillonsclub",
     "date": "2026-11-05",
     "url": "https://www.echantillonsclub.com/222683-test-ajinomoto-produits-imo-mochi-oyaki-gratuits.html"
+   },
+   {
+    "titre": "Michelin industrialise son projet de production de molécules par fermentation DragonFly sur le site d’Ajinomoto à Nesle",
+    "source": "L'Usine Nouvelle",
+    "date": "2026-10-09",
+    "url": "https://www.usinenouvelle.com/biosource/produits-biosources/michelin-industrialise-son-projet-de-production-de-molecules-par-fermentation-dragonfly-sur-le-site-dajinomoto-a-nesle.OKPO6PTMBVDSFNWBEZHRI6GZ5A.html"
    }
   ],
   "Bureau des Talents": [
@@ -85,49 +147,55 @@
     "url": "https://www.usinenouvelle.com/editorial/collective-work-leve-7-millions-pour-accelerer-une-nouvelle-organisation-du-travail.N1168377"
    },
    {
-    "titre": "[SEED] Collective.work lève 7 millions d’euros pour permettre aux freelances de travailler en équipe",
-    "source": "FrenchWeb",
-    "date": "2021-12-08",
-    "url": "https://www.frenchweb.fr/seed-collective-work-leve-7-millions-deuros-pour-permettre-aux-freelances-de-travailler-en-equipe/430796"
+    "titre": "Collective.work",
+    "source": "Maddyness",
+    "date": "2021-12-10",
+    "url": "https://www.maddyness.com/entreprise/collective-work/"
    },
    {
     "titre": "Collective.work renforce son offre de services pour les collectifs de freelances",
     "source": "Maddyness",
     "date": "2021-12-08",
     "url": "https://www.maddyness.com/2021/12/09/collective-work-offre-freelance-levee/"
+   },
+   {
+    "titre": "[SEED] Collective.work lève 7 millions d’euros pour permettre aux freelances de travailler en équipe",
+    "source": "FrenchWeb",
+    "date": "2021-12-08",
+    "url": "https://www.frenchweb.fr/seed-collective-work-leve-7-millions-deuros-pour-permettre-aux-freelances-de-travailler-en-equipe/430796"
    }
   ],
   "DIGITAL MED": [],
   "FHF": [
    {
+    "titre": "Football : La FHF lance une formation préparatoire à la licence C de la Concacaf",
+    "source": "Vant Bèf Info",
+    "date": "2026-12-07",
+    "url": "https://vantbefinfo.com/football-la-fhf-lance-une-formation-preparatoire-a-la-licence-c-de-la-concacaf/"
+   },
+   {
+    "titre": "« Je ne suis pas là pour faire le gendarme » : à la tête des hôpitaux de Paca, Agnès Buzyn veut « jouer collectif »",
+    "source": "Nice-Matin",
+    "date": "2026-12-06",
+    "url": "https://www.nicematin.com/sante/je-ne-suis-pas-la-pour-faire-le-gendarme-a-la-tete-des-hopitaux-de-paca-agnes-buzyn-veut-jouer-collectif-10771579"
+   },
+   {
+    "titre": "iciHaïti - Football : La FIFA prolonge le mandat du Comité de normalisation de la FHF",
+    "source": "iciHaiti",
+    "date": "2026-12-06",
+    "url": "https://www.icihaiti.com/article-49056-icihaiti-football-la-fifa-prolonge-le-mandat-du-comite-de-normalisation-de-la-fhf.html"
+   },
+   {
+    "titre": "Financement de l’hôpital : pourquoi Agnès Buzyn dénonce l’« effet pervers » de la tarification à l’activité",
+    "source": "Nice-Matin",
+    "date": "2026-12-06",
+    "url": "https://www.nicematin.com/sante/financement-de-l-hopital-pourquoi-agnes-buzyn-denonce-l-effet-pervers-de-la-tarification-a-l-activite-10771595"
+   },
+   {
     "titre": "FIFA accorde 6 mois supplémentaires au Comité de normalisation de la FHF",
     "source": "Haiti-Tempo",
     "date": "2026-12-05",
     "url": "https://haititempo.com/fifa-accorde-6-mois-supplementaires-au-comite-de-normalisation-de-la-fhf/"
-   },
-   {
-    "titre": "FHF : la FIFA prolonge le mandat du Comité de normalisation jusqu’au 31 mai 2027",
-    "source": "Le Nouvelliste",
-    "date": "2026-12-05",
-    "url": "https://lenouvelliste.com/article/274621/fhf-la-fifa-prolonge-le-mandat-du-comite-de-normalisation-jusquau-31-mai-2027"
-   },
-   {
-    "titre": "Football : la FIFA prolonge le mandat du Comité de normalisation de la FHF jusqu’en mai 2027",
-    "source": "Vant Bèf Info",
-    "date": "2026-12-05",
-    "url": "https://vantbefinfo.com/football-la-fifa-prolonge-le-mandat-du-comite-de-normalisation-de-la-fhf-jusquen-mai-2027/"
-   },
-   {
-    "titre": "Douleurs minimisées, diagnostics tardifs… Les femmes face à une médecine \"faite par des hommes, pour les hommes\"",
-    "source": "TF1 INFO",
-    "date": "2026-12-04",
-    "url": "https://www.tf1info.fr/sante/douleurs-minimisees-diagnostics-tardifs-les-femmes-face-a-une-medecine-faite-par-des-hommes-pour-les-hommes-2479544.html"
-   },
-   {
-    "titre": "CN-FHF, préparer l'après-normalisation",
-    "source": "Le National",
-    "date": "2026-12-04",
-    "url": "https://www.lenational.org/article/sport/3258/cn-fhf-preparer-lapres-normalisation"
    }
   ],
   "Fed Business": [
@@ -191,12 +259,6 @@
   "Forums Talents Handicap": [],
   "GENOWAY": [
    {
-    "titre": "Analyst consensus — GENOWAY",
-    "source": "ideal-investisseur",
-    "date": "2026-12-03",
-    "url": "https://www.ideal-investisseur.fr/en/analyst-consensus/genoway/FR0004053510.html"
-   },
-   {
     "titre": "Partenariat de distribution exclusif aux Etats-Unis pour genOway",
     "source": "BFM Bourse",
     "date": "2026-11-03",
@@ -219,6 +281,12 @@
     "source": "ActusNews",
     "date": "2026-09-23",
     "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
+   },
+   {
+    "titre": "GenOway : Résultats du 1er semestre 2026 - Confirmation de l'objectif de 50 M EUR de revenus en 2028",
+    "source": "Zonebourse",
+    "date": "2026-09-23",
+    "url": "https://www.zonebourse.com/actualite-bourse/genoway-resultats-du-1er-semestre-2026-confirmation-de-l-objectif-de-50-m-eur-de-revenus-en-2028-ce785aded988ff22"
    }
   ],
   "GLOBAL D": [
@@ -253,7 +321,32 @@
     "url": "https://www.lesechos.fr/2013/11/le-lyonnais-global-d-innove-dans-les-implants-dentaires-331040"
    }
   ],
-  "GROUPE LEPINE": [],
+  "GROUPE LEPINE": [
+   {
+    "titre": "Information n° R2607057 destinée aux pharmacies d'usage intérieur",
+    "source": "ansm.sante",
+    "date": "2026-03-11",
+    "url": "https://ansm.sante.fr/informations-de-securite/obturateur-centro-medullaire-a-ciment-orthopedie-obturateur-diaphysaire-airplug-t10-t12-groupe-lepine"
+   },
+   {
+    "titre": "Information n° R2603233 destinée aux établissements de santé",
+    "source": "ansm.sante",
+    "date": "2026-02-04",
+    "url": "https://ansm.sante.fr/informations-de-securite/implant-main-orthopedie-tige-metacarpienne-maia-t8s-groupe-lepine"
+   },
+   {
+    "titre": "Groupe Lépine: projet de 200 millions à Saint-Martin",
+    "source": "LaPresse",
+    "date": "2014-02-10",
+    "url": "https://www.lapresse.ca/affaires/economie/immobilier/201402/10/01-4737210-groupe-lepine-projet-de-200-millions-a-saint-martin.php"
+   },
+   {
+    "titre": "Groupe Lépine : Le fabricant se renforce à Genay",
+    "source": "Le Journal des Entreprises",
+    "date": "2009-03-05",
+    "url": "https://www.lejournaldesentreprises.com/article/groupe-lepine-le-fabricant-se-renforce-genay-52889"
+   }
+  ],
   "Gi Group France": [],
   "HORIBA ABX SAS": [
    {
@@ -261,12 +354,6 @@
     "source": "ansm.sante",
     "date": "2024-04-08",
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
-   },
-   {
-    "titre": "Horiba ABX Pentra 60C+ User manual",
-    "source": "archive",
-    "date": "2020-05-19",
-    "url": "https://archive.org/details/manual_Horiba_ABX_Pentra_60C_User_manual"
    },
    {
     "titre": "Horiba ABX Micros 60 User Manual",
@@ -281,12 +368,19 @@
     "url": "https://ansm.sante.fr/informations-de-securite/hematologie-automate-yumizen-h2500-horiba-abx"
    },
    {
+    "titre": "HORIBA ABX Introduces Laboratory Automation Systems",
+    "source": "BioSpace",
+    "date": "2008-10-30",
+    "url": "https://www.biospace.com/b-horiba-abx-b-introduces-laboratory-automation-systems"
+   },
+   {
     "titre": "Horiba ABX mise sur les réactifs",
     "source": "L'Usine Nouvelle",
     "date": "2007-07-03",
     "url": "https://www.usinenouvelle.com/article/horiba-abx-mise-sur-les-reactifs.N19270"
    }
   ],
+  "INNOTHERA CORPORATE SERVICES": [],
   "LABORATOIRES URGO HEALTHCARE": [
    {
     "titre": "Humexlib état grippal : deux lots rappelés pour une erreur d’étiquetage en braille",
@@ -327,10 +421,10 @@
     "url": "https://www.prnewswire.com/news-releases/lhh-recruitment-solutions-named-by-forbes-as-one-of-americas-dream-employers-2025-302319755.html"
    },
    {
-    "titre": "Anthony Maldera, LHH Recruitment Solutions : « Les candidats répondent huit fois plus aux offres d’emploi affichant une rémunération »",
-    "source": "cadremploi",
-    "date": "2023-01-15",
-    "url": "https://www.cadremploi.fr/editorial/actualites/actu-emploi/paroles-de-pro-anthony-maldera-lhh-recruitment-solutions-recrutements-2023"
+    "titre": "LHH RECRUITMENT SOLUTIONS EST RECONNU PAR FORBES COMME L'UN DES MEILLEURS EMPLOYEURS POUR LES FEMMES EN 2024",
+    "source": "Newswire",
+    "date": "2024-07-29",
+    "url": "https://www.newswire.ca/fr/news-releases/lhh-recruitment-solutions-est-reconnu-par-forbes-comme-l-un-des-meilleurs-employeurs-pour-les-femmes-en-2024-839966991.html"
    }
   ],
   "Le Mercato de l'Emploi": [],
@@ -366,9 +460,53 @@
     "url": "https://www.prnewswire.com/fr/communiques-de-presse/manpower-france-fait-confiance-a-kyndryl-pour-l-accompagner-dans-la-transformation-digitale-de-ses-applications-855509860.html"
    }
   ],
-  "MAYOLY": [],
+  "MAYOLY": [
+   {
+    "titre": "Le laboratoire Mayoly relocalise en France la production de colchicine, un médicament essentiel contre la goutte",
+    "source": "Le Monde.fr",
+    "date": "2026-06-23",
+    "url": "https://www.lemonde.fr/economie/article/2026/06/23/le-laboratoire-mayoly-relocalise-en-france-la-production-de-colchicine-un-medicament-essentiel-contre-la-goutte_6708616_3234.html"
+   },
+   {
+    "titre": "Mayoly mise sur la France",
+    "source": "pharmaceutiques",
+    "date": "2025-11-21",
+    "url": "https://pharmaceutiques.com/actualites/entreprises/mayoly-mise-sur-la-france/"
+   },
+   {
+    "titre": "L'entreprise Mayoly inaugure une nouvelle ligne de production sur son site de L'Isle-sur-la-Sorgue",
+    "source": "La Provence",
+    "date": "2025-10-29",
+    "url": "https://www.laprovence.com/article/economie/62981805332726/lentreprise-mayoly-inaugure-une-nouvelle-ligne-de-production-sur-son-site-de-lisle-sur-la-sorgue"
+   },
+   {
+    "titre": "À L’Isle-sur-la-Sorgue, Mayoly associe innovation industrielle et croissance",
+    "source": "mesinfos",
+    "date": "2025-10-16",
+    "url": "https://mesinfos.fr/84800-lisle-sur-la-sorgue/a-l-isle-sur-la-sorgue-mayoly-associe-innovation-industrielle-et-croissance-231852.html"
+   },
+   {
+    "titre": "Gaël Chalvon-Demersay (Mayoly) : Soulager les salles d'attentes",
+    "source": "decideurs-magazine",
+    "date": "2025-10-12",
+    "url": "https://www.decideurs-magazine.com/innovation-sante/62150-gael-chalvon-demersay-mayoly-soulager-les-salles-d-attentes.html"
+   }
+  ],
   "MEGA BIO PHARMA": [],
-  "MMLS- M2LS- M2I LIFE SCIENCES": [],
+  "Manpower": [
+   {
+    "titre": "Manpower Planning and Development Process",
+    "source": "Houston Chronicle",
+    "date": "2011-07-18",
+    "url": "https://smallbusiness.chron.com/manpower-planning-development-process-14690.html"
+   },
+   {
+    "titre": "What Is Manpower Utilization?",
+    "source": "Houston Chronicle",
+    "date": "2011-07-14",
+    "url": "https://smallbusiness.chron.com/manpower-utilization-13122.html"
+   }
+  ],
   "Michael Page": [
    {
     "titre": "Dana White tranche définitivement sur l’avenir de Michael Page à l’UFC",
@@ -381,6 +519,12 @@
     "source": "actumma",
     "date": "2026-09-07",
     "url": "https://www.actumma.com/michael-venom-page-veut-se-racheter-apres-setre-fait-huer-a-lufc-paris/191249/"
+   },
+   {
+    "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
+    "source": "ufc-fr",
+    "date": "2026-09-05",
+    "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
    }
   ],
   "RH PARTNERS": [
@@ -477,6 +621,12 @@
    }
   ],
   "Talents Commerciaux": [
+   {
+    "titre": "1 628 offres d'emploi Gestionnaire grands comptes",
+    "source": "cadremploi",
+    "date": "2026-09-16",
+    "url": "https://www.cadremploi.fr/emploi/liste-offres/q-gestionnaire-grands-comptes"
+   },
    {
     "titre": "[Les Benchmarks du Business 2026] Les solutions de recrutement de talents commerciaux",
     "source": "Actionco",

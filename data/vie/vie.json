@@ -1,12 +1,12 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
    "annoncees": 77,
    "lues": 77,
-   "sante": 11
+   "sante": 10
   },
   {
    "recherche": "pharma",
@@ -22,16 +22,16 @@
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 29,
-   "lues": 29,
+   "annoncees": 30,
+   "lues": 30,
    "sante": 2
   }
  ],
  "incompletes": [],
  "nb_offres": 123,
- "nb_sante": 23,
- "nb_sante_marketing": 8,
- "nb_fonctions": 48,
+ "nb_sante": 22,
+ "nb_sante_marketing": 7,
+ "nb_fonctions": 50,
  "offres": [
   {
    "id": "247270",
@@ -138,28 +138,6 @@
    "publiee": "2026-10-29",
    "expire": "2026-11-28",
    "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "248354",
-   "entreprise": "SERVIER INTERNATIONAL",
-   "intitule": "Junior Omnichannel Project Manager (H/F)",
-   "lieu": "BELGIQUE - BRUXELLES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248354",
-   "extrait": "As a leading French pharmaceutical company, we specialize in prescription medicines. We generate 92% of our sales internationally and have numerous subsidiaries abroad. We are seeking a VIE participant for our subsidiary based in Belgium. WHAT YOU WILL DO • Support the local implementation of...",
-   "sante": true,
-   "fonctions": [
-    "marketing",
-    "gestion de projet"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-16",
-   "expire": "2026-12-16",
-   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -606,6 +584,48 @@
    "marketing": true
   },
   {
+   "id": "249162",
+   "entreprise": "J2S3",
+   "intitule": "Strategic Account Executive (H/F)",
+   "lieu": "PORTUGAL - LISBONNE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249162",
+   "extrait": "En tant que Sales Account Executive junior, tu feras partie d’une équipe de 5 sales et KAM qui sont des tops *performers* et experts de la vente saas B2B. Ton rôle sera de générer des leads, de répondre aux besoins du prospect puis de les...",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-07",
+   "expire": "2027-01-06",
+   "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
+   "id": "249163",
+   "entreprise": "J2S3",
+   "intitule": "Strategic Account Manager (H/F)",
+   "lieu": "PORTUGAL - LISBONNE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249163",
+   "extrait": "# Le poste En relation directe avec le CEO de MerciApp et l’équipe KAM, ton rôle sera de réaliser différentes missions liées à la relation client et de prendre en main un portefeuille de clients pour le faire grandir. Voici la répartition de ton temps...",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "chef de produit"
+   ],
+   "publiee": "2026-12-07",
+   "expire": "2027-01-06",
+   "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
    "id": "247013",
    "entreprise": "KYKA GROUP",
    "intitule": "Growth Manager (H/F)",
@@ -972,6 +992,27 @@
    "marketing": true
   },
   {
+   "id": "238017",
+   "entreprise": "SQUARE",
+   "intitule": "Business Manager - Bruxelles (H/F)",
+   "lieu": "BELGIQUE - BRUXELLES",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/238017",
+   "extrait": "Square Management Belgium is part of Square Management Group of over 900 consultants. Our strategy and organization consulting firm has experienced one of the strongest growth rates in its market over the past 15 years. It operates in 10 practices that concentrate the expertise of...",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-07",
+   "expire": "2027-01-06",
+   "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
    "id": "246470",
    "entreprise": "SQUARE",
    "intitule": "Business Manager (H/F)",
@@ -1202,6 +1243,22 @@
    "marketing": false
   },
   {
+   "id": "247145",
+   "entreprise": "UCB PHARMA",
+   "intitule": "Bioprocess Engineer Junior (H/F)",
+   "lieu": "BELGIQUE - BRAINE L ALLEUD",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/247145",
+   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "pharma"
+   ],
+   "marketing": false
+  },
+  {
    "id": "249069",
    "entreprise": "UCB PHARMA",
    "intitule": "Raw Materials Associate Scientist (H/F)",
@@ -1267,22 +1324,6 @@
    "marketing": false
   },
   {
-   "id": "247145",
-   "entreprise": "UCB PHARMA",
-   "intitule": "Bioprocess Engineer Junior (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247145",
-   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
-   ],
-   "marketing": false
-  },
-  {
    "id": "247005",
    "entreprise": "UCB PHARMA",
    "intitule": "Associate Scientist (H/F)",
@@ -1327,22 +1368,6 @@
    "fonctions": [],
    "recherches": [
     "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "245314",
-   "entreprise": "ALLIO FRANCE",
-   "intitule": "Field engineer - Ingénieur terrain (H/F)",
-   "lieu": "PORTUGAL - MARINHA GRANDE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/245314",
-   "extrait": "Présentation de la société : Spécialiste de la conception et de la réalisation complète d’outillages dans les secteurs de l'automobile, de l'aéronautique, du ferroviaire ainsi que dans d'autres secteurs industriels, ALLIO GROUP propose à ses clients, comprenant de grands acteurs et des donneurs d'or",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
    ],
    "marketing": false
   },
@@ -1475,54 +1500,6 @@
    "marketing": false
   },
   {
-   "id": "248032",
-   "entreprise": "BOSTIK SA",
-   "intitule": "Agentic Commerce Automation Specialist (H/F)",
-   "lieu": "PAYS-BAS - OOSTERHOUT",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248032",
-   "extrait": "The Agentic Commerce Automation Specialist will support the transformation of Bostik's digital commerce operations through the deployment of automation, AI-driven workflows, and data-driven decision making across global markets. Key activities include: - Supporting and optimizing commerce operations",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247931",
-   "entreprise": "BOSTIK SA",
-   "intitule": "R&D Chemist - UV-Curable Adhesive Technologies (H/F)",
-   "lieu": "ALLEMAGNE - MAXDORF",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247931",
-   "extrait": "As a VIE R&D Chemist, you will : - Contribute to the development, optimization, and validation of UV-curable adhesive systems and support the continuous improvement of existing products. - Assist in designing, performing, and analyzing laboratory experiments to develop new formulations and evaluate ",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247927",
-   "entreprise": "BOSTIK SA",
-   "intitule": "R&D Chemist - Epoxy Adhesive Technologies (H/F)",
-   "lieu": "ALLEMAGNE - KARLSBAD",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247927",
-   "extrait": "As a VIE R&D Chemist, you will : - Contribute to the development, optimization, and validation of innovative epoxy adhesive systems, with a particular focus on thermally and electrically conductive technologies for demanding industrial applications. You will support the continuous improvement of exi",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248717",
    "entreprise": "CAR DATA",
    "intitule": "Juriste droit des Affaires & contrats commerciaux - RGPD (h/f)",
@@ -1616,6 +1593,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249234",
+   "entreprise": "COLLABORATION BETTERS THE WORLD",
+   "intitule": "ESG Officer (H/F)",
+   "lieu": "BELGIQUE - BRUXELLES",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249234",
+   "extrait": "Bienvenue chez CBTW, notre global tech compagny, où nous exploitons le pouvoir de la collaboration pour créer et fournir des solutions technologiques et business innovantes. Chez CBTW, nous nous engageons à fournir des solutions technologiques à forte valeur ajoutée, avec des modes d’engagement agil",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -2112,6 +2105,22 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "242657",
+   "entreprise": "SQUARE",
+   "intitule": "Consultant (H/F)",
+   "lieu": "BELGIQUE - BRUXELLES",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/242657",
+   "extrait": "Rejoignez Square Management Belgium : Une Opportunité Unique pour les Talents Ambitieux 🌟 Pourquoi Square Management Belgium ? Square Management Belgium est le cabinet de référence dans le secteur financier. Avec une équipe de 100 consultants experts, nous accompagnons nos clients dans leurs projets",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },

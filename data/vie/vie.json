@@ -1,37 +1,37 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 77,
-   "lues": 77,
-   "sante": 10
+   "annoncees": 81,
+   "lues": 81,
+   "sante": 11
   },
   {
    "recherche": "pharma",
-   "annoncees": 9,
-   "lues": 9,
-   "sante": 7
+   "annoncees": 8,
+   "lues": 8,
+   "sante": 6
   },
   {
    "recherche": "santé",
-   "annoncees": 23,
-   "lues": 23,
-   "sante": 7
+   "annoncees": 24,
+   "lues": 24,
+   "sante": 8
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 30,
-   "lues": 30,
-   "sante": 2
+   "annoncees": 31,
+   "lues": 31,
+   "sante": 3
   }
  ],
  "incompletes": [],
- "nb_offres": 123,
- "nb_sante": 22,
- "nb_sante_marketing": 7,
- "nb_fonctions": 50,
+ "nb_offres": 127,
+ "nb_sante": 23,
+ "nb_sante_marketing": 8,
+ "nb_fonctions": 53,
  "offres": [
   {
    "id": "247270",
@@ -53,6 +53,27 @@
    "publiee": "2026-11-17",
    "expire": "2026-12-17",
    "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
+   "id": "249254",
+   "entreprise": "L'AIR LIQUIDE SOCIETE ANONYME POUR L'ETUDE ET L'EXPLOITATION DES PROCEDES GEORGES CLAUDE",
+   "intitule": "Product Management & Performance analyst (H/F)",
+   "lieu": "MAROC - CASABLANCA",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249254",
+   "extrait": "How will you CONTRIBUTE and GROW? Air Liquide’s ambition is to deliver a “best in class” industrial performance. Industrial performance consists of providing our customers and patients with products that meet their satisfaction in terms of quality and sustainability, as well as safe, reliable and...",
+   "sante": true,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-08",
+   "expire": "2027-01-07",
+   "debut": "2027-04-01",
    "marketing": true
   },
   {
@@ -285,6 +306,27 @@
    "publiee": "2026-11-09",
    "expire": "2026-12-09",
    "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
+   "id": "249003",
+   "entreprise": "CARLO GAVAZZI SARL",
+   "intitule": "Product Manager (H/F)",
+   "lieu": "SINGAPOUR - SINGAPOUR",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249003",
+   "extrait": "Contexte & entreprise : Carlo Gavazzi est un groupe international spécialisé dans la conception, la fabrication et la commercialisation de solutions électroniques pour l’automatisation industrielle et du bâtiment. Nos technologies comprennent notamment les capteurs, relais, systèmes de gestion de l’",
+   "sante": false,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-08",
+   "expire": "2027-01-07",
+   "debut": "2027-04-01",
    "marketing": true
   },
   {
@@ -626,27 +668,6 @@
    "marketing": true
   },
   {
-   "id": "247013",
-   "entreprise": "KYKA GROUP",
-   "intitule": "Growth Manager (H/F)",
-   "lieu": "MAURICE - MOKA",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247013",
-   "extrait": "Rattaché à la directrice marketing au sein de l’équipe Marketing vous contribuerez à la croissance du groupe de manière rentable; vous pilotez les canaux d'acquisition et arbitrez les budgets selon le CAC et la contribution, pour attirer les bons clients au meilleur coût. Vous développez...",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-10",
-   "expire": "2026-12-10",
-   "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
    "id": "246537",
    "entreprise": "KYKA GROUP",
    "intitule": "Growth Manager (H/F)",
@@ -665,6 +686,27 @@
    "publiee": "2026-11-13",
    "expire": "2026-12-13",
    "debut": "2027-01-01",
+   "marketing": true
+  },
+  {
+   "id": "247013",
+   "entreprise": "KYKA GROUP",
+   "intitule": "Growth Manager (H/F)",
+   "lieu": "MAURICE - MOKA",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/247013",
+   "extrait": "Rattaché à la directrice marketing au sein de l’équipe Marketing vous contribuerez à la croissance du groupe de manière rentable; vous pilotez les canaux d'acquisition et arbitrez les budgets selon le CAC et la contribution, pour attirer les bons clients au meilleur coût. Vous développez...",
+   "sante": false,
+   "fonctions": [
+    "digital"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-11-10",
+   "expire": "2026-12-10",
+   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -1034,6 +1076,27 @@
    "marketing": true
   },
   {
+   "id": "249207",
+   "entreprise": "TELCO OI",
+   "intitule": "BUSINESS DEVELOPET (H/F)",
+   "lieu": "MADAGASCAR - ANTANANARIVO",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249207",
+   "extrait": "PRESENTATION DE LA SOCIETE : Axian Properties est le pôle immobilier du groupe panafricain AXIAN. Présent principalement à Madagascar et en expansion sur plusieurs géographies africaines, Axian Properties regroupe des expertises intégrées autour de l’investissement, de la promotion, de la gestion d’",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-08",
+   "expire": "2027-01-07",
+   "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
    "id": "247297",
    "entreprise": "V02 GROUP",
    "intitule": "CONSULTANT FONCTIONNEL CRM SALESFORCE (H/F)",
@@ -1098,6 +1161,22 @@
    "marketing": true
   },
   {
+   "id": "249256",
+   "entreprise": "ALTEN",
+   "intitule": "Qualification & Validation - Life Sciences (H/F)",
+   "lieu": "BELGIQUE - BRUXELLES",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249256",
+   "extrait": "Leader de l'Ingénierie et des Services informatiques aux entreprises, ALTEN compte près de 60 000 collaborateurs, dont 88% d'ingénieurs. Présent dans plus de 30 pays, le Groupe accompagne les stratégies de développement de ses clients dans les domaines de l'innovation, de la R&D et des...",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "249084",
    "entreprise": "BIOCODEX",
    "intitule": "Supply chain Analyst - All Genders (H/F)",
@@ -1110,6 +1189,23 @@
    "fonctions": [],
    "recherches": [
     "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249283",
+   "entreprise": "BOIRON FRERES",
+   "intitule": "V.I.E. UK Foodservice Market Development Assistant H/F (H/F)",
+   "lieu": "ROYAUME-UNI - LONDRES",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249283",
+   "extrait": "Based in London and working under the guidance of the UK Manager and the wider European team, the V.I.E. will contribute to the development of Les vergers Boiron within the UK foodservice and hospitality market. This international assignment offers the opportunity to acquire practical experience...",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "marketing",
+    "chef de produit"
    ],
    "marketing": false
   },
@@ -1211,22 +1307,6 @@
    "marketing": false
   },
   {
-   "id": "248884",
-   "entreprise": "SANOFI WINTHROP INDUSTRIE",
-   "intitule": "Logistics Engineering Analyst (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248884",
-   "extrait": "About the job As Logistics Engineering Analyst VIE within our Supply Chain team, you will support the ongoing transformation of Sanofi's export platforms in Germany and France, which serve as critical distribution centers exporting to regional distribution hubs and markets across Europe and beyond. ",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248714",
    "entreprise": "SANOFI WINTHROP INDUSTRIE",
    "intitule": "Bench Scientist - Mass Spectrometry (H/F)",
@@ -1324,22 +1404,6 @@
    "marketing": false
   },
   {
-   "id": "247005",
-   "entreprise": "UCB PHARMA",
-   "intitule": "Associate Scientist (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247005",
-   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248378",
    "entreprise": "ACALY",
    "intitule": "DESSINATEUR MECANIQUE (H/F)",
@@ -1368,6 +1432,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249252",
+   "entreprise": "AIRBUS",
+   "intitule": "2027_VIE Canada Communications Advisor - H/F (H/F)",
+   "lieu": "CANADA - FORT ERIE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249252",
+   "extrait": "Description du poste : Le Volontariat International en Entreprise est un programme unique au monde sponsorisé par les Ministères français de l’Europe et des Affaires Etrangères, du Ministère de l’Economie et des Finances et du Ministère de la Transition écologique et de la Cohésion des...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },

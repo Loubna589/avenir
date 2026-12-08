@@ -1,19 +1,19 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ANAP": [
    {
-    "titre": "Avec son nouveau plan de performance, l’hôpital de Manosque veut remettre ses comptes rouge écarlate dans le vert",
-    "source": "La Provence",
-    "date": "2026-12-04",
-    "url": "https://www.laprovence.com/article/region/1452394062749414/avec-son-nouveau-plan-de-performance-l-hopital-de-manosque-veut-remettre-ses-comptes-rouge-ecarlate-dans-le-vert"
+    "titre": "Masterclass PerfEHPAD : des échanges entre directions pour agir concrètement",
+    "source": "bourgogne-franche-comte.ars.sante",
+    "date": "2026-12-08",
+    "url": "https://www.bourgogne-franche-comte.ars.sante.fr/masterclass-perfehpad-des-echanges-entre-directions-pour-agir-concretement"
    },
    {
-    "titre": "Ruptures de parcours : l'Anap déploie sa boîte à outils",
-    "source": "ash",
-    "date": "2026-03-08",
-    "url": "https://www.ash.tm.fr/management-reseaux/ruptures-de-parcours-lanap-deploie-sa-boite-a-outils-972494.php"
+    "titre": "Agir VSS Santé : l'application pour agir contre les violences sexistes et sexuelles au travail, en établissements sanitaires et médico-sociaux",
+    "source": "Agence régionale de santé Bretagne",
+    "date": "2026-12-07",
+    "url": "https://www.bretagne.ars.sante.fr/agir-vss-sante-lapplication-pour-agir-contre-les-violences-sexistes-et-sexuelles-au-travail-en"
    },
    {
     "titre": "L'Anap aide à évaluer les coûts des travaux liés à l'amélioration des locaux sanitaires",
@@ -36,10 +36,22 @@
   ],
   "Achil.": [
    {
+    "titre": "Customer Success Manager – Mobilité électrique (H/F/X)",
+    "source": "cadremploi",
+    "date": "2026-10-16",
+    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156552180967978769"
+   },
+   {
     "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
     "source": "journaldesfemmes",
     "date": "2026-07-24",
     "url": "https://www.journaldesfemmes.fr/prenoms/achil/prenom-64199"
+   },
+   {
+    "titre": "ACHIL KOMODO",
+    "source": "Infoconcert.com",
+    "date": "2026-04-25",
+    "url": "https://www.infoconcert.com/artiste/achil-komodo-34314/concerts"
    },
    {
     "titre": "Monocoque habitable | Achil 1300 Alu",
@@ -52,18 +64,6 @@
     "source": "hudl",
     "date": "2022-10-06",
     "url": "https://www.hudl.com/profile/17702628"
-   },
-   {
-    "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
-    "source": "Ladepeche.fr",
-    "date": "2019-03-01",
-    "url": "https://www.ladepeche.fr/2019/03/01/lachil-cafe-debranche-ses-guitares-et-ferme-son-rideau,8044098.php"
-   },
-   {
-    "titre": "SAVINES-LE-LAC / HOMMAGE Achil de Panaskhet, reconstructeur du village, est décédé... la disparition de l'architecte de Savines",
-    "source": "Le Dauphiné Libéré",
-    "date": "2010-05-08",
-    "url": "https://www.ledauphine.com/haute-provence/2010/05/08/achil-de-panaskhet-reconstructeur-du-village-est-decede...-la-disparition-de-l-architecte-de-savines"
    }
   ],
   "Advanced Medical Solutions (France) SAS": [
@@ -100,46 +100,31 @@
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
    },
    {
-    "titre": "Ajinomoto (Malaysia) Berhad publie ses résultats pour le deuxième trimestre et le semestre clos le 30 septembre 2026",
-    "source": "Zonebourse",
-    "date": "2026-11-26",
-    "url": "https://www.zonebourse.com/actualite-bourse/ajinomoto-malaysia-berhad-publie-ses-resultats-pour-le-deuxieme-trimestre-et-le-semestre-clos-le-3-ce7851d9d98af421"
+    "titre": "Ajinomoto Oyakata rozwija markę na podstawie badań, innowacji i doświadczeń",
+    "source": "marketingprzykawie",
+    "date": "2026-12-03",
+    "url": "https://marketingprzykawie.pl/espresso/ajinomoto-oyakata-rozwija-marke-na-podstawie-badan-innowacji-i-doswiadczen/"
    },
    {
-    "titre": "2802 - Ajinomoto Co., Inc.",
-    "source": "Investing",
-    "date": "2026-11-25",
-    "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
+    "titre": "Pasca-Insiden Laka Kerja, PT Ajinomoto Indonesia Bakal Evaluasi K3 dan Fokus Pulihkan Empat Pekerja",
+    "source": "Radar Mojokerto",
+    "date": "2026-12-02",
+    "url": "https://radarmojokerto.jawapos.com/mojokerto/2612020015/pasca-insiden-laka-kerja-pt-ajinomoto-indonesia-bakal-evaluasi-k3-dan-fokus-pulihkan-empat-pekerja"
    },
    {
-    "titre": "Test Ajinomoto : 292 produits Imo Mochi et Oyaki gratuits",
-    "source": "echantillonsclub",
-    "date": "2026-11-05",
-    "url": "https://www.echantillonsclub.com/222683-test-ajinomoto-produits-imo-mochi-oyaki-gratuits.html"
+    "titre": "[Ajinomoto] Complete Guide to New Graduate Job Hunting | Company Analysis, Entry Sheet, Interviews, Motivation Statement PDF",
+    "source": "note",
+    "date": "2026-11-30",
+    "url": "https://note.com/clean_auk3643/n/n5316212c381a?hl=en"
    },
    {
-    "titre": "Michelin industrialise son projet de production de molécules par fermentation DragonFly sur le site d’Ajinomoto à Nesle",
-    "source": "L'Usine Nouvelle",
-    "date": "2026-10-09",
-    "url": "https://www.usinenouvelle.com/biosource/produits-biosources/michelin-industrialise-son-projet-de-production-de-molecules-par-fermentation-dragonfly-sur-le-site-dajinomoto-a-nesle.OKPO6PTMBVDSFNWBEZHRI6GZ5A.html"
+    "titre": "Ajinomoto: Ο κολοσσός των τροφίμων που ποντάρει στα ηλεκτρονικά",
+    "source": "iaxia",
+    "date": "2026-11-30",
+    "url": "https://www.iaxia.gr/money-talks/ajinomoto-o-kolossos-ton-trofimon-pou-pontarei-sta-ilektronika/"
    }
   ],
-  "Bureau des Talents": [
-   {
-    "titre": "Qui sont les cinq nouveaux animateurs qui rejoignent le Bureau des talents et arts réunis de Flayosc ? On vous les présente",
-    "source": "Nice-Matin",
-    "date": "2026-05-07",
-    "url": "https://www.nicematin.com/societe/vie-locale/qui-sont-les-cinq-nouveaux-animateurs-qui-rejoignent-le-bureau-des-talents-et-arts-reunis-de-flayosc-on-vous-les-presente-10679873"
-   }
-  ],
-  "CENTRE HOSPITALIER CASTELNAUDARY JEAN PI": [],
   "Collective.work": [
-   {
-    "titre": "Collective.work, Jump, Aria : ces start-up qui veulent simplifier la vie des indépendants",
-    "source": "Les Echos Patrimoine",
-    "date": "2022-03-28",
-    "url": "https://www.lesechos.fr/start-up/ecosysteme/collectivework-jump-aria-ces-start-up-qui-veulent-simplifier-la-vie-des-independants-1396523"
-   },
    {
     "titre": "Collective.work lève 7 millions pour accélérer une nouvelle organisation du travail",
     "source": "L'Usine Nouvelle",
@@ -157,12 +142,6 @@
     "source": "Maddyness",
     "date": "2021-12-08",
     "url": "https://www.maddyness.com/2021/12/09/collective-work-offre-freelance-levee/"
-   },
-   {
-    "titre": "[SEED] Collective.work lève 7 millions d’euros pour permettre aux freelances de travailler en équipe",
-    "source": "FrenchWeb",
-    "date": "2021-12-08",
-    "url": "https://www.frenchweb.fr/seed-collective-work-leve-7-millions-deuros-pour-permettre-aux-freelances-de-travailler-en-equipe/430796"
    }
   ],
   "DIGITAL MED": [],
@@ -176,7 +155,7 @@
    {
     "titre": "« Je ne suis pas là pour faire le gendarme » : à la tête des hôpitaux de Paca, Agnès Buzyn veut « jouer collectif »",
     "source": "Nice-Matin",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "url": "https://www.nicematin.com/sante/je-ne-suis-pas-la-pour-faire-le-gendarme-a-la-tete-des-hopitaux-de-paca-agnes-buzyn-veut-jouer-collectif-10771579"
    },
    {
@@ -198,64 +177,8 @@
     "url": "https://haititempo.com/fifa-accorde-6-mois-supplementaires-au-comite-de-normalisation-de-la-fhf/"
    }
   ],
-  "Fed Business": [
-   {
-    "titre": "David Guyot (Fed Business) : « Responsable marketing digital, un profil recherché »",
-    "source": "Emarketing",
-    "date": "2013-02-12",
-    "url": "https://www.e-marketing.fr/Thematique/management-1090/Breves/David-Guyot-Fed-Business-Responsable-marketing-digital-profil-recherche-184471.htm"
-   },
-   {
-    "titre": "Fed Business se positionne sur le secteur du recrutement de commerciaux",
-    "source": "Actionco",
-    "date": "2012-11-29",
-    "url": "https://www.actionco.fr/Action-Commerciale/Article/Fed-Business-se-positionne-sur-le-secteur-du-recrutement-de-commerciaux-45045-1.htm"
-   },
-   {
-    "titre": "Recrutement : création de Fed Business",
-    "source": "Emarketing",
-    "date": "2012-11-15",
-    "url": "https://www.e-marketing.fr/Thematique/management-1090/Breves/Recrutement-creation-Fed-Business-185686.htm"
-   },
-   {
-    "titre": "Fed Business, nouveau venu dans le secteur du recrutement de profils commerciaux",
-    "source": "Actionco",
-    "date": "2012-10-22",
-    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Fed-Business-nouveau-venu-dans-secteur-recrutement-profils-commerciaux-195258.htm"
-   }
-  ],
-  "Fizimed": [
-   {
-    "titre": "Fizimed, la start-up pionnière de la santé intime connectée",
-    "source": "bigmedia.bpifrance",
-    "date": "2025-05-14",
-    "url": "https://bigmedia.bpifrance.fr/nos-actualites/fizimed-la-start-pionniere-de-la-sante-intime-connectee"
-   },
-   {
-    "titre": "Fizimed : 4 millions d'euros pour révolutionner la santé des femmes",
-    "source": "ici",
-    "date": "2025-04-08",
-    "url": "https://www.ici.fr/emissions/actualites-rhenanes-sur-le-net/l-entreprise-fizimed-leve-4-millions-d-euros-pour-des-produits-a-l-attention-des-femmes-5389144"
-   },
-   {
-    "titre": "FIZIMED collecte 4 M€ pour la santé féminine",
-    "source": "Fusacq",
-    "date": "2025-03-27",
-    "url": "https://www.fusacq.com/buzz/fizimed-collecte-4-m-pour-la-sante-feminine-a252456_fr_"
-   },
-   {
-    "titre": "Fizimed lève 4M€ auprès du Fonds Patient Autonome géré par Bpifrance, UNIQA et UI Investissement afin d’accélérer son expansion internationale",
-    "source": "presse.bpifrance",
-    "date": "2025-03-13",
-    "url": "https://presse.bpifrance.fr/fizimed-leve-4meur-aupres-du-fonds-patient-autonome-gere-par-bpifrance-uniqa-et-ui-investissement-afin-daccelerer-son-expansion-internationale"
-   },
-   {
-    "titre": "Fizimed et Cephalgo récompensées à Strasbourg par le concours Digital InPulse de Huawei",
-    "source": "Maddyness",
-    "date": "2022-11-04",
-    "url": "https://www.maddyness.com/2022/11/04/digital-inpulse-fizimed-cephalgo-lille/"
-   }
-  ],
+  "Fed Business": [],
+  "Fizimed": [],
   "Forums Talents Handicap": [],
   "GENOWAY": [
    {
@@ -356,10 +279,10 @@
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
    },
    {
-    "titre": "Horiba ABX Micros 60 User Manual",
+    "titre": "Horiba ABX Pentra 60C+ User manual",
     "source": "archive",
-    "date": "2020-05-18",
-    "url": "https://archive.org/details/manual_Horiba_ABX_Micros_60_User_Manual"
+    "date": "2020-05-19",
+    "url": "https://archive.org/details/manual_Horiba_ABX_Pentra_60C_User_manual"
    },
    {
     "titre": "Hématologie - Automate Yumizen H2500 - Horiba ABX - Information de sécurité",
@@ -381,6 +304,38 @@
    }
   ],
   "INNOTHERA CORPORATE SERVICES": [],
+  "L'Etincelle RH": [
+   {
+    "titre": "Pour ses quinze ans, L’Étincelle RH s’implante à La Roche-sur-Yon",
+    "source": "informateurjudiciaire",
+    "date": "2025-06-19",
+    "url": "https://www.informateurjudiciaire.fr/actualites/pour-ses-quinze-ans-letincelle-rh-simplante-a-la-roche-sur-yon/"
+   },
+   {
+    "titre": "Le cabinet de recrutement nantais l'Étincelle RH s'implante à La Roche-sur-Yon pour ses 15 ans",
+    "source": "Le Journal des Entreprises",
+    "date": "2025-06-17",
+    "url": "https://www.lejournaldesentreprises.com/breve/le-cabinet-de-recrutement-nantais-letincelle-rh-simplante-la-roche-sur-yon-pour-ses-15-ans-2121790"
+   },
+   {
+    "titre": "L'étincelle RH on X: \"Hola @medicoop_63 Merci pour le follow Joie sur toi. Pour toute la semaine. Minimum. Le mois, l'année même \"",
+    "source": "x",
+    "date": "2021-07-27",
+    "url": "https://x.com/letincellerh/status/1420038983816470528"
+   },
+   {
+    "titre": "RH. L’Étincelle RH accueille un haut-cadre de Oui Care à son capital",
+    "source": "agence-api.ouest-france",
+    "date": "2021-06-23",
+    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/rh-letincelle-rh-accueille-un-haut-cadre-de-oui-care-a-son-capital-f851488f-7028-4bbb-b4e2-7fb9c21151d2"
+   },
+   {
+    "titre": "Recrutement. Le cabinet nantais l’Etincelle RH prend pied à Angers",
+    "source": "agence-api.ouest-france",
+    "date": "2020-11-25",
+    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/recrutement-le-cabinet-nantais-letincelle-rh-prend-pied-a-angers-6e003b0c-3a9d-4bdc-9ea5-9e1f5d43301e"
+   }
+  ],
   "LABORATOIRES URGO HEALTHCARE": [
    {
     "titre": "Humexlib état grippal : deux lots rappelés pour une erreur d’étiquetage en braille",
@@ -396,6 +351,12 @@
    }
   ],
   "LHH RECRUITMENT SOLUTIONS": [
+   {
+    "titre": "LHH Recruitment Solutions Earns Highest Rating on Business Insider’s America’s Top Recruiting Firms 2027 List",
+    "source": "USA TODAY",
+    "date": "2026-12-07",
+    "url": "https://www.usatoday.com/press-release/story/61786/lhh-recruitment-solutions-earns-highest-rating-on-business-insiders-americas-top-recruiting-firms-2027-list/"
+   },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
     "source": "Yahoo Finance",
@@ -419,12 +380,6 @@
     "source": "irblog.prnewswire.com",
     "date": "2024-12-02",
     "url": "https://www.prnewswire.com/news-releases/lhh-recruitment-solutions-named-by-forbes-as-one-of-americas-dream-employers-2025-302319755.html"
-   },
-   {
-    "titre": "LHH RECRUITMENT SOLUTIONS EST RECONNU PAR FORBES COMME L'UN DES MEILLEURS EMPLOYEURS POUR LES FEMMES EN 2024",
-    "source": "Newswire",
-    "date": "2024-07-29",
-    "url": "https://www.newswire.ca/fr/news-releases/lhh-recruitment-solutions-est-reconnu-par-forbes-comme-l-un-des-meilleurs-employeurs-pour-les-femmes-en-2024-839966991.html"
    }
   ],
   "Le Mercato de l'Emploi": [],
@@ -493,38 +448,18 @@
    }
   ],
   "MEGA BIO PHARMA": [],
-  "Manpower": [
-   {
-    "titre": "Manpower Planning and Development Process",
-    "source": "Houston Chronicle",
-    "date": "2011-07-18",
-    "url": "https://smallbusiness.chron.com/manpower-planning-development-process-14690.html"
-   },
-   {
-    "titre": "What Is Manpower Utilization?",
-    "source": "Houston Chronicle",
-    "date": "2011-07-14",
-    "url": "https://smallbusiness.chron.com/manpower-utilization-13122.html"
-   }
-  ],
   "Michael Page": [
+   {
+    "titre": "Khamzat Chimaev et Michael Page s’affronteront à Tbilissi",
+    "source": "Zamin.uz",
+    "date": "2026-12-07",
+    "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
+   },
    {
     "titre": "Dana White tranche définitivement sur l’avenir de Michael Page à l’UFC",
     "source": "actumma",
     "date": "2026-09-09",
     "url": "https://www.actumma.com/dana-white-tranche-definitivement-sur-lavenir-de-michael-page-a-lufc/191457/"
-   },
-   {
-    "titre": "Michael Page réagit aux critiques après avoir été hué à l’UFC Paris : « C’est frustrant d’être… »",
-    "source": "actumma",
-    "date": "2026-09-07",
-    "url": "https://www.actumma.com/michael-venom-page-veut-se-racheter-apres-setre-fait-huer-a-lufc-paris/191249/"
-   },
-   {
-    "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
-    "source": "ufc-fr",
-    "date": "2026-09-05",
-    "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
    }
   ],
   "RH PARTNERS": [
@@ -612,17 +547,9 @@
     "url": "https://www.ouiemagazine.net/2025/06/04/sounduct-leve-3-millions-euros-fabriquer-aides-auditives/"
    }
   ],
-  "TOUTADOM": [
-   {
-    "titre": "Toutadom Services - Philippe Souquières - Franchise Expo Paris 2024",
-    "source": "Observatoire de la franchise",
-    "date": "2024-04-08",
-    "url": "https://www.observatoiredelafranchise.fr/interviews-tout-a-dom-services/toutadom-services-philippe-souquieres-franchise-expo-paris-2024-1901-9666.htm"
-   }
-  ],
   "Talents Commerciaux": [
    {
-    "titre": "1 628 offres d'emploi Gestionnaire grands comptes",
+    "titre": "1 527 offres d'emploi Gestionnaire grands comptes",
     "source": "cadremploi",
     "date": "2026-09-16",
     "url": "https://www.cadremploi.fr/emploi/liste-offres/q-gestionnaire-grands-comptes"
@@ -640,10 +567,10 @@
     "url": "https://www.cadremploi.fr/emploi/liste_offres?fct=30112&ville=elven-56"
    },
    {
-    "titre": "Que faire pour combattre la fuite des talents commerciaux?",
+    "titre": "Talents Commerciaux, les comprendre pour mieux les attirer, les recruter et les engager",
     "source": "Actionco",
-    "date": "2008-01-31",
-    "url": "https://www.actionco.fr/Action-Commerciale/Article/Que-faire-pour-combattre-la-fuite-des-talents-commerciaux--23511-1.htm"
+    "date": "2022-06-28",
+    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Talents-Commerciaux-comprendre-mieux-attirer-recruter-373426.htm"
    }
   ],
   "Yalink": [

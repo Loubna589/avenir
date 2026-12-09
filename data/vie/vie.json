@@ -1,12 +1,12 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 81,
-   "lues": 81,
-   "sante": 11
+   "annoncees": 83,
+   "lues": 83,
+   "sante": 13
   },
   {
    "recherche": "pharma",
@@ -22,16 +22,16 @@
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 31,
-   "lues": 31,
+   "annoncees": 32,
+   "lues": 32,
    "sante": 3
   }
  ],
  "incompletes": [],
- "nb_offres": 127,
- "nb_sante": 23,
+ "nb_offres": 132,
+ "nb_sante": 25,
  "nb_sante_marketing": 8,
- "nb_fonctions": 53,
+ "nb_fonctions": 52,
  "offres": [
   {
    "id": "247270",
@@ -373,6 +373,27 @@
    "marketing": true
   },
   {
+   "id": "248715",
+   "entreprise": "CINE SOCIETY",
+   "intitule": "Chargé(e) de développement commercial Allemagne – logiciels pour le cinéma (H/F)",
+   "lieu": "ALLEMAGNE - BERLIN",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248715",
+   "extrait": "L'entreprise Cinesociety conçoit des solutions de marketing digital pour le cinéma, au service des distributeurs de films et des exploitants de salles. Créée en 2019 à Paris, l'entreprise travaille avec près de 400 cinémas et la quasi-totalité des distributeurs en France. Elle répond à une...",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-09",
+   "expire": "2027-01-08",
+   "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
    "id": "248757",
    "entreprise": "CNH INDUSTRIAL FRANCE",
    "intitule": "Operational Marketing Specialist (H/F)",
@@ -579,28 +600,6 @@
    ],
    "publiee": "2026-10-30",
    "expire": "2026-11-29",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
-   "id": "248190",
-   "entreprise": "HEETCH",
-   "intitule": "CRM Marketing Europe (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248190",
-   "extrait": "Heetch met en relation chauffeurs et passagers sur plusieurs marchés. Après une profonde restructuration, nous sommes aujourd'hui une petite équipe resserrée et agile, avec un seul objectif : remettre l'entreprise sur une trajectoire durable. Ce ne sera pas facile. Mais peu d'endroits te permettront",
-   "sante": false,
-   "fonctions": [
-    "marketing",
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-11",
-   "expire": "2026-12-11",
    "debut": "2027-02-01",
    "marketing": true
   },
@@ -881,6 +880,28 @@
    "marketing": true
   },
   {
+   "id": "249366",
+   "entreprise": "NUMBERLY",
+   "intitule": "Data & Digital Marketing Consultant (H/F)",
+   "lieu": "ETATS-UNIS - NEW YORK -NY-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249366",
+   "extrait": "Description de l'entreprise Numberly est reconnu comme l’un des meilleurs spécialistes mondiaux du Data Marketing avec près de 500 collaborateurs et 11 bureaux dans le monde au service de plus de 300 clients de premier plan (WK Kellogg Co, L’Oréal, Pernod Ricard, LVMH..)..En mettant la...",
+   "sante": false,
+   "fonctions": [
+    "marketing",
+    "digital"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-09",
+   "expire": "2027-01-08",
+   "debut": "2027-04-01",
+   "marketing": true
+  },
+  {
    "id": "248785",
    "entreprise": "OPTIMETRIKS",
    "intitule": "Sales Lead - FieldPro Detect (H/F)",
@@ -1097,49 +1118,6 @@
    "marketing": true
   },
   {
-   "id": "247297",
-   "entreprise": "V02 GROUP",
-   "intitule": "CONSULTANT FONCTIONNEL CRM SALESFORCE (H/F)",
-   "lieu": "CANADA - MONTREAL -QC",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247297",
-   "extrait": "Définir et analyser les besoins du client, Configurer des solutions personnalisées et optimiser les organisations clientes selon les besoins Superviser l’implémentation, collaborer avec nos équipes de développeurs Salesforce Créer des tests et des recettes fonctionnelles, Garantir le suivi, la commu",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-10-27",
-   "expire": "2026-11-26",
-   "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "248267",
-   "entreprise": "WATURA",
-   "intitule": "Customer Success & Marketing Associate (H/F)",
-   "lieu": "ETATS-UNIS - CHICAGO -IL-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248267",
-   "extrait": "Watura est une plateforme SaaS d'origine française qui propose des formations en ligne certifiantes (CEU) destinées aux opérateurs des services publics d'eau potable et d'eaux usées aux États-Unis. L'équipe de conception pédagogique est basée à Paris ; l'entité nord-américaine, basée à Chicago, port",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing",
-    "santé"
-   ],
-   "publiee": "2026-11-12",
-   "expire": "2026-12-12",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
    "id": "248425",
    "entreprise": "YELLOWSCAN",
    "intitule": "INGENIEUR COMMERCIAL TECHNIQUE TOPOGRAPHE (H/F)",
@@ -1173,6 +1151,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249313",
+   "entreprise": "BIOCODEX",
+   "intitule": "Financial Business Partner - All Genders (H/F)",
+   "lieu": "ETATS-UNIS - BEDMINSTER -NJ-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249313",
+   "extrait": "Act with purpose. Innovate with care. At Biocodex, we believe we can be global without being impersonal, demanding without being rigid, and innovative without losing sight of care. As a human-sized pharmaceutical company, we operate with high standards, a strong team mindset, and a clear...",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -1303,6 +1297,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249380",
+   "entreprise": "SANOFI WINTHROP INDUSTRIE",
+   "intitule": "Biostatistician (H/F)",
+   "lieu": "CANADA - TORONTO",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249380",
+   "extrait": "About the job As Biostatistician VIE within our Quality Control team, you will provide statistical expertise that supports the development, validation, and quality of vaccine products. You will support design studies, analyze and interpret data, and build and maintain validated statistical tools, so",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -1452,6 +1462,22 @@
    "marketing": false
   },
   {
+   "id": "245314",
+   "entreprise": "ALLIO FRANCE",
+   "intitule": "Field engineer - Ingénieur terrain (H/F)",
+   "lieu": "PORTUGAL - MARINHA GRANDE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/245314",
+   "extrait": "Présentation de la société : Spécialiste de la conception et de la réalisation complète d’outillages dans les secteurs de l'automobile, de l'aéronautique, du ferroviaire ainsi que dans d'autres secteurs industriels, ALLIO GROUP propose à ses clients, comprenant de grands acteurs et des donneurs d'or",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
    "id": "248723",
    "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
    "intitule": "Product Analyst (H/F)",
@@ -1516,6 +1542,22 @@
    "marketing": false
   },
   {
+   "id": "249367",
+   "entreprise": "B2C ENGINEERING",
+   "intitule": "INGÉNIEUR(E) PROJET AUTOMATION ET INFORMATIQUE INDUSTRIELLE(H/F)",
+   "lieu": "BELGIQUE - LIEGE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249367",
+   "extrait": "Entreprise: B2C ENGINEERING SARL Poste et missions: Ingénieur Projet en Automation et Informatique Industrielle Profil: B²C Engineering, est spécialisé dans l'intégration de solutions d'automation, d'informatique industrielle, de cybersécurité, d'IoT, d'implémentation MES et de comptabilité énergéti",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
    "id": "248527",
    "entreprise": "BEAUTE PRESTIGE INTERNATIONAL",
    "intitule": "Demand Planning Specialist (H/F)",
@@ -1540,6 +1582,22 @@
    "duree": "18 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249021",
    "extrait": "Job Description Summary The VIE Research and Development (R&D) Food Formulation Scientist will play a critical role in creating, improving, and optimizing innovative food products that align with consumer trends, regulatory standards, and company goals. This role involves leveraging advanced scienti",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "247931",
+   "entreprise": "BOSTIK SA",
+   "intitule": "R&D Chemist - UV-Curable Adhesive Technologies (H/F)",
+   "lieu": "ALLEMAGNE - MAXDORF",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/247931",
+   "extrait": "As a VIE R&D Chemist, you will : - Contribute to the development, optimization, and validation of UV-curable adhesive systems and support the continuous improvement of existing products. - Assist in designing, performing, and analyzing laboratory experiments to develop new formulations and evaluate ",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -1741,6 +1799,22 @@
    "marketing": false
   },
   {
+   "id": "248971",
+   "entreprise": "EGIS BATIMENTS INTERNATIONAL",
+   "intitule": "Ingénieur MOEX - Réhabilitation de grands stades (H/F)",
+   "lieu": "MAROC - MARRAKECH",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248971",
+   "extrait": "Au sein du groupe Egis, l'activité Bâtiments International accompagne ses clients dans la conception, l'ingénierie et le pilotage de projets immobiliers complexes à travers le monde. Les équipes interviennent sur des projets emblématiques dans les secteurs des bâtiments tertiaires, de l'hôtellerie, ",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "244796",
    "entreprise": "ETABLISSEMENTS EMILY",
    "intitule": "Démonstrateur & Développeur d’affaires Canada/USA (H/F)",
@@ -1917,22 +1991,6 @@
    "marketing": false
   },
   {
-   "id": "248578",
-   "entreprise": "MECACHROME FRANCE",
-   "intitule": "INGENIEUR PERFORMANCE QUALITE - H/F (H/F)",
-   "lieu": "TUNISIE - FOUCHANA",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248578",
-   "extrait": "Acteur incontournable des pièces élémentaires et sous-ensembles de structure à forte valeur ajoutée, le Groupe Mecachrome accompagne depuis 80 ans les équipementiers et industriels dans les domaines de l’aéronautique, de l’automobile, du sport automobile, de la défense et de l’énergie. S'appuyant su",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248147",
    "entreprise": "MECACHROME FRANCE",
    "intitule": "Controleur de gestion industriel (H/F)",
@@ -2089,6 +2147,22 @@
    "fonctions": [],
    "recherches": [
     "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249363",
+   "entreprise": "ROUTIN",
+   "intitule": "Ingénieur Maintenance Industrielle H/F (H/F)",
+   "lieu": "ETATS-UNIS - EAST HANOVER - NJ-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249363",
+   "extrait": "Contexte Dans le cadre de l’ouverture de notre nouveau site de production aux États-Unis, nous recrutons un ingénieur ou une ingénieure Maintenance Industrielle en V.I.E. pour contribuer à la mise en service et à la montée en cadence des installations de fabrication et de conditionnement...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "chef de produit"
    ],
    "marketing": false
   },
@@ -2270,14 +2344,14 @@
    "marketing": false
   },
   {
-   "id": "246311",
+   "id": "246309",
    "entreprise": "SUMITOMO (SHI) MATERIAL SOLUTIONS EUROPE",
    "intitule": "INGENIEUR(E) SUPPORT TECHNIQUE (H/F)",
-   "lieu": "SINGAPOUR - SINGAPOUR",
+   "lieu": "JAPON - HIGASHIHIROSHIMA",
    "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246311",
-   "extrait": "Entreprise: SUMITOMO (SHI) Material Solutions Europe est une PME innovante située à Gennevilliers - 92 Au sein d'un groupe japonais fabricant d’équipements pour l'industrie du semi-conducteur (Sumitomo Heavy Industries, Ltd.),SUMITOMO (SHI) conçoit, fabrique et installe des systèmes à base de lasers",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/246309",
+   "extrait": "SUMITOMO (SHI) MATERIAL SOLUTIONS EUROPE (SMS-E) est une PME innovante faisant partie du groupe japonais Sumitomo Heavy Industries, Ltd. Basée à Gennevilliers (92230), nous concevons, fabriquons et installons des systèmes à base de lasers ultra-violets de très forte énergie, destinés aux fabricants ",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -2287,14 +2361,14 @@
    "marketing": false
   },
   {
-   "id": "246309",
+   "id": "246311",
    "entreprise": "SUMITOMO (SHI) MATERIAL SOLUTIONS EUROPE",
    "intitule": "INGENIEUR(E) SUPPORT TECHNIQUE (H/F)",
-   "lieu": "JAPON - HIGASHIHIROSHIMA",
+   "lieu": "SINGAPOUR - SINGAPOUR",
    "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246309",
-   "extrait": "SUMITOMO (SHI) MATERIAL SOLUTIONS EUROPE (SMS-E) est une PME innovante faisant partie du groupe japonais Sumitomo Heavy Industries, Ltd. Basée à Gennevilliers (92230), nous concevons, fabriquons et installons des systèmes à base de lasers ultra-violets de très forte énergie, destinés aux fabricants ",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/246311",
+   "extrait": "Entreprise: SUMITOMO (SHI) Material Solutions Europe est une PME innovante située à Gennevilliers - 92 Au sein d'un groupe japonais fabricant d’équipements pour l'industrie du semi-conducteur (Sumitomo Heavy Industries, Ltd.),SUMITOMO (SHI) conçoit, fabrique et installe des systèmes à base de lasers",
    "sante": false,
    "fonctions": [],
    "recherches": [

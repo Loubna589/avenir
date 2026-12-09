@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ANAP": [
@@ -16,16 +16,16 @@
     "url": "https://www.bretagne.ars.sante.fr/agir-vss-sante-lapplication-pour-agir-contre-les-violences-sexistes-et-sexuelles-au-travail-en"
    },
    {
-    "titre": "L'Anap aide à évaluer les coûts des travaux liés à l'amélioration des locaux sanitaires",
-    "source": "infirmiers.com",
-    "date": "2025-07-17",
-    "url": "https://www.infirmiers.com/services/cadre-de-sante/lanap-aide-evaluer-les-couts-des-travaux-lies-lamelioration-des-locaux-sanitaires"
+    "titre": "Restitution du rapport de l'ANAP : un diagnostic qui appelle des actions rapides et structurelles pour l'avenir des hôpitaux de Digne-les-Bains et de Manosque",
+    "source": "paca.ars.sante",
+    "date": "2026-07-10",
+    "url": "https://www.paca.ars.sante.fr/restitution-du-rapport-de-lanap-un-diagnostic-qui-appelle-des-actions-rapides-et-structurelles-pour"
    },
    {
-    "titre": "Gestion des plannings hospitaliers : l’IA remporte le Duel organisé par l’Anap",
-    "source": "Actu IA",
-    "date": "2025-04-02",
-    "url": "https://www.actuia.com/actualite/gestion-des-plannings-hospitaliers-lia-remporte-le-duel-organise-par-lanap/"
+    "titre": "Ruptures de parcours : l'Anap déploie sa boîte à outils",
+    "source": "ash",
+    "date": "2026-03-08",
+    "url": "https://www.ash.tm.fr/management-reseaux/ruptures-de-parcours-lanap-deploie-sa-boite-a-outils-972494.php"
    },
    {
     "titre": "L’Anap et la Commission nationale de psychiatrie s’engagent pour soutenir les établissements psychiatriques",
@@ -68,10 +68,10 @@
   ],
   "Advanced Medical Solutions (France) SAS": [
    {
-    "titre": "Consensus Advanced Medical Solutions Group plc",
+    "titre": "Cotations Advanced Medical Solutions Group plc CBOE",
     "source": "Zonebourse",
-    "date": "2026-09-30",
-    "url": "https://www.zonebourse.com/cours/action/ADVANCED-MEDICAL-SOLUTION-4002045/consensus/"
+    "date": "2026-11-02",
+    "url": "https://www.zonebourse.com/cours/action/ADVANCED-MEDICAL-SOLUTION-4002045/cotations/189325953"
    },
    {
     "titre": "Le britannique Advanced Medical Solutions s'envole après le rachat par H.B. Fuller",
@@ -96,8 +96,14 @@
    {
     "titre": "Cours Ajinomoto Co., Inc.",
     "source": "Zonebourse",
-    "date": "2026-12-03",
+    "date": "2026-12-08",
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
+   },
+   {
+    "titre": "Demonstração de Resultados 2802",
+    "source": "Investing",
+    "date": "2026-12-07",
+    "url": "https://br.investing.com/equities/ajinomoto-co.,-inc.-income-statement"
    },
    {
     "titre": "Ajinomoto Oyakata rozwija markę na podstawie badań, innowacji i doświadczeń",
@@ -106,25 +112,57 @@
     "url": "https://marketingprzykawie.pl/espresso/ajinomoto-oyakata-rozwija-marke-na-podstawie-badan-innowacji-i-doswiadczen/"
    },
    {
-    "titre": "Pasca-Insiden Laka Kerja, PT Ajinomoto Indonesia Bakal Evaluasi K3 dan Fokus Pulihkan Empat Pekerja",
-    "source": "Radar Mojokerto",
-    "date": "2026-12-02",
-    "url": "https://radarmojokerto.jawapos.com/mojokerto/2612020015/pasca-insiden-laka-kerja-pt-ajinomoto-indonesia-bakal-evaluasi-k3-dan-fokus-pulihkan-empat-pekerja"
+    "titre": "Ajinomoto (Malaysia) Berhad publie ses résultats pour le deuxième trimestre et le semestre clos le 30 septembre 2026",
+    "source": "Zonebourse",
+    "date": "2026-11-26",
+    "url": "https://www.zonebourse.com/actualite-bourse/ajinomoto-malaysia-berhad-publie-ses-resultats-pour-le-deuxieme-trimestre-et-le-semestre-clos-le-3-ce7851d9d98af421"
    },
    {
-    "titre": "[Ajinomoto] Complete Guide to New Graduate Job Hunting | Company Analysis, Entry Sheet, Interviews, Motivation Statement PDF",
-    "source": "note",
-    "date": "2026-11-30",
-    "url": "https://note.com/clean_auk3643/n/n5316212c381a?hl=en"
+    "titre": "2802 - Ajinomoto Co., Inc.",
+    "source": "Investing",
+    "date": "2026-11-25",
+    "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
+   }
+  ],
+  "Coactis Santé": [
+   {
+    "titre": "SantéBD : l’information médicale pour tous",
+    "source": "mutualite.fr",
+    "date": "2026-11-02",
+    "url": "https://www.mutualite.fr/actualites/santebd-linformation-medicale-pour-tous/"
    },
    {
-    "titre": "Ajinomoto: Ο κολοσσός των τροφίμων που ποντάρει στα ηλεκτρονικά",
-    "source": "iaxia",
-    "date": "2026-11-30",
-    "url": "https://www.iaxia.gr/money-talks/ajinomoto-o-kolossos-ton-trofimon-pou-pontarei-sta-ilektronika/"
+    "titre": "Véronique Delvolvé-Rosset est la nouvelle coprésidente de Coactis santé",
+    "source": "hospimedia.fr",
+    "date": "2026-09-04",
+    "url": "https://www.hospimedia.fr/actualite/nominations/20260904-qualite-veronique-delvolve-rosset-est-la-nouvelle-copresidente"
+   },
+   {
+    "titre": "Webinaire Coactis Santé : handicaps et vieillissement",
+    "source": "santementale",
+    "date": "2025-09-29",
+    "url": "https://www.santementale.fr/evenement/webinaire-coactis-sante-handicaps-et-vieillissement/"
+   },
+   {
+    "titre": "Webinaire Coactis santé : \"Handicap et cancer\"",
+    "source": "hospimedia.fr",
+    "date": "2025-02-03",
+    "url": "https://www.hospimedia.fr/actualite/agenda/20250127-webinaire-coactis-sante-handicap-et-cancer"
+   },
+   {
+    "titre": "Une BD personnalisable sur l’appareillage auditif (Coactis Santé)",
+    "source": "ouiemagazine",
+    "date": "2025-01-13",
+    "url": "https://www.ouiemagazine.net/2025/01/13/bd-personnalisable-appareillage-auditif-coactis/"
    }
   ],
   "Collective.work": [
+   {
+    "titre": "PARIS : Collective.work dresse le bilan 2 ans après sa levée de fonds",
+    "source": "presseagence",
+    "date": "2024-02-12",
+    "url": "https://presseagence.fr/paris-collective-work-dresse-le-bilan-2-ans-apres-sa-levee-de-fonds/"
+   },
    {
     "titre": "Collective.work lève 7 millions pour accélérer une nouvelle organisation du travail",
     "source": "L'Usine Nouvelle",
@@ -147,10 +185,22 @@
   "DIGITAL MED": [],
   "FHF": [
    {
-    "titre": "Football : La FHF lance une formation préparatoire à la licence C de la Concacaf",
-    "source": "Vant Bèf Info",
-    "date": "2026-12-07",
-    "url": "https://vantbefinfo.com/football-la-fhf-lance-une-formation-preparatoire-a-la-licence-c-de-la-concacaf/"
+    "titre": "La Sarthe expérimente la \"responsabilité populationnelle\" contre le diabète de type 2",
+    "source": "Journal International de Médecine",
+    "date": "2026-12-08",
+    "url": "https://www.jim.fr/viewarticle/sarthe-exp%C3%A9rimente-responsabilit%C3%A9-2026a1001bqx"
+   },
+   {
+    "titre": "FHF : la FIFA ouvre la porte des élections aux membres du Comité de normalisation",
+    "source": "Le Nouvelliste",
+    "date": "2026-12-08",
+    "url": "https://lenouvelliste.com/article/274722/fhf-la-fifa-ouvre-la-porte-des-elections-aux-membres-du-comite-de-normalisation"
+   },
+   {
+    "titre": "Psychologues, comment prolonger le travail thérapeutique entre les séances avec les TCC en ligne ?",
+    "source": "Santé Mentale",
+    "date": "2026-12-08",
+    "url": "https://www.santementale.fr/2026/12/psychologues-comment-prolonger-le-travail-therapeutique-entre-les-seances-avec-les-tcc-en-ligne/"
    },
    {
     "titre": "« Je ne suis pas là pour faire le gendarme » : à la tête des hôpitaux de Paca, Agnès Buzyn veut « jouer collectif »",
@@ -159,28 +209,78 @@
     "url": "https://www.nicematin.com/sante/je-ne-suis-pas-la-pour-faire-le-gendarme-a-la-tete-des-hopitaux-de-paca-agnes-buzyn-veut-jouer-collectif-10771579"
    },
    {
-    "titre": "iciHaïti - Football : La FIFA prolonge le mandat du Comité de normalisation de la FHF",
-    "source": "iciHaiti",
-    "date": "2026-12-06",
-    "url": "https://www.icihaiti.com/article-49056-icihaiti-football-la-fifa-prolonge-le-mandat-du-comite-de-normalisation-de-la-fhf.html"
-   },
-   {
-    "titre": "Financement de l’hôpital : pourquoi Agnès Buzyn dénonce l’« effet pervers » de la tarification à l’activité",
-    "source": "Nice-Matin",
-    "date": "2026-12-06",
-    "url": "https://www.nicematin.com/sante/financement-de-l-hopital-pourquoi-agnes-buzyn-denonce-l-effet-pervers-de-la-tarification-a-l-activite-10771595"
-   },
-   {
-    "titre": "FIFA accorde 6 mois supplémentaires au Comité de normalisation de la FHF",
-    "source": "Haiti-Tempo",
-    "date": "2026-12-05",
-    "url": "https://haititempo.com/fifa-accorde-6-mois-supplementaires-au-comite-de-normalisation-de-la-fhf/"
+    "titre": "Football : La FHF lance une formation préparatoire à la licence C de la Concacaf",
+    "source": "Vant Bèf Info",
+    "date": "2026-12-07",
+    "url": "https://vantbefinfo.com/football-la-fhf-lance-une-formation-preparatoire-a-la-licence-c-de-la-concacaf/"
    }
   ],
-  "Fed Business": [],
-  "Fizimed": [],
+  "Fed Business": [
+   {
+    "titre": "David Guyot (Fed Business) : « Responsable marketing digital, un profil recherché »",
+    "source": "Emarketing",
+    "date": "2013-02-12",
+    "url": "https://www.e-marketing.fr/Thematique/management-1090/Breves/David-Guyot-Fed-Business-Responsable-marketing-digital-profil-recherche-184471.htm"
+   },
+   {
+    "titre": "Fed Business se positionne sur le secteur du recrutement de commerciaux",
+    "source": "Actionco",
+    "date": "2012-11-29",
+    "url": "https://www.actionco.fr/Action-Commerciale/Article/Fed-Business-se-positionne-sur-le-secteur-du-recrutement-de-commerciaux-45045-1.htm"
+   },
+   {
+    "titre": "Recrutement : création de Fed Business",
+    "source": "Emarketing",
+    "date": "2012-11-15",
+    "url": "https://www.e-marketing.fr/Thematique/management-1090/Breves/Recrutement-creation-Fed-Business-185686.htm"
+   },
+   {
+    "titre": "Fed Business, nouveau venu dans le secteur du recrutement de profils commerciaux",
+    "source": "Actionco",
+    "date": "2012-10-22",
+    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Fed-Business-nouveau-venu-dans-secteur-recrutement-profils-commerciaux-195258.htm"
+   }
+  ],
+  "Fizimed": [
+   {
+    "titre": "Fizimed, la start-up pionnière de la santé intime connectée",
+    "source": "bigmedia.bpifrance",
+    "date": "2025-05-14",
+    "url": "https://bigmedia.bpifrance.fr/nos-actualites/fizimed-la-start-pionniere-de-la-sante-intime-connectee"
+   },
+   {
+    "titre": "Fizimed : 4 millions d'euros pour révolutionner la santé des femmes",
+    "source": "ici",
+    "date": "2025-04-08",
+    "url": "https://www.ici.fr/emissions/actualites-rhenanes-sur-le-net/l-entreprise-fizimed-leve-4-millions-d-euros-pour-des-produits-a-l-attention-des-femmes-5389144"
+   },
+   {
+    "titre": "FIZIMED collecte 4 M€ pour la santé féminine",
+    "source": "Fusacq",
+    "date": "2025-03-27",
+    "url": "https://www.fusacq.com/buzz/fizimed-collecte-4-m-pour-la-sante-feminine-a252456_fr_"
+   },
+   {
+    "titre": "Fizimed lève 4M€ auprès du Fonds Patient Autonome géré par Bpifrance, UNIQA et UI Investissement afin d’accélérer son expansion internationale",
+    "source": "presse.bpifrance",
+    "date": "2025-03-13",
+    "url": "https://presse.bpifrance.fr/fizimed-leve-4meur-aupres-du-fonds-patient-autonome-gere-par-bpifrance-uniqa-et-ui-investissement-afin-daccelerer-son-expansion-internationale"
+   },
+   {
+    "titre": "Fizimed et Cephalgo récompensées à Strasbourg par le concours Digital InPulse de Huawei",
+    "source": "Maddyness",
+    "date": "2022-11-04",
+    "url": "https://www.maddyness.com/2022/11/04/digital-inpulse-fizimed-cephalgo-lille/"
+   }
+  ],
   "Forums Talents Handicap": [],
   "GENOWAY": [
+   {
+    "titre": "Société Genoway — identité, dirigeants et registre légal",
+    "source": "ideal-investisseur",
+    "date": "2026-12-08",
+    "url": "https://www.ideal-investisseur.fr/actions/genoway-FR0004053510-societe.html"
+   },
    {
     "titre": "Partenariat de distribution exclusif aux Etats-Unis pour genOway",
     "source": "BFM Bourse",
@@ -204,12 +304,6 @@
     "source": "ActusNews",
     "date": "2026-09-23",
     "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
-   },
-   {
-    "titre": "GenOway : Résultats du 1er semestre 2026 - Confirmation de l'objectif de 50 M EUR de revenus en 2028",
-    "source": "Zonebourse",
-    "date": "2026-09-23",
-    "url": "https://www.zonebourse.com/actualite-bourse/genoway-resultats-du-1er-semestre-2026-confirmation-de-l-objectif-de-50-m-eur-de-revenus-en-2028-ce785aded988ff22"
    }
   ],
   "GLOBAL D": [
@@ -304,44 +398,18 @@
    }
   ],
   "INNOTHERA CORPORATE SERVICES": [],
-  "L'Etincelle RH": [
-   {
-    "titre": "Pour ses quinze ans, L’Étincelle RH s’implante à La Roche-sur-Yon",
-    "source": "informateurjudiciaire",
-    "date": "2025-06-19",
-    "url": "https://www.informateurjudiciaire.fr/actualites/pour-ses-quinze-ans-letincelle-rh-simplante-a-la-roche-sur-yon/"
-   },
-   {
-    "titre": "Le cabinet de recrutement nantais l'Étincelle RH s'implante à La Roche-sur-Yon pour ses 15 ans",
-    "source": "Le Journal des Entreprises",
-    "date": "2025-06-17",
-    "url": "https://www.lejournaldesentreprises.com/breve/le-cabinet-de-recrutement-nantais-letincelle-rh-simplante-la-roche-sur-yon-pour-ses-15-ans-2121790"
-   },
-   {
-    "titre": "L'étincelle RH on X: \"Hola @medicoop_63 Merci pour le follow Joie sur toi. Pour toute la semaine. Minimum. Le mois, l'année même \"",
-    "source": "x",
-    "date": "2021-07-27",
-    "url": "https://x.com/letincellerh/status/1420038983816470528"
-   },
-   {
-    "titre": "RH. L’Étincelle RH accueille un haut-cadre de Oui Care à son capital",
-    "source": "agence-api.ouest-france",
-    "date": "2021-06-23",
-    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/rh-letincelle-rh-accueille-un-haut-cadre-de-oui-care-a-son-capital-f851488f-7028-4bbb-b4e2-7fb9c21151d2"
-   },
-   {
-    "titre": "Recrutement. Le cabinet nantais l’Etincelle RH prend pied à Angers",
-    "source": "agence-api.ouest-france",
-    "date": "2020-11-25",
-    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/recrutement-le-cabinet-nantais-letincelle-rh-prend-pied-a-angers-6e003b0c-3a9d-4bdc-9ea5-9e1f5d43301e"
-   }
-  ],
   "LABORATOIRES URGO HEALTHCARE": [
    {
     "titre": "Humexlib état grippal : deux lots rappelés pour une erreur d’étiquetage en braille",
     "source": "Le Moniteur des pharmacies",
     "date": "2026-11-27",
     "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/humexlib-etat-grippal-deux-lots-rappeles-pour-une-erreur-detiquetage-en-braille"
+   },
+   {
+    "titre": "Cadeaux aux pharmaciens : « Non, vraiment, fallait pas »",
+    "source": "le Moniteur des pharmacie",
+    "date": "2023-10-27",
+    "url": "https://www.lemoniteurdespharmacies.fr/business/groupements/cadeaux-aux-pharmaciens-non-vraiment-fallait-pas"
    },
    {
     "titre": "Les Laboratoires Urgo Healthcare choisissent RPCA",
@@ -359,9 +427,9 @@
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
-    "source": "Yahoo Finance",
+    "source": "newswire",
     "date": "2026-08-06",
-    "url": "https://finance.yahoo.com/small-business/articles/lhh-recruitment-solutions-named-leader-170700427.html"
+    "url": "https://www.newswire.com/newsroom/en/business-and-professional-services/lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-1201812"
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest’s U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
@@ -383,38 +451,6 @@
    }
   ],
   "Le Mercato de l'Emploi": [],
-  "MANPOWER FRANCE": [
-   {
-    "titre": "Manpower recrute en alternance : plus de 200 postes partout en France",
-    "source": "STUDYRAMA",
-    "date": "2026-04-09",
-    "url": "https://www.studyrama.com/formations/alternance-apprentissage/entreprises-recrutent-alternance/manpower-france-recrutements-apprentis"
-   },
-   {
-    "titre": "Recrutement 2026 : un démarrage en douceur selon Manpower France",
-    "source": "rhmatin",
-    "date": "2025-12-26",
-    "url": "https://www.rhmatin.com/recrutement-talents/interim/recrutement-2026-un-demarrage-en-douceur-selon-manpower-france.html"
-   },
-   {
-    "titre": "Manpower France, une entreprise qui surfe sur la précarité.",
-    "source": "Bellaciao",
-    "date": "2023-11-06",
-    "url": "https://bellaciao.org/Manpower-France-une-entreprise-qui-surfe-sur-la-precarite"
-   },
-   {
-    "titre": "Manpower France lance sa « semaine de l’aéronautique »",
-    "source": "aeromorning",
-    "date": "2023-06-15",
-    "url": "https://aeromorning.com/manpower-france-lance-sa-semaine-de-laeronautique/"
-   },
-   {
-    "titre": "Manpower France fait confiance à Kyndryl pour l'accompagner dans la transformation digitale de ses applications",
-    "source": "irblog.prnewswire.com",
-    "date": "2022-02-04",
-    "url": "https://www.prnewswire.com/fr/communiques-de-presse/manpower-france-fait-confiance-a-kyndryl-pour-l-accompagner-dans-la-transformation-digitale-de-ses-applications-855509860.html"
-   }
-  ],
   "MAYOLY": [
    {
     "titre": "Le laboratoire Mayoly relocalise en France la production de colchicine, un médicament essentiel contre la goutte",
@@ -452,17 +488,41 @@
    {
     "titre": "Khamzat Chimaev et Michael Page s’affronteront à Tbilissi",
     "source": "Zamin.uz",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
+   },
+   {
+    "titre": "Michael Page (PAGE)",
+    "source": "Investing",
+    "date": "2026-10-13",
+    "url": "https://es.investing.com/equities/michael-page"
    },
    {
     "titre": "Dana White tranche définitivement sur l’avenir de Michael Page à l’UFC",
     "source": "actumma",
     "date": "2026-09-09",
     "url": "https://www.actumma.com/dana-white-tranche-definitivement-sur-lavenir-de-michael-page-a-lufc/191457/"
+   },
+   {
+    "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
+    "source": "ufc-fr",
+    "date": "2026-09-05",
+    "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
+   },
+   {
+    "titre": "Michael Page",
+    "source": "rhmatin",
+    "date": "2015-07-05",
+    "url": "https://www.rhmatin.com/annuaires/recrutement-talents/michael-page.html"
    }
   ],
   "RH PARTNERS": [
+   {
+    "titre": "Jean-François Battesti cède RH Partners au Castrais Laurent Dupont",
+    "source": "Ladepeche.fr",
+    "date": "2023-09-18",
+    "url": "https://www.ladepeche.fr/2023/09/18/jean-francois-battesti-cede-rh-partners-au-castrais-laurent-dupont-11461341.php"
+   },
    {
     "titre": "Emploi en Nouvelle-Aquitaine : « Les candidats sont archi sollicités », selon le cabinet de recrutement RH Partners",
     "source": "Sud Ouest",
@@ -486,15 +546,15 @@
     "source": "Ouest-France",
     "date": "2015-07-02",
     "url": "https://www.ouest-france.fr/bretagne/quimper-29000/le-groupe-gorioux-sassocie-rh-partners-3537850"
-   },
-   {
-    "titre": "Quimper : Le cabinet Gorioux rejoint RH Partners",
-    "source": "Le Journal des Entreprises",
-    "date": "2015-06-26",
-    "url": "https://www.lejournaldesentreprises.com/article/quimper-le-cabinet-gorioux-rejoint-rh-partners-105194"
    }
   ],
   "Randstad professional": [
+   {
+    "titre": "Randstad and Randstad Professional: career accelerators for aeronautics talent",
+    "source": "Aérocontact",
+    "date": "2026-11-06",
+    "url": "https://www.aerocontact.com/en/aerospace-aviation-news/100866-randstad-and-randstad-professional-career-accelerators-for-aeronautics-talent"
+   },
    {
     "titre": "Expectra devient Randstad Professional : une nouvelle étape dans le recrutement spécialisé",
     "source": "Aérocontact",
@@ -549,12 +609,6 @@
   ],
   "Talents Commerciaux": [
    {
-    "titre": "1 527 offres d'emploi Gestionnaire grands comptes",
-    "source": "cadremploi",
-    "date": "2026-09-16",
-    "url": "https://www.cadremploi.fr/emploi/liste-offres/q-gestionnaire-grands-comptes"
-   },
-   {
     "titre": "[Les Benchmarks du Business 2026] Les solutions de recrutement de talents commerciaux",
     "source": "Actionco",
     "date": "2026-04-01",
@@ -567,10 +621,10 @@
     "url": "https://www.cadremploi.fr/emploi/liste_offres?fct=30112&ville=elven-56"
    },
    {
-    "titre": "Talents Commerciaux, les comprendre pour mieux les attirer, les recruter et les engager",
+    "titre": "Que faire pour combattre la fuite des talents commerciaux?",
     "source": "Actionco",
-    "date": "2022-06-28",
-    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Talents-Commerciaux-comprendre-mieux-attirer-recruter-373426.htm"
+    "date": "2008-01-31",
+    "url": "https://www.actionco.fr/Action-Commerciale/Article/Que-faire-pour-combattre-la-fuite-des-talents-commerciaux--23511-1.htm"
    }
   ],
   "Yalink": [

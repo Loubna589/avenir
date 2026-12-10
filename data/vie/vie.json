@@ -1,11 +1,11 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 83,
-   "lues": 83,
+   "annoncees": 78,
+   "lues": 78,
    "sante": 13
   },
   {
@@ -16,9 +16,9 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 24,
-   "lues": 24,
-   "sante": 8
+   "annoncees": 27,
+   "lues": 27,
+   "sante": 11
   },
   {
    "recherche": "chef de produit",
@@ -28,8 +28,8 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 132,
- "nb_sante": 25,
+ "nb_offres": 130,
+ "nb_sante": 28,
  "nb_sante_marketing": 8,
  "nb_fonctions": 52,
  "offres": [
@@ -204,6 +204,27 @@
    "marketing": true
   },
   {
+   "id": "249413",
+   "entreprise": "AIRBUS",
+   "intitule": "VIE 2027-India-Employment Marketing Specialist-H/F (H/F)",
+   "lieu": "INDE - BANGALORE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249413",
+   "extrait": "Airbus is seeking a passionate and creative Employment Marketing Specialist to elevate our digital presence across social media channels and India careers website. Reporting directly to the Head of Employment Marketing for Airbus in India & South Asia, you will play a pivotal role in...",
+   "sante": false,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-10",
+   "expire": "2027-01-09",
+   "debut": "2027-05-01",
+   "marketing": true
+  },
+  {
    "id": "248932",
    "entreprise": "ARCELORMITTAL FRANCE",
    "intitule": "Communication Specialist (H/F)",
@@ -288,24 +309,25 @@
    "marketing": true
   },
   {
-   "id": "248154",
-   "entreprise": "CAR DATA",
-   "intitule": "CRM Consultant - Data analyst (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
+   "id": "249408",
+   "entreprise": "BMS",
+   "intitule": "Chef de Projets Sourcing (H/F)",
+   "lieu": "MAURICE - GRAND BAIE",
    "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248154",
-   "extrait": "Consultant(e) CRM (V.I.E) Département : CRM & Data Operations Localisation : Barcelone (Espagne) Type de contrat : V.I.E – Volontariat International en Entreprise (12 à 24 mois) Date de début : 01/02/2027 Durée : 12 mois, renouvelable une fois (dans la limite de 24 mois)...",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249408",
+   "extrait": "Chez BMS International, on ne se contente pas de suivre les tendances. On les détecte, on les crée et on les transforme en succès Amazon. 🚀 Tu veux être celui/celle qui repère les futurs best-sellers, qui transforme une idée en produit concret et qui participe...",
    "sante": false,
    "fonctions": [
-    "digital"
+    "gestion de projet"
    ],
    "recherches": [
-    "marketing"
+    "marketing",
+    "chef de produit"
    ],
-   "publiee": "2026-11-09",
-   "expire": "2026-12-09",
-   "debut": "2027-02-01",
+   "publiee": "2026-12-10",
+   "expire": "2027-01-09",
+   "debut": "2027-04-01",
    "marketing": true
   },
   {
@@ -412,48 +434,6 @@
    "publiee": "2026-11-26",
    "expire": "2026-12-26",
    "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
-   "id": "244762",
-   "entreprise": "CNH INDUSTRIAL FRANCE",
-   "intitule": "eCommerce / Go-to market specialist (H/F)",
-   "lieu": "ITALIE - TURIN",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/244762",
-   "extrait": "The primary purpose of this role is to support the e-commerce platform, work hand in hand with markets teams and agriculture dealers to generate online sales on the e-commerce platform. The Go-To market specialist provides digital marketing insights and recommendations for improvement of content del",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-09",
-   "expire": "2026-12-09",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "243536",
-   "entreprise": "CNH INDUSTRIAL FRANCE",
-   "intitule": "eCommerce / Go-to market specialist (H/F)",
-   "lieu": "BELGIQUE - ZELDEGEM",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/243536",
-   "extrait": "The primary purpose of this role is to support the e-commerce platform, work hand in hand with markets teams and agriculture dealers to generate online sales on the e-commerce platform. The Go-To market specialist provides digital marketing insights and recommendations for improvement of content del",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-09",
-   "expire": "2026-12-09",
-   "debut": "2027-01-01",
    "marketing": true
   },
   {
@@ -601,6 +581,48 @@
    "publiee": "2026-10-30",
    "expire": "2026-11-29",
    "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
+   "id": "249018",
+   "entreprise": "HUMBIRD",
+   "intitule": "Commercial Allemagne (H/F)",
+   "lieu": "ALLEMAGNE - STUTTGART",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249018",
+   "extrait": "Mission de prospection et de développement commercial de la gamme Woodycycles sur le marché Allemand et en particulier la zone Rhénane. Les Woodycycles sont des produits conçus et fabriqués par Humbird, société nantaise qui est créateur et fabricant de solutions de mobilités à impacts. Humbird...",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "chef de produit"
+   ],
+   "publiee": "2026-12-10",
+   "expire": "2027-01-09",
+   "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
+   "id": "249017",
+   "entreprise": "HUMBIRD",
+   "intitule": "Commercial Benelux (H/F)",
+   "lieu": "BELGIQUE - BRUXELLES",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249017",
+   "extrait": "Mission de prospection et de développement commercial de la gamme Woodycycles sur le marché du Benelux (Belgique, Luxembourg, Pays-Bas). Les Woodycycles sont des produits conçus et fabriqués par Humbird, société nantaise qui est créateur et fabricant de solutions de mobilités à impacts. Humbird a dé",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "chef de produit"
+   ],
+   "publiee": "2026-12-10",
+   "expire": "2027-01-09",
+   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -945,28 +967,6 @@
    "marketing": true
   },
   {
-   "id": "247078",
-   "entreprise": "POLY DISPENSING SYSTEMS",
-   "intitule": "Area Sales Manager (H/F)",
-   "lieu": "SUISSE - LA CHAUX DE FONDS",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247078",
-   "extrait": "Mission principale : Développer le chiffre d’affaires et assurer le bon fonctionnement de la filiale PDS Suisse en s’axant sur les 4 fondamentaux de la société mère : le dosage (équipements de dosage et consommables), le mélange, la robotisation et la polymérisation. Rôle : -Participation...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing",
-    "chef de produit"
-   ],
-   "publiee": "2026-11-09",
-   "expire": "2026-12-31",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
    "id": "246954",
    "entreprise": "PURESSENTIEL FRANCE",
    "intitule": "Assistant Commercial & Chargé de l’Administration des Ventes (F/H) (H/F)",
@@ -1212,6 +1212,54 @@
    "duree": "18 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/245853",
    "extrait": "A propos de l'entreprise : ClarityCare AI est une start-up basée à San Francisco, fondée en 2024, qui développe des agents d'intelligence artificielle pour les assureurs santé américains. Nos agents lisent, analysent et adjudiquent en temps réel des dossiers cliniques complexes et des tâches adminis",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249419",
+   "entreprise": "GE MEDICAL SYSTEMS",
+   "intitule": "Juriste Financement et Droit des Affaires (H/F)",
+   "lieu": "ITALIE - MILAN",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249419",
+   "extrait": "Offre de VIE – Juriste Financement et Droit des Affaires HealthCare Financial Services (HFS) – International Localisations Durée Date de prise de poste Bruxelles (Belgique) Italie (Milan) Espagne (Madrid) 12 mois minimum À convenir Présentation de l’entreprise GE HealthCare GE HealthCare est l'un de",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249417",
+   "entreprise": "GE MEDICAL SYSTEMS",
+   "intitule": "Juriste Financement et Droit des Affaires (H/F)",
+   "lieu": "BELGIQUE - DIEGEM",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249417",
+   "extrait": "Offre de VIE – Juriste Financement et Droit des Affaires HealthCare Financial Services (HFS) – International Localisations Durée Date de prise de poste Bruxelles (Belgique) Italie (Milan) Espagne (Madrid) 12 mois minimum À convenir Présentation de l’entreprise GE HealthCare GE HealthCare est l'un de",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249416",
+   "entreprise": "GE MEDICAL SYSTEMS",
+   "intitule": "Juriste Financement et Droit des Affaires (H/F)",
+   "lieu": "ESPAGNE - MADRID",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249416",
+   "extrait": "Présentation de l’entreprise GE HealthCare GE HealthCare est l'un des leaders mondiaux dans le domaine des technologies médicales et des solutions numériques. Il permet aux cliniciens de prendre des décisions plus rapides et plus pertinentes à travers des équipements intelligents, des analyses de do",
    "sante": true,
    "fonctions": [],
    "recherches": [
@@ -1494,22 +1542,6 @@
    "marketing": false
   },
   {
-   "id": "247289",
-   "entreprise": "ARGEVILLE S A",
-   "intitule": "Aromaticien (H/F)",
-   "lieu": "THAILANDE - BANGKOK",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247289",
-   "extrait": "VOTRE RÔLE Rejoignez notre Centre Créatif à Bangkok et jouez un rôle clé en tant qu’Aromaticien, soutenant le développement de nos arômes en Asie du Sud-Est—principalement dans la catégorie e-liquide ainsi que boissons / arômes sucrés sur les marchés thaïlandais, vietnamien et indonésien. Dans ce...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "246978",
    "entreprise": "ATEME",
    "intitule": "Solutions Engineer (H/F)",
@@ -1630,22 +1662,6 @@
    "duree": "18 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/248510",
    "extrait": "- Supports product setup and maintenance. Gathers relevant product information, proactively follows-up with stakeholders to ensure timely completion of workflows. - Serves as the primary source for gathering relevant product and financial data using SAP, BI Analyzer, Power BI, and other sources to s",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248717",
-   "entreprise": "CAR DATA",
-   "intitule": "Juriste droit des Affaires & contrats commerciaux - RGPD (h/f)",
-   "lieu": "ESPAGNE - MADRID",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248717",
-   "extrait": "Juriste Droit des affaires & Contrats – RGPD (V.I.E) Département : Juridique Lieu : Barcelone (Passeig de Gràcia) Contrat : V.I.E – Volontariat International en Entreprise, 12 mois renouvelable 12 mois Début : 01/02/2027 Indemnité : 2 688E (indemnité V.I.E fixée par l’État pour Barcelone...",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -1911,22 +1927,6 @@
    "marketing": false
   },
   {
-   "id": "247769",
-   "entreprise": "HUTCHINSON",
-   "intitule": "Product Development Engineer - Cooling Systems (H/F)",
-   "lieu": "ITALIE - RIVOLI",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247769",
-   "extrait": "Votre site : Au sein du service Recherche & Développement du site de Rivoli (IT), à proximité de Turin, vous serez rattaché au référent technique Système de Rivoli, lui-même rattaché au responsable du service basé à Châlette sur Loing en France. Hutchinson Rivoli est un...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
    "id": "249124",
    "entreprise": "HYDROGENE DE FRANCE",
    "intitule": "Business developer (H/F)",
@@ -1987,22 +1987,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248147",
-   "entreprise": "MECACHROME FRANCE",
-   "intitule": "Controleur de gestion industriel (H/F)",
-   "lieu": "MAROC - TANGER",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248147",
-   "extrait": "Acteur incontournable des pièces élémentaires et sous-ensembles de structure à forte valeur ajoutée, le Groupe Mecachrome accompagne depuis 80 ans les équipementiers et industriels dans les domaines de l’aéronautique, de l’automobile, du sport automobile, de la défense et de l’énergie. S'appuyant su",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
    ],
    "marketing": false
   },
@@ -2191,22 +2175,6 @@
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249019",
    "extrait": "Tefal, WMF, Krups, Rowenta, Moulinex, Emsa… These brands are part of the daily life of millions of consumers in more than 150 countries. With 32,000 employees and €8,3 billion sales in 2024, Groupe SEB is the leading worldwide manufacturer of small domestic appliances and cookware...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "246805",
-   "entreprise": "SEB DEVELOPPEMENT",
-   "intitule": "Amazon Account Specialist (H/F)",
-   "lieu": "ROYAUME-UNI - LONDRES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246805",
-   "extrait": "WHAT IS GROUPE SEB UK? Groupe SEB is the global leader in the manufacturing of small domestic appliances and cookware. Join us in the UK Market where we distribute and sell products across the UK & Ireland under our famous brands Tefal & Krups. Whilst...",
    "sante": false,
    "fonctions": [],
    "recherches": [

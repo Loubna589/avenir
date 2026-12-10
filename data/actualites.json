@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ANAP": [
@@ -28,19 +28,13 @@
     "url": "https://www.ash.tm.fr/management-reseaux/ruptures-de-parcours-lanap-deploie-sa-boite-a-outils-972494.php"
    },
    {
-    "titre": "L’Anap et la Commission nationale de psychiatrie s’engagent pour soutenir les établissements psychiatriques",
-    "source": "santementale",
-    "date": "2025-03-25",
-    "url": "https://www.santementale.fr/2025/03/lanap-et-la-commission-nationale-de-psychiatrie-cnp-sengagent-pour-soutenir-les-etablissements-psychiatriques/"
+    "titre": "Gestion des plannings hospitaliers : l’IA remporte le Duel organisé par l’Anap",
+    "source": "Actu IA",
+    "date": "2025-04-02",
+    "url": "https://www.actuia.com/actualite/gestion-des-plannings-hospitaliers-lia-remporte-le-duel-organise-par-lanap/"
    }
   ],
   "Achil.": [
-   {
-    "titre": "Customer Success Manager – Mobilité électrique (H/F/X)",
-    "source": "cadremploi",
-    "date": "2026-10-16",
-    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156552180967978769"
-   },
    {
     "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
     "source": "journaldesfemmes",
@@ -48,10 +42,10 @@
     "url": "https://www.journaldesfemmes.fr/prenoms/achil/prenom-64199"
    },
    {
-    "titre": "ACHIL KOMODO",
-    "source": "Infoconcert.com",
-    "date": "2026-04-25",
-    "url": "https://www.infoconcert.com/artiste/achil-komodo-34314/concerts"
+    "titre": "Achil LE STRAT",
+    "source": "rugbyamateur",
+    "date": "2024-05-03",
+    "url": "https://rugbyamateur.fr/joueur/achil-le-strat/"
    },
    {
     "titre": "Monocoque habitable | Achil 1300 Alu",
@@ -64,53 +58,15 @@
     "source": "hudl",
     "date": "2022-10-06",
     "url": "https://www.hudl.com/profile/17702628"
-   }
-  ],
-  "Advanced Medical Solutions (France) SAS": [
-   {
-    "titre": "Cotations Advanced Medical Solutions Group plc CBOE",
-    "source": "Zonebourse",
-    "date": "2026-11-02",
-    "url": "https://www.zonebourse.com/cours/action/ADVANCED-MEDICAL-SOLUTION-4002045/cotations/189325953"
    },
    {
-    "titre": "Le britannique Advanced Medical Solutions s'envole après le rachat par H.B. Fuller",
-    "source": "Boursorama",
-    "date": "2026-06-25",
-    "url": "https://www.boursorama.com/bourse/actualites/le-britannique-advanced-medical-solutions-s-envole-apres-le-rachat-par-h-b-fuller-4cf29ad6e79af84cf07e557d05c835ba"
-   },
-   {
-    "titre": "L'offre de 600 millions de livres de TA Associates pour l'entreprise britannique Advanced Medical Solutions, selon Sky News",
-    "source": "Boursorama",
-    "date": "2026-04-18",
-    "url": "https://www.boursorama.com/bourse/actualites/l-offre-de-600-millions-de-livres-de-ta-associates-pour-l-entreprise-britannique-advanced-medical-solutions-selon-sky-news-b7ea45b793077240625a4860197b1b00"
-   },
-   {
-    "titre": "Cours Advanced Medical Solutions Group plc",
-    "source": "Zonebourse",
-    "date": "2010-12-31",
-    "url": "https://www.zonebourse.com/cours/action/ADVANCED-MEDICAL-SOLUTION-4002045/"
+    "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
+    "source": "Ladepeche.fr",
+    "date": "2019-03-01",
+    "url": "https://www.ladepeche.fr/2019/03/01/lachil-cafe-debranche-ses-guitares-et-ferme-son-rideau,8044098.php"
    }
   ],
   "Ajinomoto": [
-   {
-    "titre": "Cours Ajinomoto Co., Inc.",
-    "source": "Zonebourse",
-    "date": "2026-12-08",
-    "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
-   },
-   {
-    "titre": "Demonstração de Resultados 2802",
-    "source": "Investing",
-    "date": "2026-12-07",
-    "url": "https://br.investing.com/equities/ajinomoto-co.,-inc.-income-statement"
-   },
-   {
-    "titre": "Ajinomoto Oyakata rozwija markę na podstawie badań, innowacji i doświadczeń",
-    "source": "marketingprzykawie",
-    "date": "2026-12-03",
-    "url": "https://marketingprzykawie.pl/espresso/ajinomoto-oyakata-rozwija-marke-na-podstawie-badan-innowacji-i-doswiadczen/"
-   },
    {
     "titre": "Ajinomoto (Malaysia) Berhad publie ses résultats pour le deuxième trimestre et le semestre clos le 30 septembre 2026",
     "source": "Zonebourse",
@@ -122,6 +78,24 @@
     "source": "Investing",
     "date": "2026-11-25",
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
+   },
+   {
+    "titre": "À Nesle, le japonais Ajinomoto fait des projets innovants et engagés",
+    "source": "lagazettefrance",
+    "date": "2026-09-01",
+    "url": "https://www.lagazettefrance.fr/article/a-nesle-le-japonais-ajinomoto-fait-des-projets-innovants-et-engages"
+   },
+   {
+    "titre": "Sepanjang 2025, Ajinomoto Kurangi Penggunaan Plastik hingga 1.736 Ton",
+    "source": "money.kompas",
+    "date": "2026-03-12",
+    "url": "https://money.kompas.com/read/2026/03/12/152033126/sepanjang-2025-ajinomoto-kurangi-penggunaan-plastik-hingga-1736-ton"
+   },
+   {
+    "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
+    "source": "agfeed.com.br",
+    "date": "2025-11-12",
+    "url": "https://agfeed.com.br/negocios/na-receita-da-ajinomoto-plano-e-repetir-melhor-ano-da-historia-nos-fertilizantes/"
    }
   ],
   "Coactis Santé": [
@@ -156,39 +130,45 @@
     "url": "https://www.ouiemagazine.net/2025/01/13/bd-personnalisable-appareillage-auditif-coactis/"
    }
   ],
-  "Collective.work": [
+  "DIGITAL MED": [],
+  "Eurobio Scientific": [
    {
-    "titre": "PARIS : Collective.work dresse le bilan 2 ans après sa levée de fonds",
-    "source": "presseagence",
-    "date": "2024-02-12",
-    "url": "https://presseagence.fr/paris-collective-work-dresse-le-bilan-2-ans-apres-sa-levee-de-fonds/"
+    "titre": "L'OPR sur les actions Eurobio-Scientific démarre ce lundi",
+    "source": "Zonebourse",
+    "date": "2026-12-07",
+    "url": "https://www.zonebourse.com/actualite-bourse/l-opr-sur-les-actions-eurobio-scientific-demarre-ce-lundi-ce7851d3d88cf527"
    },
    {
-    "titre": "Collective.work lève 7 millions pour accélérer une nouvelle organisation du travail",
-    "source": "L'Usine Nouvelle",
-    "date": "2021-12-21",
-    "url": "https://www.usinenouvelle.com/editorial/collective-work-leve-7-millions-pour-accelerer-une-nouvelle-organisation-du-travail.N1168377"
+    "titre": "Eurobio Scientific : l'offre publique de retrait à 26,55 € ouverte du 7 au 18 décembre",
+    "source": "Idéal Investisseur",
+    "date": "2026-12-04",
+    "url": "https://www.ideal-investisseur.fr/actions-b/eurobio-scientific-loffre-publique-de-retrait-a-2655-ouverte-du-7-au-18-decembre/31078.html"
    },
    {
-    "titre": "Collective.work",
-    "source": "Maddyness",
-    "date": "2021-12-10",
-    "url": "https://www.maddyness.com/entreprise/collective-work/"
+    "titre": "Eurobio Scientific : ouverture de l’offre publique de retrait jusqu’au 18 décembre",
+    "source": "Zonebourse",
+    "date": "2026-12-04",
+    "url": "https://www.zonebourse.com/actualite-bourse/eurobio-scientific-ouverture-de-la-offre-publique-de-retrait-jusqua-au-18-decembre-ce7851d2dd8ef52d"
    },
    {
-    "titre": "Collective.work renforce son offre de services pour les collectifs de freelances",
-    "source": "Maddyness",
-    "date": "2021-12-08",
-    "url": "https://www.maddyness.com/2021/12/09/collective-work-offre-freelance-levee/"
+    "titre": "Eurobio Scientific : l'AMF valide l'offre à 26,55 € avant un retrait obligatoire",
+    "source": "Idéal Investisseur",
+    "date": "2026-12-04",
+    "url": "https://www.ideal-investisseur.fr/actions-b/eurobio-scientific-lamf-valide-loffre-a-2655-avant-un-retrait-obligatoire/30965.html"
+   },
+   {
+    "titre": "Eurobio Scientific : l'OPR sera ouverte du lundi 7 au vendredi 18 décembre",
+    "source": "Boursier.com",
+    "date": "2026-12-04",
+    "url": "https://www.boursier.com/actions/actualites/news/eurobio-scientific-l-opr-sera-ouverte-du-lundi-7-au-vendredi-18-decembre-999644.html"
    }
   ],
-  "DIGITAL MED": [],
   "FHF": [
    {
-    "titre": "La Sarthe expérimente la \"responsabilité populationnelle\" contre le diabète de type 2",
-    "source": "Journal International de Médecine",
-    "date": "2026-12-08",
-    "url": "https://www.jim.fr/viewarticle/sarthe-exp%C3%A9rimente-responsabilit%C3%A9-2026a1001bqx"
+    "titre": "D2 haïtienne : la FHF relance la machine, 17 équipes en route vers la reconquête !",
+    "source": "Le National",
+    "date": "2026-12-09",
+    "url": "https://www.lenational.org/article/sport/3270/d2-haitienne-la-fhf-relance-la-machine-17-equipes-en-route-vers-la-reconquete"
    },
    {
     "titre": "FHF : la FIFA ouvre la porte des élections aux membres du Comité de normalisation",
@@ -197,10 +177,10 @@
     "url": "https://lenouvelliste.com/article/274722/fhf-la-fifa-ouvre-la-porte-des-elections-aux-membres-du-comite-de-normalisation"
    },
    {
-    "titre": "Psychologues, comment prolonger le travail thérapeutique entre les séances avec les TCC en ligne ?",
-    "source": "Santé Mentale",
+    "titre": "La Sarthe expérimente la \"responsabilité populationnelle\" contre le diabète de type 2",
+    "source": "Journal International de Médecine",
     "date": "2026-12-08",
-    "url": "https://www.santementale.fr/2026/12/psychologues-comment-prolonger-le-travail-therapeutique-entre-les-seances-avec-les-tcc-en-ligne/"
+    "url": "https://www.jim.fr/viewarticle/sarthe-exp%C3%A9rimente-responsabilit%C3%A9-2026a1001bqx"
    },
    {
     "titre": "« Je ne suis pas là pour faire le gendarme » : à la tête des hôpitaux de Paca, Agnès Buzyn veut « jouer collectif »",
@@ -282,6 +262,12 @@
     "url": "https://www.ideal-investisseur.fr/actions/genoway-FR0004053510-societe.html"
    },
    {
+    "titre": "Analyst consensus — GENOWAY",
+    "source": "ideal-investisseur",
+    "date": "2026-12-07",
+    "url": "https://www.ideal-investisseur.fr/en/analyst-consensus/genoway/FR0004053510.html"
+   },
+   {
     "titre": "Partenariat de distribution exclusif aux Etats-Unis pour genOway",
     "source": "BFM Bourse",
     "date": "2026-11-03",
@@ -292,12 +278,6 @@
     "source": "Boursier.com",
     "date": "2026-11-01",
     "url": "https://www.boursier.com/actions/actualites/interviews/christian-grenier-pdg-de-genoway-5076.html"
-   },
-   {
-    "titre": "Genoway : marge brute des activités historiques maintenue à 60 % au premier semestre 2026, objectif de 50 M€ confirmé",
-    "source": "Idéal Investisseur",
-    "date": "2026-09-24",
-    "url": "https://www.ideal-investisseur.fr/actions-b/genoway-marge-brute-des-activites-historiques-maintenue-a-60-au-premier-semestre-2026-objectif-de-50-m-confirme/25667.html"
    },
    {
     "titre": "genOway annonce un accord de distribution stratégique exclusif avec Taconic Biosciences pour devenir le leader des modèles humanisés aux Etats-Unis",
@@ -365,6 +345,7 @@
    }
   ],
   "Gi Group France": [],
+  "HACARE": [],
   "HORIBA ABX SAS": [
    {
     "titre": "Information destinée aux laboratoires d'analyses de biologie médicale",
@@ -398,18 +379,44 @@
    }
   ],
   "INNOTHERA CORPORATE SERVICES": [],
+  "L'Etincelle RH": [
+   {
+    "titre": "Pour ses quinze ans, L’Étincelle RH s’implante à La Roche-sur-Yon",
+    "source": "informateurjudiciaire",
+    "date": "2025-06-19",
+    "url": "https://www.informateurjudiciaire.fr/actualites/pour-ses-quinze-ans-letincelle-rh-simplante-a-la-roche-sur-yon/"
+   },
+   {
+    "titre": "Le cabinet de recrutement nantais l'Étincelle RH s'implante à La Roche-sur-Yon pour ses 15 ans",
+    "source": "Le Journal des Entreprises",
+    "date": "2025-06-17",
+    "url": "https://www.lejournaldesentreprises.com/breve/le-cabinet-de-recrutement-nantais-letincelle-rh-simplante-la-roche-sur-yon-pour-ses-15-ans-2121790"
+   },
+   {
+    "titre": "L'étincelle RH on X: \"Hola @medicoop_63 Merci pour le follow Joie sur toi. Pour toute la semaine. Minimum. Le mois, l'année même \"",
+    "source": "x",
+    "date": "2021-07-27",
+    "url": "https://x.com/letincellerh/status/1420038983816470528"
+   },
+   {
+    "titre": "Recrutement. Le cabinet nantais l’Etincelle RH prend pied à Angers",
+    "source": "agence-api.ouest-france",
+    "date": "2020-11-25",
+    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/recrutement-le-cabinet-nantais-letincelle-rh-prend-pied-a-angers-6e003b0c-3a9d-4bdc-9ea5-9e1f5d43301e"
+   },
+   {
+    "titre": "L'étincelle RH on X: \"On recherche un·e Assistant·e Commercial·e ⚠️ Job Alert Rien que pour toi #Business #PortesDuParadis #i4emploi https://t.co/89dIVTZso1\"",
+    "source": "x",
+    "date": "2020-08-31",
+    "url": "https://x.com/letincellerh/status/1300395915069607936"
+   }
+  ],
   "LABORATOIRES URGO HEALTHCARE": [
    {
     "titre": "Humexlib état grippal : deux lots rappelés pour une erreur d’étiquetage en braille",
     "source": "Le Moniteur des pharmacies",
     "date": "2026-11-27",
     "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/humexlib-etat-grippal-deux-lots-rappeles-pour-une-erreur-detiquetage-en-braille"
-   },
-   {
-    "titre": "Cadeaux aux pharmaciens : « Non, vraiment, fallait pas »",
-    "source": "le Moniteur des pharmacie",
-    "date": "2023-10-27",
-    "url": "https://www.lemoniteurdespharmacies.fr/business/groupements/cadeaux-aux-pharmaciens-non-vraiment-fallait-pas"
    },
    {
     "titre": "Les Laboratoires Urgo Healthcare choisissent RPCA",
@@ -453,34 +460,34 @@
   "Le Mercato de l'Emploi": [],
   "MAYOLY": [
    {
+    "titre": "Suppositoire A La Glycerine Mayoly Spindler : posologie, effets secondaires, équivalents",
+    "source": "sante.journaldesfemmes",
+    "date": "2026-09-15",
+    "url": "https://sante.journaldesfemmes.fr/medicaments/suppositoire-a-la-glycerine-mayoly-spindler/medicament-9109"
+   },
+   {
     "titre": "Le laboratoire Mayoly relocalise en France la production de colchicine, un médicament essentiel contre la goutte",
     "source": "Le Monde.fr",
     "date": "2026-06-23",
     "url": "https://www.lemonde.fr/economie/article/2026/06/23/le-laboratoire-mayoly-relocalise-en-france-la-production-de-colchicine-un-medicament-essentiel-contre-la-goutte_6708616_3234.html"
    },
    {
+    "titre": "Mayoly relocalise la production de colchicine en Bourgogne et mise sur la souveraineté sanitaire",
+    "source": "lagazettefrance",
+    "date": "2026-06-23",
+    "url": "https://www.lagazettefrance.fr/article/mayoly-relocalise-la-production-de-colchicine-en-bourgogne-et-mise-sur-la-souverainete-sanitaire"
+   },
+   {
+    "titre": "Comment Mayoly rapatrie en France la production de colchicine dans l’Yonne, chez les laboratoires Galien",
+    "source": "L'Usine Nouvelle",
+    "date": "2025-12-08",
+    "url": "https://www.usinenouvelle.com/sante-pharma/pharma/comment-mayoly-rapatrie-en-france-la-production-de-colchicine-dans-lyonne-chez-les-laboratoires-galien.37OOT5FIJFESVKFALIKFQ6ITTI.html"
+   },
+   {
     "titre": "Mayoly mise sur la France",
     "source": "pharmaceutiques",
     "date": "2025-11-21",
     "url": "https://pharmaceutiques.com/actualites/entreprises/mayoly-mise-sur-la-france/"
-   },
-   {
-    "titre": "L'entreprise Mayoly inaugure une nouvelle ligne de production sur son site de L'Isle-sur-la-Sorgue",
-    "source": "La Provence",
-    "date": "2025-10-29",
-    "url": "https://www.laprovence.com/article/economie/62981805332726/lentreprise-mayoly-inaugure-une-nouvelle-ligne-de-production-sur-son-site-de-lisle-sur-la-sorgue"
-   },
-   {
-    "titre": "À L’Isle-sur-la-Sorgue, Mayoly associe innovation industrielle et croissance",
-    "source": "mesinfos",
-    "date": "2025-10-16",
-    "url": "https://mesinfos.fr/84800-lisle-sur-la-sorgue/a-l-isle-sur-la-sorgue-mayoly-associe-innovation-industrielle-et-croissance-231852.html"
-   },
-   {
-    "titre": "Gaël Chalvon-Demersay (Mayoly) : Soulager les salles d'attentes",
-    "source": "decideurs-magazine",
-    "date": "2025-10-12",
-    "url": "https://www.decideurs-magazine.com/innovation-sante/62150-gael-chalvon-demersay-mayoly-soulager-les-salles-d-attentes.html"
    }
   ],
   "MEGA BIO PHARMA": [],
@@ -490,6 +497,12 @@
     "source": "Zamin.uz",
     "date": "2026-12-08",
     "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
+   },
+   {
+    "titre": "Michael Page plc maintient ses prévisions de bénéfices pour l’exercice 2026",
+    "source": "Zonebourse",
+    "date": "2026-10-13",
+    "url": "https://www.zonebourse.com/actualite-bourse/michael-page-plc-maintient-ses-previsions-de-benefices-pour-la-exercice-2026-ce785ddddc8ef12d"
    },
    {
     "titre": "Michael Page (PAGE)",
@@ -508,12 +521,6 @@
     "source": "ufc-fr",
     "date": "2026-09-05",
     "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
-   },
-   {
-    "titre": "Michael Page",
-    "source": "rhmatin",
-    "date": "2015-07-05",
-    "url": "https://www.rhmatin.com/annuaires/recrutement-talents/michael-page.html"
    }
   ],
   "RH PARTNERS": [

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ANAP": [
@@ -36,16 +36,22 @@
   ],
   "Achil.": [
    {
+    "titre": "Directeur de Site Industriel (H/F/X) – Leadership et transformation",
+    "source": "cadremploi",
+    "date": "2026-11-16",
+    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156590361451993399"
+   },
+   {
+    "titre": "Customer Success Manager – Mobilité électrique (H/F/X)",
+    "source": "cadremploi",
+    "date": "2026-10-16",
+    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156552180967978769"
+   },
+   {
     "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
     "source": "journaldesfemmes",
     "date": "2026-07-24",
     "url": "https://www.journaldesfemmes.fr/prenoms/achil/prenom-64199"
-   },
-   {
-    "titre": "Achil LE STRAT",
-    "source": "rugbyamateur",
-    "date": "2024-05-03",
-    "url": "https://rugbyamateur.fr/joueur/achil-le-strat/"
    },
    {
     "titre": "Monocoque habitable | Achil 1300 Alu",
@@ -58,44 +64,38 @@
     "source": "hudl",
     "date": "2022-10-06",
     "url": "https://www.hudl.com/profile/17702628"
-   },
-   {
-    "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
-    "source": "Ladepeche.fr",
-    "date": "2019-03-01",
-    "url": "https://www.ladepeche.fr/2019/03/01/lachil-cafe-debranche-ses-guitares-et-ferme-son-rideau,8044098.php"
    }
   ],
   "Ajinomoto": [
    {
-    "titre": "Ajinomoto (Malaysia) Berhad publie ses résultats pour le deuxième trimestre et le semestre clos le 30 septembre 2026",
-    "source": "Zonebourse",
+    "titre": "Demonstração de Resultados 2802",
+    "source": "Investing",
+    "date": "2026-12-10",
+    "url": "https://br.investing.com/equities/ajinomoto-co.,-inc.-income-statement"
+   },
+   {
+    "titre": "Ajinomoto Buka Lowongan Kerja Lagi, Simak Syaratnya",
+    "source": "Liputan6",
+    "date": "2026-11-28",
+    "url": "https://www.liputan6.com/bisnis/read/8343953/ajinomoto-buka-lowongan-kerja-lagi-simak-syaratnya"
+   },
+   {
+    "titre": "Ajinomoto (Malaysia) Berhad presenta sus resultados del segundo trimestre y de los seis meses cerrados el 30 de septiembre de 2026",
+    "source": "MarketScreener",
     "date": "2026-11-26",
-    "url": "https://www.zonebourse.com/actualite-bourse/ajinomoto-malaysia-berhad-publie-ses-resultats-pour-le-deuxieme-trimestre-et-le-semestre-clos-le-3-ce7851d9d98af421"
+    "url": "https://es.marketscreener.com/noticias/ajinomoto-malaysia-berhad-presenta-sus-resultados-del-segundo-trimestre-y-de-los-seis-meses-cerrad-ce7851d9d98af421"
+   },
+   {
+    "titre": "Ajinomoto (Malaysia) Berhad rapporteert resultaten over het tweede kwartaal en de zes maanden eindigend op 30 september 2026",
+    "source": "MarketScreener",
+    "date": "2026-11-26",
+    "url": "https://nl.marketscreener.com/beursnieuws/ajinomoto-malaysia-berhad-rapporteert-resultaten-over-het-tweede-kwartaal-en-de-zes-maanden-eindig-ce7851d9d98af421"
    },
    {
     "titre": "2802 - Ajinomoto Co., Inc.",
     "source": "Investing",
     "date": "2026-11-25",
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
-   },
-   {
-    "titre": "À Nesle, le japonais Ajinomoto fait des projets innovants et engagés",
-    "source": "lagazettefrance",
-    "date": "2026-09-01",
-    "url": "https://www.lagazettefrance.fr/article/a-nesle-le-japonais-ajinomoto-fait-des-projets-innovants-et-engages"
-   },
-   {
-    "titre": "Sepanjang 2025, Ajinomoto Kurangi Penggunaan Plastik hingga 1.736 Ton",
-    "source": "money.kompas",
-    "date": "2026-03-12",
-    "url": "https://money.kompas.com/read/2026/03/12/152033126/sepanjang-2025-ajinomoto-kurangi-penggunaan-plastik-hingga-1736-ton"
-   },
-   {
-    "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
-    "source": "agfeed.com.br",
-    "date": "2025-11-12",
-    "url": "https://agfeed.com.br/negocios/na-receita-da-ajinomoto-plano-e-repetir-melhor-ano-da-historia-nos-fertilizantes/"
    }
   ],
   "Coactis Santé": [
@@ -131,7 +131,39 @@
    }
   ],
   "DIGITAL MED": [],
+  "E consulting RH": [
+   {
+    "titre": "E-consulting RH",
+    "source": "agence-api.ouest-france",
+    "date": "2026-07-01",
+    "url": "https://agence-api.ouest-france.fr/annuaire/societe/e-consulting-rh-3ca6cb18-e76b-43b1-9742-00af3f97dec1"
+   },
+   {
+    "titre": "Trois acteurs du recrutement fondent l’association GP2S",
+    "source": "rhmatin",
+    "date": "2008-07-02",
+    "url": "https://www.rhmatin.com/recrutement-talents/interim/trois-acteurs-du-recrutement-fondent-l-association-gp2s.html"
+   },
+   {
+    "titre": "consulting RH ouvre une agence à Nantes",
+    "source": "agence-api.ouest-france",
+    "date": "2008-04-17",
+    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/consulting-rh-ouvre-une-agence-a-nantes-8ee20f07-89d9-42bc-8627-9756fc7531ff"
+   },
+   {
+    "titre": "Entretien avec Eric Lecamus, Fondateur, E-consulting RH",
+    "source": "cadremploi",
+    "date": "2007-04-09",
+    "url": "https://www.cadremploi.fr/editorial/actualites/actu-emploi/detail/article/entretien-avec-eric-lecamus.html"
+   }
+  ],
   "Eurobio Scientific": [
+   {
+    "titre": "Forum Bourse Eurobio Scientific",
+    "source": "boursier.com",
+    "date": "2026-12-10",
+    "url": "https://www.boursier.com/actions/forum/eurobio-scientific-ex-diaxonhit-FR0013240934,FR.html"
+   },
    {
     "titre": "L'OPR sur les actions Eurobio-Scientific démarre ce lundi",
     "source": "Zonebourse",
@@ -139,10 +171,10 @@
     "url": "https://www.zonebourse.com/actualite-bourse/l-opr-sur-les-actions-eurobio-scientific-demarre-ce-lundi-ce7851d3d88cf527"
    },
    {
-    "titre": "Eurobio Scientific : l'offre publique de retrait à 26,55 € ouverte du 7 au 18 décembre",
-    "source": "Idéal Investisseur",
-    "date": "2026-12-04",
-    "url": "https://www.ideal-investisseur.fr/actions-b/eurobio-scientific-loffre-publique-de-retrait-a-2655-ouverte-du-7-au-18-decembre/31078.html"
+    "titre": "Eurobio Scientific : l’offre de retrait à 26,55 euros par action s’ouvre lundi, jusqu’au 18 décembre",
+    "source": "refrance",
+    "date": "2026-12-06",
+    "url": "https://refrance.fr/eurobio-scientific-loffre-de-retrait-a-2655-euros-par-action-souvre-lundi-jusquau-18-decembre/"
    },
    {
     "titre": "Eurobio Scientific : ouverture de l’offre publique de retrait jusqu’au 18 décembre",
@@ -151,19 +183,25 @@
     "url": "https://www.zonebourse.com/actualite-bourse/eurobio-scientific-ouverture-de-la-offre-publique-de-retrait-jusqua-au-18-decembre-ce7851d2dd8ef52d"
    },
    {
-    "titre": "Eurobio Scientific : l'AMF valide l'offre à 26,55 € avant un retrait obligatoire",
+    "titre": "Eurobio Scientific : l'offre publique de retrait à 26,55 € ouverte du 7 au 18 décembre",
     "source": "Idéal Investisseur",
     "date": "2026-12-04",
-    "url": "https://www.ideal-investisseur.fr/actions-b/eurobio-scientific-lamf-valide-loffre-a-2655-avant-un-retrait-obligatoire/30965.html"
-   },
-   {
-    "titre": "Eurobio Scientific : l'OPR sera ouverte du lundi 7 au vendredi 18 décembre",
-    "source": "Boursier.com",
-    "date": "2026-12-04",
-    "url": "https://www.boursier.com/actions/actualites/news/eurobio-scientific-l-opr-sera-ouverte-du-lundi-7-au-vendredi-18-decembre-999644.html"
+    "url": "https://www.ideal-investisseur.fr/actions-b/eurobio-scientific-loffre-publique-de-retrait-a-2655-ouverte-du-7-au-18-decembre/31078.html"
    }
   ],
   "FHF": [
+   {
+    "titre": "Foot : La FIFA valide 9 arbitres haïtiens pour l’année 2027",
+    "source": "Haiti-Tempo",
+    "date": "2026-12-11",
+    "url": "https://haititempo.com/foot-la-fifa-valide-9-arbitres-haitiens-pour-lannee-2027/"
+   },
+   {
+    "titre": "Football : le championnat national masculin de 2ème division débutera le 10 janvier 2027",
+    "source": "Rezo Nòdwès",
+    "date": "2026-12-09",
+    "url": "https://rezonodwes.com/2026/12/football-le-championnat-national-masculin-de-2eme-division-debutera-le-10-janvier-2027/"
+   },
    {
     "titre": "D2 haïtienne : la FHF relance la machine, 17 équipes en route vers la reconquête !",
     "source": "Le National",
@@ -181,46 +219,9 @@
     "source": "Journal International de Médecine",
     "date": "2026-12-08",
     "url": "https://www.jim.fr/viewarticle/sarthe-exp%C3%A9rimente-responsabilit%C3%A9-2026a1001bqx"
-   },
-   {
-    "titre": "« Je ne suis pas là pour faire le gendarme » : à la tête des hôpitaux de Paca, Agnès Buzyn veut « jouer collectif »",
-    "source": "Nice-Matin",
-    "date": "2026-12-07",
-    "url": "https://www.nicematin.com/sante/je-ne-suis-pas-la-pour-faire-le-gendarme-a-la-tete-des-hopitaux-de-paca-agnes-buzyn-veut-jouer-collectif-10771579"
-   },
-   {
-    "titre": "Football : La FHF lance une formation préparatoire à la licence C de la Concacaf",
-    "source": "Vant Bèf Info",
-    "date": "2026-12-07",
-    "url": "https://vantbefinfo.com/football-la-fhf-lance-une-formation-preparatoire-a-la-licence-c-de-la-concacaf/"
    }
   ],
-  "Fed Business": [
-   {
-    "titre": "David Guyot (Fed Business) : « Responsable marketing digital, un profil recherché »",
-    "source": "Emarketing",
-    "date": "2013-02-12",
-    "url": "https://www.e-marketing.fr/Thematique/management-1090/Breves/David-Guyot-Fed-Business-Responsable-marketing-digital-profil-recherche-184471.htm"
-   },
-   {
-    "titre": "Fed Business se positionne sur le secteur du recrutement de commerciaux",
-    "source": "Actionco",
-    "date": "2012-11-29",
-    "url": "https://www.actionco.fr/Action-Commerciale/Article/Fed-Business-se-positionne-sur-le-secteur-du-recrutement-de-commerciaux-45045-1.htm"
-   },
-   {
-    "titre": "Recrutement : création de Fed Business",
-    "source": "Emarketing",
-    "date": "2012-11-15",
-    "url": "https://www.e-marketing.fr/Thematique/management-1090/Breves/Recrutement-creation-Fed-Business-185686.htm"
-   },
-   {
-    "titre": "Fed Business, nouveau venu dans le secteur du recrutement de profils commerciaux",
-    "source": "Actionco",
-    "date": "2012-10-22",
-    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Fed-Business-nouveau-venu-dans-secteur-recrutement-profils-commerciaux-195258.htm"
-   }
-  ],
+  "Fed Business": [],
   "Fizimed": [
    {
     "titre": "Fizimed, la start-up pionnière de la santé intime connectée",
@@ -262,10 +263,10 @@
     "url": "https://www.ideal-investisseur.fr/actions/genoway-FR0004053510-societe.html"
    },
    {
-    "titre": "Analyst consensus — GENOWAY",
-    "source": "ideal-investisseur",
-    "date": "2026-12-07",
-    "url": "https://www.ideal-investisseur.fr/en/analyst-consensus/genoway/FR0004053510.html"
+    "titre": "genOway vise une croissance de plus de 20% des ventes de Modèles Catalogue au S1 2027",
+    "source": "ABC Bourse",
+    "date": "2026-11-03",
+    "url": "https://www.abcbourse.com/marches/genoway-vise-une-croissance-de-plus-de-20-des-ventes-de-modeles-catalogue-au-s1_705523"
    },
    {
     "titre": "Partenariat de distribution exclusif aux Etats-Unis pour genOway",
@@ -274,48 +275,30 @@
     "url": "https://www.tradingsat.com/actualites/informations-societes/partenariat-de-distribution-exclusif-aux-etats-unis-pour-genoway-1173088.html"
    },
    {
-    "titre": "Christian Grenier PDG de Genoway",
-    "source": "Boursier.com",
-    "date": "2026-11-01",
-    "url": "https://www.boursier.com/actions/actualites/interviews/christian-grenier-pdg-de-genoway-5076.html"
-   },
-   {
     "titre": "genOway annonce un accord de distribution stratégique exclusif avec Taconic Biosciences pour devenir le leader des modèles humanisés aux Etats-Unis",
     "source": "ActusNews",
     "date": "2026-09-23",
     "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
+   },
+   {
+    "titre": "Genoway: genOway s'allie à Taconic Biosciences pour accélérer aux Etats-Unis",
+    "source": "Trading Sat",
+    "date": "2026-09-23",
+    "url": "https://www.tradingsat.com/genoway-FR0004053510/actualites/genoway-genoway-s-allie-a-taconic-biosciences-pour-accelerer-aux-etats-unis-1170661.html"
    }
   ],
   "GLOBAL D": [
-   {
-    "titre": "Naxicap offre à Global D son indépendance",
-    "source": "capitalfinance.lesechos",
-    "date": "2024-11-13",
-    "url": "https://capitalfinance.lesechos.fr/deals/lbo/naxicap-offre-a-global-d-son-independance-2131351"
-   },
-   {
-    "titre": "Global D",
-    "source": "dentaire365",
-    "date": "2022-10-05",
-    "url": "https://www.dentaire365.fr/exposant/global-d/"
-   },
-   {
-    "titre": "Global D",
-    "source": "Caducee",
-    "date": "2016-10-05",
-    "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
-   },
-   {
-    "titre": "Global D – TRANSFERTS NUMERIQUES GLOBAL D",
-    "source": "dentaire365",
-    "date": "2014-11-24",
-    "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
-   },
    {
     "titre": "Le lyonnais Global D innove dans les implants dentaires",
     "source": "Les Echos Patrimoine",
     "date": "2013-11-05",
     "url": "https://www.lesechos.fr/2013/11/le-lyonnais-global-d-innove-dans-les-implants-dentaires-331040"
+   },
+   {
+    "titre": "Global D regroupe ses activités dentaires",
+    "source": "L'Usine Nouvelle",
+    "date": "2013-07-11",
+    "url": "https://www.usinenouvelle.com/article/global-d-regroupe-ses-activites-dentaires.N201295"
    }
   ],
   "GROUPE LEPINE": [
@@ -354,30 +337,31 @@
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
    },
    {
+    "titre": "Horiba ABX SAS",
+    "source": "Nature",
+    "date": "2024-03-31",
+    "url": "https://www.nature.com/nature-index/institution-outputs/France/Horiba%20ABX%20SAS/5614a88c140ba05b7f8b456c"
+   },
+   {
     "titre": "Horiba ABX Pentra 60C+ User manual",
     "source": "archive",
     "date": "2020-05-19",
     "url": "https://archive.org/details/manual_Horiba_ABX_Pentra_60C_User_manual"
    },
    {
-    "titre": "Hématologie - Automate Yumizen H2500 - Horiba ABX - Information de sécurité",
+    "titre": "Hématologie - Automate Yumizen H2500 - Horiba ABX SAS - Information de sécurité",
     "source": "ansm.sante",
-    "date": "2018-12-16",
-    "url": "https://ansm.sante.fr/informations-de-securite/hematologie-automate-yumizen-h2500-horiba-abx"
+    "date": "2018-07-22",
+    "url": "https://ansm.sante.fr/informations-de-securite/hematologie-automate-yumizen-h2500-horiba-abx-sas"
    },
    {
     "titre": "HORIBA ABX Introduces Laboratory Automation Systems",
     "source": "BioSpace",
     "date": "2008-10-30",
     "url": "https://www.biospace.com/b-horiba-abx-b-introduces-laboratory-automation-systems"
-   },
-   {
-    "titre": "Horiba ABX mise sur les réactifs",
-    "source": "L'Usine Nouvelle",
-    "date": "2007-07-03",
-    "url": "https://www.usinenouvelle.com/article/horiba-abx-mise-sur-les-reactifs.N19270"
    }
   ],
+  "IN SITU TRAINING": [],
   "INNOTHERA CORPORATE SERVICES": [],
   "L'Etincelle RH": [
    {
@@ -399,24 +383,24 @@
     "url": "https://x.com/letincellerh/status/1420038983816470528"
    },
    {
+    "titre": "RH. L’Étincelle RH accueille un haut-cadre de Oui Care à son capital",
+    "source": "agence-api.ouest-france",
+    "date": "2021-06-23",
+    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/rh-letincelle-rh-accueille-un-haut-cadre-de-oui-care-a-son-capital-f851488f-7028-4bbb-b4e2-7fb9c21151d2"
+   },
+   {
     "titre": "Recrutement. Le cabinet nantais l’Etincelle RH prend pied à Angers",
     "source": "agence-api.ouest-france",
     "date": "2020-11-25",
     "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/recrutement-le-cabinet-nantais-letincelle-rh-prend-pied-a-angers-6e003b0c-3a9d-4bdc-9ea5-9e1f5d43301e"
-   },
-   {
-    "titre": "L'étincelle RH on X: \"On recherche un·e Assistant·e Commercial·e ⚠️ Job Alert Rien que pour toi #Business #PortesDuParadis #i4emploi https://t.co/89dIVTZso1\"",
-    "source": "x",
-    "date": "2020-08-31",
-    "url": "https://x.com/letincellerh/status/1300395915069607936"
    }
   ],
   "LABORATOIRES URGO HEALTHCARE": [
    {
-    "titre": "Humexlib état grippal : deux lots rappelés pour une erreur d’étiquetage en braille",
-    "source": "Le Moniteur des pharmacies",
-    "date": "2026-11-27",
-    "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/humexlib-etat-grippal-deux-lots-rappeles-pour-une-erreur-detiquetage-en-braille"
+    "titre": "Cadeaux aux pharmaciens : « Non, vraiment, fallait pas »",
+    "source": "le Moniteur des pharmacie",
+    "date": "2023-10-27",
+    "url": "https://www.lemoniteurdespharmacies.fr/business/groupements/cadeaux-aux-pharmaciens-non-vraiment-fallait-pas"
    },
    {
     "titre": "Les Laboratoires Urgo Healthcare choisissent RPCA",
@@ -460,6 +444,12 @@
   "Le Mercato de l'Emploi": [],
   "MAYOLY": [
    {
+    "titre": "CODEINE-ERYSIMUM MAYOLY SPINDLER SANS SUCRE, sirop",
+    "source": "vidal",
+    "date": "2026-11-18",
+    "url": "https://www.vidal.fr/medicaments/codeine-erysimum-mayoly-spindler-sirop-sans-sucre-6456.html"
+   },
+   {
     "titre": "Suppositoire A La Glycerine Mayoly Spindler : posologie, effets secondaires, équivalents",
     "source": "sante.journaldesfemmes",
     "date": "2026-09-15",
@@ -472,37 +462,57 @@
     "url": "https://www.lemonde.fr/economie/article/2026/06/23/le-laboratoire-mayoly-relocalise-en-france-la-production-de-colchicine-un-medicament-essentiel-contre-la-goutte_6708616_3234.html"
    },
    {
-    "titre": "Mayoly relocalise la production de colchicine en Bourgogne et mise sur la souveraineté sanitaire",
-    "source": "lagazettefrance",
-    "date": "2026-06-23",
-    "url": "https://www.lagazettefrance.fr/article/mayoly-relocalise-la-production-de-colchicine-en-bourgogne-et-mise-sur-la-souverainete-sanitaire"
-   },
-   {
-    "titre": "Comment Mayoly rapatrie en France la production de colchicine dans l’Yonne, chez les laboratoires Galien",
-    "source": "L'Usine Nouvelle",
-    "date": "2025-12-08",
-    "url": "https://www.usinenouvelle.com/sante-pharma/pharma/comment-mayoly-rapatrie-en-france-la-production-de-colchicine-dans-lyonne-chez-les-laboratoires-galien.37OOT5FIJFESVKFALIKFQ6ITTI.html"
-   },
-   {
     "titre": "Mayoly mise sur la France",
     "source": "pharmaceutiques",
     "date": "2025-11-21",
     "url": "https://pharmaceutiques.com/actualites/entreprises/mayoly-mise-sur-la-france/"
+   },
+   {
+    "titre": "L'entreprise Mayoly inaugure une nouvelle ligne de production sur son site de L'Isle-sur-la-Sorgue",
+    "source": "La Provence",
+    "date": "2025-10-29",
+    "url": "https://www.laprovence.com/article/economie/62981805332726/lentreprise-mayoly-inaugure-une-nouvelle-ligne-de-production-sur-son-site-de-lisle-sur-la-sorgue"
    }
   ],
   "MEGA BIO PHARMA": [],
+  "Manpower": [
+   {
+    "titre": "On a discuté IA, emploi avec Riccardo Barberis, directeur France et Europe du Nord de ManpowerGroup",
+    "source": "Challenges",
+    "date": "2026-12-08",
+    "url": "https://www.challenges.fr/economie/on-a-discute-ia-emploi-avec-riccardo-barberis-directeur-france-et-europe-du-nord-de-manpowergroup_647476"
+   },
+   {
+    "titre": "Finances ManpowerGroup Inc.",
+    "source": "Zonebourse",
+    "date": "2026-12-07",
+    "url": "https://www.zonebourse.com/cours/action/MANPOWERGROUP-INC-13459/finances/"
+   },
+   {
+    "titre": "How to Increase Manpower in Europa Universalis 5",
+    "source": "Game Rant",
+    "date": "2025-11-05",
+    "url": "https://gamerant.com/europa-universalis-5-eu5-how-increase-manpower/"
+   },
+   {
+    "titre": "Manpower: new technologies and jobs",
+    "source": "opportimes",
+    "date": "2024-02-19",
+    "url": "https://www.opportimes.com/en/manpower-new-technologies-and-jobs/"
+   },
+   {
+    "titre": "Manpower Planning and Development Process",
+    "source": "Houston Chronicle",
+    "date": "2011-07-18",
+    "url": "https://smallbusiness.chron.com/manpower-planning-development-process-14690.html"
+   }
+  ],
   "Michael Page": [
    {
     "titre": "Khamzat Chimaev et Michael Page s’affronteront à Tbilissi",
     "source": "Zamin.uz",
     "date": "2026-12-08",
     "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
-   },
-   {
-    "titre": "Michael Page plc maintient ses prévisions de bénéfices pour l’exercice 2026",
-    "source": "Zonebourse",
-    "date": "2026-10-13",
-    "url": "https://www.zonebourse.com/actualite-bourse/michael-page-plc-maintient-ses-previsions-de-benefices-pour-la-exercice-2026-ce785ddddc8ef12d"
    },
    {
     "titre": "Michael Page (PAGE)",
@@ -521,15 +531,15 @@
     "source": "ufc-fr",
     "date": "2026-09-05",
     "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
+   },
+   {
+    "titre": "Michael Page",
+    "source": "rhmatin",
+    "date": "2015-07-05",
+    "url": "https://www.rhmatin.com/annuaires/recrutement-talents/michael-page.html"
    }
   ],
   "RH PARTNERS": [
-   {
-    "titre": "Jean-François Battesti cède RH Partners au Castrais Laurent Dupont",
-    "source": "Ladepeche.fr",
-    "date": "2023-09-18",
-    "url": "https://www.ladepeche.fr/2023/09/18/jean-francois-battesti-cede-rh-partners-au-castrais-laurent-dupont-11461341.php"
-   },
    {
     "titre": "Emploi en Nouvelle-Aquitaine : « Les candidats sont archi sollicités », selon le cabinet de recrutement RH Partners",
     "source": "Sud Ouest",
@@ -553,6 +563,12 @@
     "source": "Ouest-France",
     "date": "2015-07-02",
     "url": "https://www.ouest-france.fr/bretagne/quimper-29000/le-groupe-gorioux-sassocie-rh-partners-3537850"
+   },
+   {
+    "titre": "Quimper : Le cabinet Gorioux rejoint RH Partners",
+    "source": "Le Journal des Entreprises",
+    "date": "2015-06-26",
+    "url": "https://www.lejournaldesentreprises.com/article/quimper-le-cabinet-gorioux-rejoint-rh-partners-105194"
    }
   ],
   "Randstad professional": [

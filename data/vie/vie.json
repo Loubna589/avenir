@@ -1,11 +1,11 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 78,
-   "lues": 78,
+   "annoncees": 82,
+   "lues": 82,
    "sante": 13
   },
   {
@@ -16,22 +16,22 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 27,
-   "lues": 27,
-   "sante": 11
+   "annoncees": 26,
+   "lues": 26,
+   "sante": 9
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 32,
-   "lues": 32,
-   "sante": 3
+   "annoncees": 33,
+   "lues": 33,
+   "sante": 2
   }
  ],
  "incompletes": [],
- "nb_offres": 130,
- "nb_sante": 28,
+ "nb_offres": 134,
+ "nb_sante": 26,
  "nb_sante_marketing": 8,
- "nb_fonctions": 52,
+ "nb_fonctions": 56,
  "offres": [
   {
    "id": "247270",
@@ -204,6 +204,27 @@
    "marketing": true
   },
   {
+   "id": "249462",
+   "entreprise": "AIR CLOUD",
+   "intitule": "ACCOUNT EXECUTIVE (H/F)",
+   "lieu": "ESPAGNE - VALENCE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249462",
+   "extrait": "À propos d’Air Cloud Air Cloud est une société spécialisée dans l’intégration et la commercialisation de solutions cloud pour les entreprises. Partenaire officiel de Microsoft, nous accompagnons les sociétés françaises et espagnoles dans leur transformation digitale. Dans le cadre de notre développe",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-11",
+   "expire": "2027-01-10",
+   "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
    "id": "249413",
    "entreprise": "AIRBUS",
    "intitule": "VIE 2027-India-Employment Marketing Specialist-H/F (H/F)",
@@ -243,6 +264,27 @@
    "publiee": "2026-11-30",
    "expire": "2026-12-30",
    "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
+   "id": "249376",
+   "entreprise": "B.G.",
+   "intitule": "ASSISTANT(E) INSIGHTS & CATEGORY MANAGER (H/F)",
+   "lieu": "SUISSE - CRESSIER",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249376",
+   "extrait": "Savencia est un groupe alimentaire international, familial et indépendant, créé en 1956. Il compte plus de 25 000 collaborateurs dans le monde et commercialise ses marques dans 120 pays. Guidé par sa mission « Entreprendre pour bien nourrir l’Homme », le Groupe Savencia développe des...",
+   "sante": false,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-11",
+   "expire": "2027-01-10",
+   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -327,6 +369,27 @@
    ],
    "publiee": "2026-12-10",
    "expire": "2027-01-09",
+   "debut": "2027-04-01",
+   "marketing": true
+  },
+  {
+   "id": "249451",
+   "entreprise": "BMS",
+   "intitule": "E-commerce Marketplace Expert (H/F)",
+   "lieu": "MAURICE - GRAND BAIE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249451",
+   "extrait": "Ton rôle ? Faire performer ton portefeuille de produits à tous les niveaux. Au sein de l’équipe Sales de BMS International, tu seras responsable de la gestion d’un portefeuille de plus de 7 millions d’euros de chiffre d’affaires annuel, avec pour mission d’assurer croissance, rentabilité...",
+   "sante": false,
+   "fonctions": [
+    "digital"
+   ],
+   "recherches": [
+    "santé"
+   ],
+   "publiee": "2026-12-11",
+   "expire": "2027-01-10",
    "debut": "2027-04-01",
    "marketing": true
   },
@@ -434,6 +497,27 @@
    "publiee": "2026-11-26",
    "expire": "2026-12-26",
    "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
+   "id": "249447",
+   "entreprise": "COMPAGNIE DE SAINT-GOBAIN",
+   "intitule": "Coordinateur Marketing (H/F)",
+   "lieu": "CANADA - MISSISSAUGA",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249447",
+   "extrait": "Informations clés Localisation : Mississauga (Ontario), Canada Contrat : V.I.E. Durée : 24 mois Temps de travail : Temps plein, présence sur site 5 jours par semaine Pourquoi avons-nous besoin de vous ? Dans le cadre du développement de l'organisation commerciale de Saint-Gobain au Canada...",
+   "sante": false,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-11",
+   "expire": "2027-01-10",
+   "debut": "2027-04-01",
    "marketing": true
   },
   {
@@ -1055,27 +1139,6 @@
    "marketing": true
   },
   {
-   "id": "238017",
-   "entreprise": "SQUARE",
-   "intitule": "Business Manager - Bruxelles (H/F)",
-   "lieu": "BELGIQUE - BRUXELLES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/238017",
-   "extrait": "Square Management Belgium is part of Square Management Group of over 900 consultants. Our strategy and organization consulting firm has experienced one of the strongest growth rates in its market over the past 15 years. It operates in 10 practices that concentrate the expertise of...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-12-07",
-   "expire": "2027-01-06",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
    "id": "246470",
    "entreprise": "SQUARE",
    "intitule": "Business Manager (H/F)",
@@ -1094,6 +1157,27 @@
    "publiee": "2026-10-26",
    "expire": "2026-11-25",
    "debut": "2027-01-01",
+   "marketing": true
+  },
+  {
+   "id": "238017",
+   "entreprise": "SQUARE",
+   "intitule": "Business Manager - Bruxelles (H/F)",
+   "lieu": "BELGIQUE - BRUXELLES",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/238017",
+   "extrait": "Square Management Belgium is part of Square Management Group of over 900 consultants. Our strategy and organization consulting firm has experienced one of the strongest growth rates in its market over the past 15 years. It operates in 10 practices that concentrate the expertise of...",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-07",
+   "expire": "2027-01-06",
+   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -1284,39 +1368,6 @@
    "marketing": false
   },
   {
-   "id": "247066",
-   "entreprise": "MEDSCONNECT TECHNOLOGIES",
-   "intitule": "Lead Developpeur FullStack H/F | HealthTech | Télétravail - Barcelone (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247066",
-   "extrait": "Responsabilités Clés Au sein de l'équipe Dev, ta mission s’axera autour de 3 sujets : Développer des APIs : Concevoir, développer et maintenir des APIs en Nodejs Collaborer étroitement avec l’équipe Front-End : Travailler en tandem avec notre équipe Product/OPS pour créer des solutions web...",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "santé",
-    "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247062",
-   "entreprise": "MEDSCONNECT TECHNOLOGIES",
-   "intitule": "Head of Operations H/F - HealthTech - Télétravail hybride à Barcelone (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247062",
-   "extrait": "Nous recherchons un(e) Directeur des Opérations / COO Le V.I.E. est prévu pour une durée maximale de 2 ans. Si tout se passe bien durant la mission, celle-ci peut naturellement déboucher sur une poursuite de la collaboration au sein de l'entreprise. Secteur d’activité : Médical...",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
    "id": "245480",
    "entreprise": "PRODUCT DEVELOPMENT EMPLOYENEURSHIP",
    "intitule": "Supply Chain Specialist M/F (H/F)",
@@ -1381,6 +1432,23 @@
    "marketing": false
   },
   {
+   "id": "247051",
+   "entreprise": "UCB PHARMA",
+   "intitule": "Scientist - In Vivo Epilepsy (H/F)",
+   "lieu": "BELGIQUE - BRAINE L ALLEUD",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/247051",
+   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "pharma",
+    "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
    "id": "247145",
    "entreprise": "UCB PHARMA",
    "intitule": "Bioprocess Engineer Junior (H/F)",
@@ -1441,23 +1509,6 @@
    "fonctions": [],
    "recherches": [
     "pharma"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247051",
-   "entreprise": "UCB PHARMA",
-   "intitule": "Scientist - In Vivo Epilepsy (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247051",
-   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma",
-    "chef de produit"
    ],
    "marketing": false
   },
@@ -1911,6 +1962,23 @@
    "marketing": false
   },
   {
+   "id": "249470",
+   "entreprise": "GRAITEC INNOVATION",
+   "intitule": "CRM Developer (H/F)",
+   "lieu": "ESPAGNE - BARCELONE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249470",
+   "extrait": "Le CRM est la pierre angulaire de l’expérience client chez GRAITEC. Il constitue le référentiel maître des clients, alimente les parcours clients sur tous les canaux, y compris les services numériques en libre-service et l’application GRAITEC Advantage, et soutient l’automatisation à travers l’ensem",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing",
+    "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
    "id": "248395",
    "entreprise": "GRAITEC INNOVATION",
    "intitule": "Work Experience Partner (H/F)",
@@ -2163,6 +2231,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249450",
+   "entreprise": "SAGEMCOM BROADBAND SAS",
+   "intitule": "Ingénieur Support Technique (FAE) - Portugal H/F) (H/F)",
+   "lieu": "PORTUGAL - LISBONNE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249450",
+   "extrait": "Notre département Audio et Vidéo poursuit sa croissance et étend sa gamme de produit Décodeurs numériques pour opérateur TV avec des enceintes connectées et des assistants vocaux révolutionnant l'expérience utilisateur et l'accès aux contenus des médias audio et vidéos. Ces produits sont réalisés en",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "chef de produit"
    ],
    "marketing": false
   },

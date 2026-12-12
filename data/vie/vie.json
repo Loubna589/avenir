@@ -1,12 +1,12 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
    "annoncees": 82,
    "lues": 82,
-   "sante": 13
+   "sante": 12
   },
   {
    "recherche": "pharma",
@@ -29,8 +29,8 @@
  ],
  "incompletes": [],
  "nb_offres": 134,
- "nb_sante": 26,
- "nb_sante_marketing": 8,
+ "nb_sante": 25,
+ "nb_sante_marketing": 7,
  "nb_fonctions": 56,
  "offres": [
   {
@@ -180,27 +180,6 @@
    "publiee": "2026-11-12",
    "expire": "2026-12-12",
    "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
-   "id": "247930",
-   "entreprise": "VITRY FRERES",
-   "intitule": "Représentant des ventes itinérant (H/F)",
-   "lieu": "ALLEMAGNE - BERLIN",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247930",
-   "extrait": "Rejoignez une entreprise française d'excellence présente depuis plus de 230 ans ! Secteur Pharmacie & Cosmétique Nous recherchons un(e) : Représentant Commercial Itinérant (H/F) Résidence : Allemagne Votre mission : Véritable ambassadeur(drice) de la marque Vitry, vous participez activement au dével",
-   "sante": true,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-16",
-   "expire": "2026-12-01",
-   "debut": "2027-01-01",
    "marketing": true
   },
   {
@@ -623,6 +602,27 @@
    "publiee": "2026-11-26",
    "expire": "2026-12-26",
    "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
+   "id": "249448",
+   "entreprise": "FONROCHE LIGHTING",
+   "intitule": "Creative Content Creator – USA (V.I.E.) – H/F (H/F)",
+   "lieu": "ETATS-UNIS - DALLAS -TX-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249448",
+   "extrait": "1. Création de contenus et direction créative Imaginer des concepts originaux, audacieux et différenciants. Développer des formats de communication non conventionnels, capables de capter l'attention et de générer de l'engagement. Construire des narrations fortes autour de nos produits, de nos réalis",
+   "sante": false,
+   "fonctions": [
+    "digital"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-12",
+   "expire": "2027-01-11",
+   "debut": "2027-03-01",
    "marketing": true
   },
   {

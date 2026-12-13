@@ -1,12 +1,12 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 82,
-   "lues": 82,
-   "sante": 12
+   "annoncees": 81,
+   "lues": 81,
+   "sante": 11
   },
   {
    "recherche": "pharma",
@@ -16,22 +16,22 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 26,
-   "lues": 26,
+   "annoncees": 24,
+   "lues": 24,
    "sante": 9
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 33,
-   "lues": 33,
+   "annoncees": 32,
+   "lues": 32,
    "sante": 2
   }
  ],
  "incompletes": [],
- "nb_offres": 134,
- "nb_sante": 25,
- "nb_sante_marketing": 7,
- "nb_fonctions": 56,
+ "nb_offres": 130,
+ "nb_sante": 24,
+ "nb_sante_marketing": 6,
+ "nb_fonctions": 55,
  "offres": [
   {
    "id": "247270",
@@ -159,27 +159,6 @@
    "publiee": "2026-10-29",
    "expire": "2026-11-28",
    "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "248266",
-   "entreprise": "SERVIER INTERNATIONAL",
-   "intitule": "OMNICHANNEL STRATEGY ANALYST (H/F)",
-   "lieu": "ARGENTINE - BUENOS AIRES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248266",
-   "extrait": "Leading French independent pharmaceutical Company, specialised in ethical medicinal products. 92% of Servier’s sales are achieved internationally, with several subsidiary companies abroad. We are looking for V.I.E’s, for our subsidiary in ARGENTINA Description of the mission: • Omnichannel Strategy ",
-   "sante": true,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-12",
-   "expire": "2026-12-12",
-   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -2107,38 +2086,6 @@
    "marketing": false
   },
   {
-   "id": "248258",
-   "entreprise": "ORANO MINING",
-   "intitule": "Hydrogéologue F/H (H/F)",
-   "lieu": "CANADA - SASKATOON",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248258",
-   "extrait": "Orano recrute un(e) Hydrogéologue VIE au Canada À propos du poste Orano recherche un(e) Hydrogéologue VIE pour rejoindre son département Sécurité, Santé, Environnement et Réglementation. Vous contribuerez à la gestion des eaux souterraines, au développement de modèles hydrogéologiques et à l'accompa",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "246975",
-   "entreprise": "ORANO MINING",
-   "intitule": "Géophysicien.ne (H/F)",
-   "lieu": "CANADA - SASKATOON",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246975",
-   "extrait": "Orano Canada est l'un des principaux producteurs d'uranium au Canada et œuvre à propulser l'avenir grâce à une énergie propre ! Notre usine de McClean Lake est la plus avancée technologiquement au monde pour le traitement, sans dilution, du minerai d'uranium à haute teneur. Notre...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248704",
    "entreprise": "P.B.O.",
    "intitule": "Business Analyst & Contrôleur de Gestion H/F (H/F)",
@@ -2295,22 +2242,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248193",
-   "entreprise": "SOGEFI AIR & COOLING",
-   "intitule": "Spécialiste Méthodes (H/F)",
-   "lieu": "CANADA - MONTREAL -QC",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248193",
-   "extrait": "SPECIALISTE METHODES - VIE Basé(e) sur notre site : MONTREAL - Canada Business Unit : AIR & COOLING Durée de la mission : 24 mois Poste : Chez SOGEFI, un(e) spécialiste méthode et amélioration continue a pour mission principale d’analyser, de créer, de mettre à...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
    ],
    "marketing": false
   },

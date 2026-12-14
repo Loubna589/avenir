@@ -1,18 +1,18 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 81,
-   "lues": 81,
-   "sante": 11
+   "annoncees": 85,
+   "lues": 85,
+   "sante": 12
   },
   {
    "recherche": "pharma",
-   "annoncees": 8,
-   "lues": 8,
-   "sante": 6
+   "annoncees": 9,
+   "lues": 9,
+   "sante": 7
   },
   {
    "recherche": "santé",
@@ -22,16 +22,16 @@
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 32,
-   "lues": 32,
+   "annoncees": 30,
+   "lues": 30,
    "sante": 2
   }
  ],
  "incompletes": [],
- "nb_offres": 130,
- "nb_sante": 24,
- "nb_sante_marketing": 6,
- "nb_fonctions": 55,
+ "nb_offres": 134,
+ "nb_sante": 26,
+ "nb_sante_marketing": 7,
+ "nb_fonctions": 53,
  "offres": [
   {
    "id": "247270",
@@ -162,6 +162,28 @@
    "marketing": true
   },
   {
+   "id": "249572",
+   "entreprise": "SANOFI WINTHROP INDUSTRIE",
+   "intitule": "Communication & Project Management Office Specialist (H/F)",
+   "lieu": "MAROC - CASABLANCA",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249572",
+   "extrait": "About the job As Communication & Project Management Office Specialist VIE within our Communication team, you’ll be part of the implementation of several transformation projects and you will work closely with the Africa Head of Communication. Join the team transforming how healthcare is delivered for",
+   "sante": true,
+   "fonctions": [
+    "marketing",
+    "gestion de projet"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-14",
+   "expire": "2027-01-13",
+   "debut": "2027-06-01",
+   "marketing": true
+  },
+  {
    "id": "249462",
    "entreprise": "AIR CLOUD",
    "intitule": "ACCOUNT EXECUTIVE (H/F)",
@@ -201,27 +223,6 @@
    "publiee": "2026-12-10",
    "expire": "2027-01-09",
    "debut": "2027-05-01",
-   "marketing": true
-  },
-  {
-   "id": "248932",
-   "entreprise": "ARCELORMITTAL FRANCE",
-   "intitule": "Communication Specialist (H/F)",
-   "lieu": "LUXEMBOURG - ESCH SUR ALZETTE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248932",
-   "extrait": "Job Profile: Collaborating with the ArcelorMittal Steligence® team (~100 people worldwide) on various administrative tasks related to website design, social media presence, event organization, project tracking, brochures, and other marketing materials. Job Description: Ensuring the delivery of high-",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-30",
-   "expire": "2026-12-30",
-   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -859,27 +860,6 @@
    "marketing": true
   },
   {
-   "id": "246531",
-   "entreprise": "MOBILITY WORK",
-   "intitule": "Business Development Representative (BDR) – Espagne (H/F)",
-   "lieu": "ESPAGNE - MADRID",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246531",
-   "extrait": "Business Development Representative (BDR) – Espagne Localisation Poste basé en Espagne à Madrid, avec des déplacements ponctuels sur les sites industriels de nos clients et prospects. Contexte Mobility Work, la plateforme SaaS de GMAO nouvelle génération, accélère son développement en Espagne, où no",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "chef de produit"
-   ],
-   "publiee": "2026-11-19",
-   "expire": "2026-12-19",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
    "id": "248808",
    "entreprise": "NATIXIS INVESTMENT MANAGERS",
    "intitule": "V.I.E. - 12 mois - Sales Support and Marketing Assistant F/M (H/F)",
@@ -1160,27 +1140,6 @@
    "marketing": true
   },
   {
-   "id": "249207",
-   "entreprise": "TELCO OI",
-   "intitule": "BUSINESS DEVELOPET (H/F)",
-   "lieu": "MADAGASCAR - ANTANANARIVO",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249207",
-   "extrait": "PRESENTATION DE LA SOCIETE : Axian Properties est le pôle immobilier du groupe panafricain AXIAN. Présent principalement à Madagascar et en expansion sur plusieurs géographies africaines, Axian Properties regroupe des expertises intégrées autour de l’investissement, de la promotion, de la gestion d’",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-12-08",
-   "expire": "2027-01-07",
-   "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
    "id": "248425",
    "entreprise": "YELLOWSCAN",
    "intitule": "INGENIEUR COMMERCIAL TECHNIQUE TOPOGRAPHE (H/F)",
@@ -1327,6 +1286,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "248353",
+   "entreprise": "GUSTAVE ROUSSY TRANSFERT",
+   "intitule": "Responsable de développement USA (H/F)",
+   "lieu": "ETATS-UNIS - BOSTON -MA-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248353",
+   "extrait": "🚀 Envie de contribuer au rayonnement de l’innovation en oncologie à l’international ? Gustave Roussy Transfert recrute un(e) Responsable Développement USA en VIE à Boston, pour une mission de 18 mois ! Au cœur de l’écosystème d’innovation de Gustave Roussy, vous contribuerez au développement de...",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "pharma"
    ],
    "marketing": false
   },
@@ -1552,6 +1527,70 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249580",
+   "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
+   "intitule": "Product Line Associate (H/F)",
+   "lieu": "ITALIE - PAVIE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249580",
+   "extrait": "Job Description: Product Line Associate Reports To: Product Line Manager or Director (depending on organisational structure) Location: Europe Contract Type: Permanent Scope: RPSI Mission Overview: The Product Line Associate supports the Product Management team in identifying growth opportunities, un",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249578",
+   "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
+   "intitule": "Product Line Associate (H/F)",
+   "lieu": "ESPAGNE - BARCELONE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249578",
+   "extrait": "Job Description: Product Line Associate Reports To: Product Line Manager or Director (depending on organisational structure) Location: Europe Contract Type: Permanent Scope: RPSI Mission Overview: The Product Line Associate supports the Product Management team in identifying growth opportunities, un",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249577",
+   "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
+   "intitule": "Product Line Associate (H/F)",
+   "lieu": "ALLEMAGNE - FRANKENTHAL",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249577",
+   "extrait": "Job Description: Product Line Associate Reports To: Product Line Manager or Director (depending on organisational structure) Location: Europe Contract Type: Permanent Scope: RPSI Mission Overview: The Product Line Associate supports the Product Management team in identifying growth opportunities, un",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249576",
+   "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
+   "intitule": "Product Line Associate (H/F)",
+   "lieu": "ALLEMAGNE - LOHNE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249576",
+   "extrait": "Job Description: Product Line Associate Reports To: Product Line Manager or Director (depending on organisational structure) Location: Europe Contract Type: Permanent Scope: RPSI Mission Overview: The Product Line Associate supports the Product Management team in identifying growth opportunities, un",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -1909,6 +1948,22 @@
    "marketing": false
   },
   {
+   "id": "249560",
+   "entreprise": "FAURECIA CLARION ELECTRONICS EUROPE",
+   "intitule": "Planificateur de matériaux (H/F)",
+   "lieu": "HONGRIE - NAGYKATA",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249560",
+   "extrait": "Veiller à la disponibilité et au suivi des matériaux afin de soutenir le plan de production dans les délais impartis et d’assurer la gestion des stocks. Élaborer et mettre en œuvre des plans d’approvisionnement en matériaux afin de soutenir les calendriers de production et de...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "248761",
    "entreprise": "FORTIL GROUP",
    "intitule": "TALENT ACQUISITION (H/F)",
@@ -1954,22 +2009,6 @@
    "recherches": [
     "marketing",
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248395",
-   "entreprise": "GRAITEC INNOVATION",
-   "intitule": "Work Experience Partner (H/F)",
-   "lieu": "ETATS-UNIS - ATLANTA -GA-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248395",
-   "extrait": "Ce posten débutera au sein de nos bureaux parisiens et est à pourvoir dès que possible. GRAITEC recherche un(e) Work & Experience Partner Ce poste a pour mission de concevoir et d’optimiser les environnements de travail à l’échelle mondiale, tout en favorisant la performance de...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },
@@ -2086,6 +2125,22 @@
    "marketing": false
   },
   {
+   "id": "248258",
+   "entreprise": "ORANO MINING",
+   "intitule": "Hydrogéologue F/H (H/F)",
+   "lieu": "CANADA - SASKATOON",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248258",
+   "extrait": "Orano recrute un(e) Hydrogéologue VIE au Canada À propos du poste Orano recherche un(e) Hydrogéologue VIE pour rejoindre son département Sécurité, Santé, Environnement et Réglementation. Vous contribuerez à la gestion des eaux souterraines, au développement de modèles hydrogéologiques et à l'accompa",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "248704",
    "entreprise": "P.B.O.",
    "intitule": "Business Analyst & Contrôleur de Gestion H/F (H/F)",
@@ -2134,6 +2189,22 @@
    "marketing": false
   },
   {
+   "id": "249425",
+   "entreprise": "PLANISWARE",
+   "intitule": "Business Systems Engineer (H/F)",
+   "lieu": "ETATS-UNIS - SAN FRANCISCO -CA-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249425",
+   "extrait": "Planisware is a global software provider for project and strategic portfolio management. For nearly 30 years, we have helped organizations improve innovation, operational excellence, and portfolio decision-making. Today, more than 1,000 companies worldwide rely on Planisware to manage projects, reso",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
    "id": "245989",
    "entreprise": "PRODUCT DEVELOPMENT EMPLOYENEURSHIP",
    "intitule": "Customer Operations & Supply Chain Specialist (H/F)",
@@ -2162,22 +2233,6 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248270",
-   "entreprise": "SAFRAN HELICOPTER ENGINES",
-   "intitule": "Chargé-e de missions en Ressources Humaines (H/F)",
-   "lieu": "CANADA - MIRABEL -QC",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248270",
-   "extrait": "Dans le cadre d'un Volontariat International en Entreprise (VIE) au sein de Safran Helicopter Engines Canada à Mirabel, vous rejoindrez l'équipe Ressources Humaines et Santé, Sécurité et Environnement (SSE) et contribuerez activement au bon fonctionnement des activités du département. Rattaché-e à l",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },
@@ -2344,19 +2399,18 @@
    "marketing": false
   },
   {
-   "id": "246311",
-   "entreprise": "SUMITOMO (SHI) MATERIAL SOLUTIONS EUROPE",
-   "intitule": "INGENIEUR(E) SUPPORT TECHNIQUE (H/F)",
-   "lieu": "SINGAPOUR - SINGAPOUR",
+   "id": "249207",
+   "entreprise": "TELCO OI",
+   "intitule": "BUSINESS DEVELOPER (H/F)",
+   "lieu": "MADAGASCAR - ANTANANARIVO",
    "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246311",
-   "extrait": "Entreprise: SUMITOMO (SHI) Material Solutions Europe est une PME innovante située à Gennevilliers - 92 Au sein d'un groupe japonais fabricant d’équipements pour l'industrie du semi-conducteur (Sumitomo Heavy Industries, Ltd.),SUMITOMO (SHI) conçoit, fabrique et installe des systèmes à base de lasers",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249207",
+   "extrait": "PRESENTATION DE LA SOCIETE : Axian Properties est le pôle immobilier du groupe panafricain AXIAN. Présent principalement à Madagascar et en expansion sur plusieurs géographies africaines, Axian Properties regroupe des expertises intégrées autour de l’investissement, de la promotion, de la gestion d’",
    "sante": false,
    "fonctions": [],
    "recherches": [
-    "marketing",
-    "chef de produit"
+    "marketing"
    ],
    "marketing": false
   },

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ANAP": [
@@ -16,30 +16,42 @@
     "url": "https://www.bretagne.ars.sante.fr/agir-vss-sante-lapplication-pour-agir-contre-les-violences-sexistes-et-sexuelles-au-travail-en"
    },
    {
-    "titre": "L'Anap aide à évaluer les coûts des travaux liés à l'amélioration des locaux sanitaires",
-    "source": "infirmiers.com",
-    "date": "2025-07-17",
-    "url": "https://www.infirmiers.com/services/cadre-de-sante/lanap-aide-evaluer-les-couts-des-travaux-lies-lamelioration-des-locaux-sanitaires"
+    "titre": "Restitution du rapport de l'ANAP : un diagnostic qui appelle des actions rapides et structurelles pour l'avenir des hôpitaux de Digne-les-Bains et de Manosque",
+    "source": "paca.ars.sante",
+    "date": "2026-07-10",
+    "url": "https://www.paca.ars.sante.fr/restitution-du-rapport-de-lanap-un-diagnostic-qui-appelle-des-actions-rapides-et-structurelles-pour"
+   },
+   {
+    "titre": "Ruptures de parcours : l'Anap déploie sa boîte à outils",
+    "source": "ash",
+    "date": "2026-03-08",
+    "url": "https://www.ash.tm.fr/management-reseaux/ruptures-de-parcours-lanap-deploie-sa-boite-a-outils-972494.php"
    },
    {
     "titre": "Gestion des plannings hospitaliers : l’IA remporte le Duel organisé par l’Anap",
     "source": "Actu IA",
     "date": "2025-04-02",
     "url": "https://www.actuia.com/actualite/gestion-des-plannings-hospitaliers-lia-remporte-le-duel-organise-par-lanap/"
-   },
-   {
-    "titre": "L’Anap et la Commission nationale de psychiatrie s’engagent pour soutenir les établissements psychiatriques",
-    "source": "santementale",
-    "date": "2025-03-25",
-    "url": "https://www.santementale.fr/2025/03/lanap-et-la-commission-nationale-de-psychiatrie-cnp-sengagent-pour-soutenir-les-etablissements-psychiatriques/"
    }
   ],
   "Achil.": [
+   {
+    "titre": "Customer Success Manager – Mobilité électrique (H/F/X)",
+    "source": "cadremploi",
+    "date": "2026-10-16",
+    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156552180967978769"
+   },
    {
     "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
     "source": "journaldesfemmes",
     "date": "2026-07-24",
     "url": "https://www.journaldesfemmes.fr/prenoms/achil/prenom-64199"
+   },
+   {
+    "titre": "ACHIL KOMODO",
+    "source": "Infoconcert.com",
+    "date": "2026-04-25",
+    "url": "https://www.infoconcert.com/artiste/achil-komodo-34314/concerts"
    },
    {
     "titre": "Monocoque habitable | Achil 1300 Alu",
@@ -50,34 +62,22 @@
    {
     "titre": "Achil Côté",
     "source": "hudl",
-    "date": "2022-10-06",
+    "date": "2022-05-27",
     "url": "https://www.hudl.com/profile/17702628"
-   },
-   {
-    "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
-    "source": "Ladepeche.fr",
-    "date": "2019-03-01",
-    "url": "https://www.ladepeche.fr/2019/03/01/lachil-cafe-debranche-ses-guitares-et-ferme-son-rideau,8044098.php"
-   },
-   {
-    "titre": "SAVINES-LE-LAC / HOMMAGE Achil de Panaskhet, reconstructeur du village, est décédé... la disparition de l'architecte de Savines",
-    "source": "Le Dauphiné Libéré",
-    "date": "2010-05-08",
-    "url": "https://www.ledauphine.com/haute-provence/2010/05/08/achil-de-panaskhet-reconstructeur-du-village-est-decede...-la-disparition-de-l-architecte-de-savines"
    }
   ],
   "Ajinomoto": [
    {
-    "titre": "What does Ajinomoto, an MSG maker, have to do with AI chips? How this Japanese food giant became critical to AI supply chain",
-    "source": "The Economic Times",
-    "date": "2026-12-14",
-    "url": "https://economictimes.indiatimes.com/world/business/what-does-ajinomoto-an-msg-maker-have-to-do-with-ai-chips-how-this-japanese-food-giant-became-critical-to-ai-supply-chain/articleshow/136725560.cms"
+    "titre": "Pasca-Insiden Laka Kerja, PT Ajinomoto Indonesia Bakal Evaluasi K3 dan Fokus Pulihkan Empat Pekerja",
+    "source": "Radar Mojokerto",
+    "date": "2026-12-02",
+    "url": "https://radarmojokerto.jawapos.com/mojokerto/2612020015/pasca-insiden-laka-kerja-pt-ajinomoto-indonesia-bakal-evaluasi-k3-dan-fokus-pulihkan-empat-pekerja"
    },
    {
-    "titre": "AJINOMOTO CO INC",
-    "source": "Finanznachrichten",
-    "date": "2026-12-14",
-    "url": "https://www.finanznachrichten.de/nachrichten-aktien/ajinomoto-co-inc.htm"
+    "titre": "[Ajinomoto] Complete Guide to New Graduate Job Hunting | Company Analysis, Entry Sheet, Interviews, Motivation Statement PDF",
+    "source": "note",
+    "date": "2026-11-30",
+    "url": "https://note.com/clean_auk3643/n/n5316212c381a?hl=en"
    },
    {
     "titre": "2802 - Ajinomoto Co., Inc.",
@@ -86,16 +86,16 @@
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
    },
    {
-    "titre": "Test Ajinomoto : 292 produits Imo Mochi et Oyaki gratuits",
-    "source": "echantillonsclub",
-    "date": "2026-11-05",
-    "url": "https://www.echantillonsclub.com/222683-test-ajinomoto-produits-imo-mochi-oyaki-gratuits.html"
+    "titre": "O tempero que sustenta a IA: como a Ajinomoto domina 95% do mercado de chips",
+    "source": "exame",
+    "date": "2026-06-21",
+    "url": "https://exame.com/inteligencia-artificial/o-tempero-que-sustenta-a-ia-como-a-ajinomoto-domina-95-do-mercado-de-chips/"
    },
    {
-    "titre": "Michelin industrialise son projet de production de molécules par fermentation DragonFly sur le site d’Ajinomoto à Nesle",
-    "source": "L'Usine Nouvelle",
-    "date": "2026-10-09",
-    "url": "https://www.usinenouvelle.com/biosource/produits-biosources/michelin-industrialise-son-projet-de-production-de-molecules-par-fermentation-dragonfly-sur-le-site-dajinomoto-a-nesle.OKPO6PTMBVDSFNWBEZHRI6GZ5A.html"
+    "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
+    "source": "agfeed.com.br",
+    "date": "2025-11-12",
+    "url": "https://agfeed.com.br/negocios/na-receita-da-ajinomoto-plano-e-repetir-melhor-ano-da-historia-nos-fertilizantes/"
    }
   ],
   "Coactis Santé": [
@@ -153,12 +153,6 @@
   ],
   "Eurobio Scientific": [
    {
-    "titre": "L'OPR sur les actions Eurobio-Scientific démarre ce lundi",
-    "source": "Zonebourse",
-    "date": "2026-12-07",
-    "url": "https://www.zonebourse.com/actualite-bourse/l-opr-sur-les-actions-eurobio-scientific-demarre-ce-lundi-ce7851d3d88cf527"
-   },
-   {
     "titre": "Eurobio Scientific : l’offre de retrait à 26,55 euros par action s’ouvre lundi, jusqu’au 18 décembre",
     "source": "refrance",
     "date": "2026-12-06",
@@ -181,6 +175,12 @@
     "source": "Zonebourse",
     "date": "2026-12-04",
     "url": "https://www.zonebourse.com/actualite-bourse/eurobio-scientific-ouverture-de-la-offre-publique-de-retrait-jusqua-au-18-decembre-ce7851d2dd8ef52d"
+   },
+   {
+    "titre": "Eurobio Scientific : l'OPR sera ouverte du lundi 7 au vendredi 18 décembre",
+    "source": "Boursier.com",
+    "date": "2026-12-04",
+    "url": "https://www.boursier.com/actions/actualites/news/eurobio-scientific-l-opr-sera-ouverte-du-lundi-7-au-vendredi-18-decembre-999644.html"
    }
   ],
   "FHF": [
@@ -197,22 +197,54 @@
     "url": "https://lenouvelliste.com/article/274722/fhf-la-fifa-ouvre-la-porte-des-elections-aux-membres-du-comite-de-normalisation"
    },
    {
-    "titre": "« Je ne suis pas là pour faire le gendarme » : à la tête des hôpitaux de Paca, Agnès Buzyn veut « jouer collectif »",
-    "source": "Nice-Matin",
-    "date": "2026-12-07",
-    "url": "https://www.nicematin.com/sante/je-ne-suis-pas-la-pour-faire-le-gendarme-a-la-tete-des-hopitaux-de-paca-agnes-buzyn-veut-jouer-collectif-10771579"
-   },
-   {
     "titre": "Football : La FHF lance une formation préparatoire à la licence C de la Concacaf",
     "source": "Vant Bèf Info",
     "date": "2026-12-07",
     "url": "https://vantbefinfo.com/football-la-fhf-lance-une-formation-preparatoire-a-la-licence-c-de-la-concacaf/"
    },
    {
-    "titre": "FIFA accorde 6 mois supplémentaires au Comité de normalisation de la FHF",
-    "source": "Haiti-Tempo",
-    "date": "2026-12-05",
-    "url": "https://haititempo.com/fifa-accorde-6-mois-supplementaires-au-comite-de-normalisation-de-la-fhf/"
+    "titre": "Financement de l’hôpital : pourquoi Agnès Buzyn dénonce l’« effet pervers » de la tarification à l’activité",
+    "source": "Nice-Matin",
+    "date": "2026-12-06",
+    "url": "https://www.nicematin.com/sante/financement-de-l-hopital-pourquoi-agnes-buzyn-denonce-l-effet-pervers-de-la-tarification-a-l-activite-10771595"
+   },
+   {
+    "titre": "« Leur disparition serait catastrophique » : Agnès Buzyn défend fermement les Agences régionales de santé",
+    "source": "Nice-Matin",
+    "date": "2026-12-06",
+    "url": "https://www.nicematin.com/sante/leur-disparition-serait-catastrophique-agnes-buzyn-defend-fermement-les-agences-regionales-de-sante-10771590"
+   }
+  ],
+  "FONDATION MERIEUX": [
+   {
+    "titre": "Un centre de diagnostic et d’expertise sur la tuberculose voit le jour à Casablanca",
+    "source": "Le Matin via MSN",
+    "date": "2026-12-11",
+    "url": "https://www.msn.com/fr-xl/afrique-du-nord/maroc-actualite/un-centre-de-diagnostic-et-d-expertise-sur-la-tuberculose-voit-le-jour-%C3%A0-casablanca/ar-AA2jml74"
+   },
+   {
+    "titre": "Le président de la Fondation Mérieux et son épouse en visite au centre de santé mères-enfants de Amel",
+    "source": "L'Orient-Le Jour",
+    "date": "2022-12-15",
+    "url": "https://www.lorientlejour.com/article/1321726/le-president-de-la-fondation-merieux-et-son-epouse-en-visite-au-centre-de-sante-meres-enfants-de-amel.html"
+   },
+   {
+    "titre": "La Fondation Mérieux unifie et digitalise ses processus grâce à un système d'information cloud",
+    "source": "CIO Online",
+    "date": "2021-01-14",
+    "url": "https://www.cio-online.com/actualites/lire-la-fondation-merieux-unifie-et-digitalise-ses-processus-grace-a-un-systeme-d-information-cloud-12815.html"
+   },
+   {
+    "titre": "La fondation Mérieux veut faire barrage au Covid-19 dans les pays en voie de développement",
+    "source": "Les Echos Patrimoine",
+    "date": "2020-05-14",
+    "url": "https://www.lesechos.fr/industrie-services/services-conseils/la-fondation-merieux-veut-faire-barrage-au-covid-19-dans-les-pays-en-voie-de-developpement-1203065"
+   },
+   {
+    "titre": "La Fondation Mérieux et l'Institut Pasteur créent une fondation commune",
+    "source": "La Tribune",
+    "date": "2019-09-25",
+    "url": "https://www.latribune.fr/en-bref/2019-09-26/la-fondation-merieux-et-l-institut-pasteur-creent-une-fondation-commune-828905.html"
    }
   ],
   "Fed Business": [
@@ -250,28 +282,28 @@
     "url": "https://www.boursier.com/actions/actualites/interviews/christian-grenier-pdg-de-genoway-5076.html"
    },
    {
-    "titre": "Société Genoway — identité, dirigeants et registre légal",
-    "source": "ideal-investisseur",
-    "date": "2026-12-08",
-    "url": "https://www.ideal-investisseur.fr/actions/genoway-FR0004053510-societe.html"
-   },
-   {
     "titre": "genOway vise une croissance de plus de 20% des ventes de Modèles Catalogue au S1 2027",
     "source": "ABC Bourse",
     "date": "2026-11-03",
     "url": "https://www.abcbourse.com/marches/genoway-vise-une-croissance-de-plus-de-20-des-ventes-de-modeles-catalogue-au-s1_705523"
    },
    {
-    "titre": "Genoway : genOway annonce un accord de distribution stratégique exclusif avec Taconic Biosciences pour devenir le leader des modèles humanisés aux Etats-Unis",
-    "source": "Zonebourse",
+    "titre": "genOway annonce un accord de distribution stratégique exclusif avec Taconic Biosciences pour devenir le leader des modèles humanisés aux Etats-Unis",
+    "source": "ActusNews",
     "date": "2026-09-23",
-    "url": "https://www.zonebourse.com/actualite-bourse/genoway-genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-bioscience-ce785ad9d18ff223"
+    "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
    },
    {
     "titre": "Genoway: genOway s'allie à Taconic Biosciences pour accélérer aux Etats-Unis",
     "source": "Trading Sat",
     "date": "2026-09-23",
     "url": "https://www.tradingsat.com/genoway-FR0004053510/actualites/genoway-genoway-s-allie-a-taconic-biosciences-pour-accelerer-aux-etats-unis-1170661.html"
+   },
+   {
+    "titre": "Genoway : genOway annonce un accord de distribution stratégique exclusif avec Taconic Biosciences pour devenir le leader des modèles humanisés aux Etats-Unis",
+    "source": "Zonebourse",
+    "date": "2026-09-23",
+    "url": "https://www.zonebourse.com/actualite-bourse/genoway-genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-bioscience-ce785ad9d18ff223"
    }
   ],
   "GLOBAL D": [
@@ -332,7 +364,6 @@
     "url": "https://www.lejournaldesentreprises.com/article/groupe-lepine-le-fabricant-se-renforce-genay-52889"
    }
   ],
-  "Gi Group France": [],
   "HACARE": [],
   "HORIBA ABX SAS": [
    {
@@ -446,13 +477,45 @@
     "url": "https://agence-api.ouest-france.fr/annuaire/societe/lhh-recruitment-solutions-247b41d0-b7de-4e3f-b3e8-587e7af549db"
    }
   ],
+  "Laboratoire Aguettant": [
+   {
+    "titre": "Wind: E at 2.06 M/S",
+    "source": "Le Monde du Droit",
+    "date": "2026-09-27",
+    "url": "https://www.lemondedudroit.fr/deals/11660-mercure-avocats-a-conseille-le-laboratoire-aguettant.html"
+   },
+   {
+    "titre": "Aucun numéro d'alerte n'a été attribué",
+    "source": "ansm.sante",
+    "date": "2026-01-21",
+    "url": "https://ansm.sante.fr/informations-de-securite/ketoprofene-aguettant-100-mg-solution-pour-perfusion-laboratoire-aguettant"
+   },
+   {
+    "titre": "Le Laboratoire Aguettant procède, en accord avec l’ANSM, au rappel du lot mentionné ci-dessous de la spécialité :",
+    "source": "ansm.sante",
+    "date": "2022-07-31",
+    "url": "https://ansm.sante.fr/informations-de-securite/chlorure-de-sodium-proamp-0-0585-mg-ml-5-85-solution-a-diluer-pour-perfusion-laboratoire-aguettant"
+   },
+   {
+    "titre": "Le laboratoire Aguettant s'appuie sur France Relance pour doper sa production d'anesthésiants",
+    "source": "La Tribune",
+    "date": "2021-01-22",
+    "url": "https://www.latribune.fr/strategie/sante/2021-01-22/laboratoire-aguettant-un-projet-de-45-millions-pour-repondre-a-la-pandemie-873822.html"
+   },
+   {
+    "titre": "Le Laboratoire Aguettant choisit une solution de supervision en SaaS",
+    "source": "CIO Online",
+    "date": "2020-07-26",
+    "url": "https://www.cio-online.com/actualites/lire-le-laboratoire-aguettant-choisit-une-solution-de-supervision-en-saas-12404.html"
+   }
+  ],
   "Le Mercato de l'Emploi": [],
   "MANPOWER": [
    {
-    "titre": "Manpower Deutschland",
-    "source": "XING",
-    "date": "2026-11-16",
-    "url": "https://www.xing.com/pages/manpower-deutschland"
+    "titre": "446 offres d'emploi MANPOWER FRANCE",
+    "source": "cadremploi",
+    "date": "2024-10-04",
+    "url": "https://www.cadremploi.fr/emploi/liste_offres?entrepriseid=1506401180927"
    },
    {
     "titre": "Manpower: new technologies and jobs",
@@ -508,22 +571,34 @@
   "MEGA BIO PHARMA": [],
   "Michael Page": [
    {
+    "titre": "Cours Michael Page Plc",
+    "source": "Zonebourse",
+    "date": "2026-12-11",
+    "url": "https://www.zonebourse.com/cours/action/MICHAEL-PAGE-PLC-9590167/"
+   },
+   {
     "titre": "Khamzat Chimaev et Michael Page s’affronteront à Tbilissi",
     "source": "Zamin.uz",
     "date": "2026-12-08",
     "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
    },
    {
-    "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
-    "source": "ufc-fr",
-    "date": "2026-09-05",
-    "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
+    "titre": "Michael Page plc maintient ses prévisions de bénéfices pour l’exercice 2026",
+    "source": "Zonebourse",
+    "date": "2026-10-13",
+    "url": "https://www.zonebourse.com/actualite-bourse/michael-page-plc-maintient-ses-previsions-de-benefices-pour-la-exercice-2026-ce785ddddc8ef12d"
    },
    {
-    "titre": "Fabrice lacombe",
-    "source": "Le Figaro",
-    "date": "2022-06-22",
-    "url": "https://www.lefigaro.fr/tag/fabrice-lacombe"
+    "titre": "michael page...une arnaque",
+    "source": "Village de la Justice",
+    "date": "2026-10-13",
+    "url": "https://www.village-justice.com/forum/viewtopic.php?f=15&t=25192"
+   },
+   {
+    "titre": "Michael Page (PAGE)",
+    "source": "Investing",
+    "date": "2026-10-13",
+    "url": "https://es.investing.com/equities/michael-page"
    }
   ],
   "RH PARTNERS": [
@@ -635,6 +710,38 @@
     "source": "Actionco",
     "date": "2008-01-31",
     "url": "https://www.actionco.fr/Action-Commerciale/Article/Que-faire-pour-combattre-la-fuite-des-talents-commerciaux--23511-1.htm"
+   }
+  ],
+  "UCANSS": [
+   {
+    "titre": "Contrat santé de la Sécu : la justice tranche en faveur d'Alan et Allianz",
+    "source": "Les Echos",
+    "date": "2026-12-02",
+    "url": "https://www.lesechos.fr/finance-marches/banque-assurances/contrat-sante-de-la-secu-la-justice-tranche-en-faveur-dalan-et-allianz-2265841"
+   },
+   {
+    "titre": "Sécurité sociale : la justice a tranché sur l’attribution du marché de la couverture santé de 150 000 agents actifs",
+    "source": "L'Argus de l'assurance",
+    "date": "2026-12-02",
+    "url": "https://www.argusdelassurance.com/assurance-de-personnes/securite-sociale-la-justice-a-tranche-sur-lattribution-du-marche-de-la-couverture-sante-de-150-000-agents-actifs.K34CJ3MTCJGHZEH5FOB5HCTIME.html"
+   },
+   {
+    "titre": "À la Sécu, comment l’État impose les acteurs lucratifs pour la complémentaire santé des agents des caisses",
+    "source": "L'Humanité",
+    "date": "2026-10-29",
+    "url": "https://www.humanite.fr/politique/assurances/a-la-secu-comment-letat-impose-les-acteurs-lucratifs-pour-la-complementaire-sante-des-agents-des-caisses"
+   },
+   {
+    "titre": "Alan décroche la complémentaire santé des agents de la Sécu au terme d'une procédure contestée",
+    "source": "Le Figaro",
+    "date": "2026-10-28",
+    "url": "https://www.lefigaro.fr/flash-eco/alan-decroche-la-complementaire-sante-des-agents-de-la-secu-au-terme-d-une-procedure-contestee-20261028"
+   },
+   {
+    "titre": "Alan et Allianz remportent un contrat à 3 milliards d’euros auprès de l’Ucanss",
+    "source": "mind",
+    "date": "2026-10-28",
+    "url": "https://www.mind.eu.com/fintech/article/alan-et-allianz-remportent-un-contrat-a-3-milliards-deuros-aupres-de-lucanss/"
    }
   ],
   "Yalink": [

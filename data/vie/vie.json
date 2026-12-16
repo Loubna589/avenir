@@ -1,11 +1,11 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 85,
-   "lues": 85,
+   "annoncees": 76,
+   "lues": 76,
    "sante": 12
   },
   {
@@ -16,22 +16,22 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 24,
-   "lues": 24,
-   "sante": 9
+   "annoncees": 23,
+   "lues": 23,
+   "sante": 8
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 30,
-   "lues": 30,
+   "annoncees": 29,
+   "lues": 29,
    "sante": 2
   }
  ],
  "incompletes": [],
- "nb_offres": 134,
- "nb_sante": 26,
+ "nb_offres": 125,
+ "nb_sante": 25,
  "nb_sante_marketing": 7,
- "nb_fonctions": 53,
+ "nb_fonctions": 49,
  "offres": [
   {
    "id": "247270",
@@ -223,27 +223,6 @@
    "publiee": "2026-12-10",
    "expire": "2027-01-09",
    "debut": "2027-05-01",
-   "marketing": true
-  },
-  {
-   "id": "249376",
-   "entreprise": "B.G.",
-   "intitule": "ASSISTANT(E) INSIGHTS & CATEGORY MANAGER (H/F)",
-   "lieu": "SUISSE - CRESSIER",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249376",
-   "extrait": "Savencia est un groupe alimentaire international, familial et indépendant, créé en 1956. Il compte plus de 25 000 collaborateurs dans le monde et commercialise ses marques dans 120 pays. Guidé par sa mission « Entreprendre pour bien nourrir l’Homme », le Groupe Savencia développe des...",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-12-11",
-   "expire": "2027-01-10",
-   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -627,27 +606,6 @@
    "marketing": true
   },
   {
-   "id": "247762",
-   "entreprise": "GYS",
-   "intitule": "ASSISTANT MARKETING ET COMMUNICATION (F/H) (H/F)",
-   "lieu": "ITALIE - VENISE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247762",
-   "extrait": "Afin d’accélérer son développement international, GYS a créé en 2015 une filiale commerciale à Venise en Italie. Notre filiale italienne a permis à GYS de renforcer sa position sur le marché italien. Dans le cadre de l’expansion de nos activités en Italie, nous recherchons un/une...",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-10-30",
-   "expire": "2026-11-29",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
    "id": "249018",
    "entreprise": "HUMBIRD",
    "intitule": "Commercial Allemagne (H/F)",
@@ -791,29 +749,6 @@
    ],
    "publiee": "2026-11-10",
    "expire": "2026-12-10",
-   "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "247573",
-   "entreprise": "LAITA",
-   "intitule": "Attaché Commercial et Marketing (H/F)",
-   "lieu": "EMIRATS ARABES UNIS - DUBAI",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247573",
-   "extrait": "Au sein de notre bureau basé à Dubaï pour la zone Emirats Arabes-Unis, Arabie Saoudite, Qatar et Koweit, rattaché à la Direction des ventes, vous êtes chargé des missions suivantes : Vous participez à l’élaboration des plans et budget marketing, et piloterez la mise en...",
-   "sante": false,
-   "fonctions": [
-    "marketing",
-    "commercial"
-   ],
-   "recherches": [
-    "marketing",
-    "chef de produit"
-   ],
-   "publiee": "2026-11-20",
-   "expire": "2026-12-20",
    "debut": "2027-03-01",
    "marketing": true
   },
@@ -981,28 +916,6 @@
    ],
    "recherches": [
     "marketing"
-   ],
-   "publiee": "2026-11-26",
-   "expire": "2026-12-26",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
-   "id": "248784",
-   "entreprise": "PARKER HANNIFIN MANUFACTURING FRANCE",
-   "intitule": "Analyste Pricing F/H (H/F)",
-   "lieu": "SUISSE - ETOY",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248784",
-   "extrait": "Chez Parker, nous jouons un rôle essentiel dans les applications qui changent notre monde. Nous sommes présents dans presque tout ce qui bouge. Grâce à notre large éventail de technologies, y compris dans le domaine des technologies propres, nous aidons nos clients à résoudre leurs...",
-   "sante": false,
-   "fonctions": [
-    "accès au marché"
-   ],
-   "recherches": [
-    "marketing",
-    "chef de produit"
    ],
    "publiee": "2026-11-26",
    "expire": "2026-12-26",
@@ -1222,22 +1135,6 @@
    "recherches": [
     "marketing",
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "245853",
-   "entreprise": "EFE INTERNATIONAL",
-   "intitule": "Ingénieur logiciel IA, Member of Technical Staff (H/F)",
-   "lieu": "ETATS-UNIS - SAN FRANCISCO -CA-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/245853",
-   "extrait": "A propos de l'entreprise : ClarityCare AI est une start-up basée à San Francisco, fondée en 2024, qui développe des agents d'intelligence artificielle pour les assureurs santé américains. Nos agents lisent, analysent et adjudiquent en temps réel des dossiers cliniques complexes et des tâches adminis",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },
@@ -1531,70 +1428,6 @@
    "marketing": false
   },
   {
-   "id": "249580",
-   "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
-   "intitule": "Product Line Associate (H/F)",
-   "lieu": "ITALIE - PAVIE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249580",
-   "extrait": "Job Description: Product Line Associate Reports To: Product Line Manager or Director (depending on organisational structure) Location: Europe Contract Type: Permanent Scope: RPSI Mission Overview: The Product Line Associate supports the Product Management team in identifying growth opportunities, un",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249578",
-   "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
-   "intitule": "Product Line Associate (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249578",
-   "extrait": "Job Description: Product Line Associate Reports To: Product Line Manager or Director (depending on organisational structure) Location: Europe Contract Type: Permanent Scope: RPSI Mission Overview: The Product Line Associate supports the Product Management team in identifying growth opportunities, un",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249577",
-   "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
-   "intitule": "Product Line Associate (H/F)",
-   "lieu": "ALLEMAGNE - FRANKENTHAL",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249577",
-   "extrait": "Job Description: Product Line Associate Reports To: Product Line Manager or Director (depending on organisational structure) Location: Europe Contract Type: Permanent Scope: RPSI Mission Overview: The Product Line Associate supports the Product Management team in identifying growth opportunities, un",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249576",
-   "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
-   "intitule": "Product Line Associate (H/F)",
-   "lieu": "ALLEMAGNE - LOHNE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249576",
-   "extrait": "Job Description: Product Line Associate Reports To: Product Line Manager or Director (depending on organisational structure) Location: Europe Contract Type: Permanent Scope: RPSI Mission Overview: The Product Line Associate supports the Product Management team in identifying growth opportunities, un",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248723",
    "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
    "intitule": "Product Analyst (H/F)",
@@ -1699,38 +1532,6 @@
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/247931",
    "extrait": "As a VIE R&D Chemist, you will : - Contribute to the development, optimization, and validation of UV-curable adhesive systems and support the continuous improvement of existing products. - Assist in designing, performing, and analyzing laboratory experiments to develop new formulations and evaluate ",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248706",
-   "entreprise": "BOSTIK SA",
-   "intitule": "Product Line Manager Assistant - Hot Melt Specialties (H/F/X) (H/F)",
-   "lieu": "ETATS-UNIS - WAUWATOSA -WI-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248706",
-   "extrait": "- Stewards the Master Data Platform (MDP) for product setup and maintenance. Gathers and enters relevant product information into the system and proactively follows-up with stakeholders to ensure timely completion of workflows. - Serves as the team’s subject matter expert and one-stop resource for g",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248510",
-   "entreprise": "BOSTIK SA",
-   "intitule": "Product Line Manager Assistant - Converted Hot Melts (H/F/X) (H/F)",
-   "lieu": "ETATS-UNIS - WAUWATOSA -WI-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248510",
-   "extrait": "- Supports product setup and maintenance. Gathers relevant product information, proactively follows-up with stakeholders to ensure timely completion of workflows. - Serves as the primary source for gathering relevant product and financial data using SAP, BI Analyzer, Power BI, and other sources to s",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -2109,6 +1910,38 @@
    "marketing": false
   },
   {
+   "id": "249589",
+   "entreprise": "NEVERHACK",
+   "intitule": "Staffing Coordinator & Business Developer (H/F)",
+   "lieu": "BELGIQUE - BRAINE L ALLEUD",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249589",
+   "extrait": "À propos de NEVERHACK NEVERHACK est un groupe international de cybersécurité fort de plus de 40 ans d’expertise. Présent dans plus de 10 pays et comptant environ 1 200 collaborateurs, notre mission est de concevoir et de déployer des solutions de cybersécurité qui protègent les...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249588",
+   "entreprise": "NGEN LILLE",
+   "intitule": "INGENIEUR METHODES (H/F)",
+   "lieu": "BELGIQUE - LIEGE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249588",
+   "extrait": "💡 Créé en 2018, NGen vous accompagne sur votre montée en compétences via des projets à haute valeur ajoutée. Nous avons su développer notre expertise sur 5 implantations françaises en plus de notre agence belge qui a vu le jour en 2019. NGen Belgium, c’est...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
    "id": "245292",
    "entreprise": "NUMBERLY",
    "intitule": "Forward Deployed Engineer - AI & Data Analyst (VIE - New York) (H/F)",
@@ -2221,6 +2054,22 @@
    "marketing": false
   },
   {
+   "id": "249623",
+   "entreprise": "RENAULT SAS",
+   "intitule": "Software Buyer (H/F)",
+   "lieu": "CHINE - SHANGHAI",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249623",
+   "extrait": "Contexte et environnement Renault Group poursuit sa transformation pour devenir une entreprise technologique et digitale, tournée vers les services, les nouvelles technologies et les nouveaux usages de la mobilité. Dans ce contexte, les domaines du multimédia, des logiciels embarqués et de l'In-Vehi",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
    "id": "249363",
    "entreprise": "ROUTIN",
    "intitule": "Ingénieur Maintenance Industrielle H/F (H/F)",
@@ -2261,22 +2110,6 @@
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249019",
    "extrait": "Tefal, WMF, Krups, Rowenta, Moulinex, Emsa… These brands are part of the daily life of millions of consumers in more than 150 countries. With 32,000 employees and €8,3 billion sales in 2024, Groupe SEB is the leading worldwide manufacturer of small domestic appliances and cookware...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248365",
-   "entreprise": "SNCF VOYAGES DEVELOPPEMENT",
-   "intitule": "Direct Distribution Technician (H/F)",
-   "lieu": "ESPAGNE - MADRID",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248365",
-   "extrait": "\"We are OUIGO España, the new high speed train company in Spain, that have the objetive of approach the high speed trains to every people.\" We started our project in Spain in 2021. Actually we are opering in Madrid, Barcelona, Valencia, Zaragoza, Tarragona, Albacete and...",
    "sante": false,
    "fonctions": [],
    "recherches": [

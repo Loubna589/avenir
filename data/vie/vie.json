@@ -4,34 +4,34 @@
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 76,
-   "lues": 76,
+   "annoncees": 75,
+   "lues": 75,
    "sante": 12
   },
   {
    "recherche": "pharma",
-   "annoncees": 9,
-   "lues": 9,
-   "sante": 7
+   "annoncees": 8,
+   "lues": 8,
+   "sante": 6
   },
   {
    "recherche": "santé",
-   "annoncees": 23,
-   "lues": 23,
-   "sante": 8
+   "annoncees": 25,
+   "lues": 25,
+   "sante": 9
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 29,
-   "lues": 29,
-   "sante": 2
+   "annoncees": 32,
+   "lues": 32,
+   "sante": 3
   }
  ],
  "incompletes": [],
- "nb_offres": 125,
+ "nb_offres": 127,
  "nb_sante": 25,
- "nb_sante_marketing": 7,
- "nb_fonctions": 49,
+ "nb_sante_marketing": 6,
+ "nb_fonctions": 48,
  "offres": [
   {
    "id": "247270",
@@ -74,28 +74,6 @@
    "publiee": "2026-12-08",
    "expire": "2027-01-07",
    "debut": "2027-04-01",
-   "marketing": true
-  },
-  {
-   "id": "248394",
-   "entreprise": "LABORATOIRE D'AUDITION BENOIT",
-   "intitule": "BUSINESS DEVELOPMENT & OPERATIONS MANAGER (H/F)",
-   "lieu": "COLOMBIE - MEDELLIN",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248394",
-   "extrait": "Benoit Audition est un groupe international indépendant d'audioprothésistes, présent en Europe, en Afrique et en Amérique latine. Dans le cadre de notre développement en Colombie et au Panama, nous recherchons un Volontaire International en Entreprise (VIE) afin d'accompagner la croissance de notre ",
-   "sante": true,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing",
-    "santé"
-   ],
-   "publiee": "2026-11-18",
-   "expire": "2026-12-18",
-   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -396,6 +374,27 @@
    "marketing": true
   },
   {
+   "id": "249304",
+   "entreprise": "CIE ENGRENAGES REDUCTEURS MESSIAN DURAND",
+   "intitule": "Ingénieur Commercial (H/F)",
+   "lieu": "ETATS-UNIS - NEW ORLEANS -LA-",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249304",
+   "extrait": "FCMD North America est le bureau commercial et de support technique du Groupe CIF en Amérique du Nord. Le Groupe CIF est un groupe industriel familial français employant 1 000 collaborateurs et disposant de 7 sites de production en France et en Allemagne. Le Groupe...",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "chef de produit"
+   ],
+   "publiee": "2026-12-16",
+   "expire": "2027-01-15",
+   "debut": "2027-04-01",
+   "marketing": true
+  },
+  {
    "id": "248715",
    "entreprise": "CINE SOCIETY",
    "intitule": "Chargé(e) de développement commercial Allemagne – logiciels pour le cinéma (H/F)",
@@ -529,27 +528,6 @@
    "type": "VIE",
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/248459",
-   "extrait": "Evertrust is a French cybersecurity software vendor, specialized in Public Key Infrastructure (PKI), Certificate Lifecycle Management (CLM) and Crypto Posture Management. Our products, Stream, Horizon and our new CPM solution, help organizations across a wide range of industries secure their digital",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-26",
-   "expire": "2026-12-26",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
-   "id": "248457",
-   "entreprise": "EVERTRUST",
-   "intitule": "Sales Development Representative (H/F)",
-   "lieu": "EMIRATS ARABES UNIS - DUBAI",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248457",
    "extrait": "Evertrust is a French cybersecurity software vendor, specialized in Public Key Infrastructure (PKI), Certificate Lifecycle Management (CLM) and Crypto Posture Management. Our products, Stream, Horizon and our new CPM solution, help organizations across a wide range of industries secure their digital",
    "sante": false,
    "fonctions": [
@@ -1139,6 +1117,22 @@
    "marketing": false
   },
   {
+   "id": "245853",
+   "entreprise": "EFE INTERNATIONAL",
+   "intitule": "Ingénieur logiciel IA, Member of Technical Staff (H/F)",
+   "lieu": "ETATS-UNIS - SAN FRANCISCO -CA-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/245853",
+   "extrait": "A propos de l'entreprise : ClarityCare AI est une start-up basée à San Francisco, fondée en 2024, qui développe des agents d'intelligence artificielle pour les assureurs santé américains. Nos agents lisent, analysent et adjudiquent en temps réel des dossiers cliniques complexes et des tâches adminis",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "249419",
    "entreprise": "GE MEDICAL SYSTEMS",
    "intitule": "Juriste Financement et Droit des Affaires (H/F)",
@@ -1187,18 +1181,20 @@
    "marketing": false
   },
   {
-   "id": "248353",
-   "entreprise": "GUSTAVE ROUSSY TRANSFERT",
-   "intitule": "Responsable de développement USA (H/F)",
-   "lieu": "ETATS-UNIS - BOSTON -MA-",
+   "id": "249415",
+   "entreprise": "GROUPE FORMULANCE",
+   "intitule": "Technical Sales Developer – CASE (H/F)",
+   "lieu": "ALLEMAGNE - BERLIN",
    "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248353",
-   "extrait": "🚀 Envie de contribuer au rayonnement de l’innovation en oncologie à l’international ? Gustave Roussy Transfert recrute un(e) Responsable Développement USA en VIE à Boston, pour une mission de 18 mois ! Au cœur de l’écosystème d’innovation de Gustave Roussy, vous contribuerez au développement de...",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249415",
+   "extrait": "Formulance est un groupe spécialisé dans le développement, le marketing et la distribution de matières premières chimiques de spécialité, d'ingrédients naturels et de solutions innovantes à destination des marchés industriels, de la cosmétique, de la parfumerie et de la santé. Le groupe s'articule a",
    "sante": true,
    "fonctions": [],
    "recherches": [
-    "pharma"
+    "marketing",
+    "santé",
+    "chef de produit"
    ],
    "marketing": false
   },
@@ -1364,13 +1360,29 @@
    "marketing": false
   },
   {
-   "id": "248378",
+   "id": "249716",
+   "entreprise": "ACALY",
+   "intitule": "INGENIEUR QUALITE FOURNISSEUR (H/F)",
+   "lieu": "BELGIQUE - BRUXELLES",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249716",
+   "extrait": "À propos d'ACALY : ACALY est une société de conseil en ingénierie créée en 2015, implantée en France (Lille, Paris, Lyon et Nantes), en Suisse et en Belgique. Partenaire privilégié des entreprises industrielles, nous accompagnons nos clients sur des projets à forte valeur ajoutée dans...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249714",
    "entreprise": "ACALY",
    "intitule": "DESSINATEUR MECANIQUE (H/F)",
    "lieu": "BELGIQUE - LIEGE",
    "type": "VIE",
    "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248378",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249714",
    "extrait": "Présentation d’ACALY ACALY est une société de conseil en ingénierie créée en 2015 et implantée en France à Lille, Paris, Lyon et Nantes, ainsi qu’en Suisse et en Belgique. Partenaire privilégié des entreprises industrielles, ACALY accompagne ses clients sur des projets à forte valeur ajoutée....",
    "sante": false,
    "fonctions": [],
@@ -1874,6 +1886,22 @@
    "fonctions": [],
    "recherches": [
     "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249731",
+   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
+   "intitule": "Chargé(e) de mission (pôle enjeux globaux) (H/F)",
+   "lieu": "ETATS-UNIS - NEW YORK -NY-",
+   "type": "VIA",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249731",
+   "extrait": "ATTENTION : Veillez à postuler via cette plate-forme pendant que l’offre est en ligne, celle-ci disparaîtra de ce site le jour d’expiration mentionné dans l’annonce à 00h01. *** Sous l’autorité hiérarchique du Chef du Pôle Enjeux Globaux, le/la VIA exercera les missions suivantes : 1/...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
    ],
    "marketing": false
   },

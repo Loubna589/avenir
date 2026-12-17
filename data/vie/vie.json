@@ -1,11 +1,11 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 75,
-   "lues": 75,
+   "annoncees": 77,
+   "lues": 77,
    "sante": 12
   },
   {
@@ -16,22 +16,22 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 25,
-   "lues": 25,
-   "sante": 9
+   "annoncees": 26,
+   "lues": 26,
+   "sante": 10
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 32,
-   "lues": 32,
+   "annoncees": 31,
+   "lues": 31,
    "sante": 3
   }
  ],
  "incompletes": [],
- "nb_offres": 127,
- "nb_sante": 25,
+ "nb_offres": 128,
+ "nb_sante": 26,
  "nb_sante_marketing": 6,
- "nb_fonctions": 48,
+ "nb_fonctions": 47,
  "offres": [
   {
    "id": "247270",
@@ -461,7 +461,7 @@
    "id": "248393",
    "entreprise": "DILYNX",
    "intitule": "Deployment project Manager (H/F)",
-   "lieu": "PORTUGAL - LISBONNE",
+   "lieu": "PORTUGAL - PORTO",
    "type": "VIE",
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/248393",
@@ -563,27 +563,6 @@
    "marketing": true
   },
   {
-   "id": "248707",
-   "entreprise": "GAINERIE 91",
-   "intitule": "Sales Junior (H/F)",
-   "lieu": "SUISSE - NEUCHATEL",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248707",
-   "extrait": "Description du poste Le Groupe Gainerie 91 est une entreprise à taille humaine dans le secteur du visual merchandising et du packaging pour les plus grandes marques du luxe. Depuis plus de 50 ans, nous avons à cœur d’affirmer une identité conjuguant inventivité, savoir-faire, innovation...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "chef de produit"
-   ],
-   "publiee": "2026-11-25",
-   "expire": "2026-12-25",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
    "id": "249018",
    "entreprise": "HUMBIRD",
    "intitule": "Commercial Allemagne (H/F)",
@@ -650,7 +629,7 @@
    "id": "249162",
    "entreprise": "J2S3",
    "intitule": "Strategic Account Executive (H/F)",
-   "lieu": "PORTUGAL - LISBONNE",
+   "lieu": "PORTUGAL - PORTO",
    "type": "VIE",
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249162",
@@ -671,7 +650,7 @@
    "id": "249163",
    "entreprise": "J2S3",
    "intitule": "Strategic Account Manager (H/F)",
-   "lieu": "PORTUGAL - LISBONNE",
+   "lieu": "PORTUGAL - PORTO",
    "type": "VIE",
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249163",
@@ -1117,6 +1096,22 @@
    "marketing": false
   },
   {
+   "id": "249784",
+   "entreprise": "CEVA SANTE ANIMALE",
+   "intitule": "VIE Buyer OPEX/Capex - North America (M/F) (H/F)",
+   "lieu": "ETATS-UNIS - LENEXA -KS-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249784",
+   "extrait": "• Reporting to the North America Purchasing Team, the VIE Buyer will support the management of indirect (OPEX/Capex) purchasing categories and contribute to sourcing projects aimed at generating value, reducing costs, and strengthening supplier partnerships across North America. • Main Responsibilit",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "245853",
    "entreprise": "EFE INTERNATIONAL",
    "intitule": "Ingénieur logiciel IA, Member of Technical Staff (H/F)",
@@ -1279,6 +1274,22 @@
    "marketing": false
   },
   {
+   "id": "249735",
+   "entreprise": "UCB PHARMA",
+   "intitule": "Global Product Supply Associate (H/F)",
+   "lieu": "BELGIQUE - BRAINE L ALLEUD",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249735",
+   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "pharma"
+   ],
+   "marketing": false
+  },
+  {
    "id": "247051",
    "entreprise": "UCB PHARMA",
    "intitule": "Scientist - In Vivo Epilepsy (H/F)",
@@ -1336,22 +1347,6 @@
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/248975",
    "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247284",
-   "entreprise": "UCB PHARMA",
-   "intitule": "Business Excellence Data Analyst (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247284",
-   "extrait": "External Manufacturing doit renforcer ses capacités en matière de data analytics, pour supporter digitilsation et d’excellence opérationnelle. La mission permettra d’accélérer la mise à disposition d’informations fiables et exploitables, de soutenir l’harmonisation des processus et d’améliorer le pi",
    "sante": true,
    "fonctions": [],
    "recherches": [
@@ -2002,22 +1997,6 @@
    "marketing": false
   },
   {
-   "id": "248704",
-   "entreprise": "P.B.O.",
-   "intitule": "Business Analyst & Contrôleur de Gestion H/F (H/F)",
-   "lieu": "TCHEQUIE / REPUBLIQUE TCHEQUE - PRAGUE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248704",
-   "extrait": "En étroite collaboration avec le Responsable du Contrôle de gestion, vous contribuerez à la transformation des outils et des méthodes de pilotage de la performance, notamment à travers la Business Intelligence et l'intelligence artificielle. Vos principales missions : 1.Optimiser l'analyse et le pil",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
    "id": "243976",
    "entreprise": "PALAMATIC FRANCE",
    "intitule": "CHARGÉ(E) D'AFFAIRES (H/F)",
@@ -2026,6 +2005,22 @@
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/243976",
    "extrait": "PALAMATIC PROCESS est une société de process industriels située à Brécé (10 km de Rennes), leader dans la manutention des poudres depuis 30 ans. Nous développons des lignes de process totalement automatisées pour des grands comptes industriels internationaux et dans tous les secteurs d'activité (l'O",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249730",
+   "entreprise": "PERNOD RICARD",
+   "intitule": "Finance & Controlling (H/F)",
+   "lieu": "ALLEMAGNE - COLOGNE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249730",
+   "extrait": "These are your tasks You support the monthly P&L reporting process, including management commentary for our regional headquarters in Paris, with a particular focus on marketing investments. You contribute to financial planning processes, including forecasts and Risk & Opportunity scenarios. You prep",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -2117,7 +2112,7 @@
    "id": "249450",
    "entreprise": "SAGEMCOM BROADBAND SAS",
    "intitule": "Ingénieur Support Technique (FAE) - Portugal H/F) (H/F)",
-   "lieu": "PORTUGAL - LISBONNE",
+   "lieu": "PORTUGAL - PORTO",
    "type": "VIE",
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249450",
@@ -2319,6 +2314,23 @@
    "sante": false,
    "fonctions": [],
    "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249517",
+   "entreprise": "WATURA",
+   "intitule": "Operations Manager / Bras droit de la COO (H/F)",
+   "lieu": "ETATS-UNIS - CHICAGO -IL-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249517",
+   "extrait": "Watura est une plateforme SaaS d'origine française qui propose des formations en ligne certifiantes (CEU) destinées aux opérateurs des services publics d'eau potable et d'eaux usées aux États-Unis. L'équipe de conception pédagogique est basée à Paris ; l'entité nord-américaine, basée à Chicago, port",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing",
     "santé"
    ],
    "marketing": false

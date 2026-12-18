@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ANAP": [
@@ -36,18 +36,6 @@
   ],
   "Achil.": [
    {
-    "titre": "Directeur de Site Industriel (H/F/X) – Leadership et transformation",
-    "source": "cadremploi",
-    "date": "2026-11-16",
-    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156590361451993399"
-   },
-   {
-    "titre": "Customer Success Manager – Mobilité électrique (H/F/X)",
-    "source": "cadremploi",
-    "date": "2026-10-16",
-    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156552180967978769"
-   },
-   {
     "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
     "source": "journaldesfemmes",
     "date": "2026-07-24",
@@ -64,27 +52,21 @@
     "source": "voilesetvoiliers.ouest-france",
     "date": "2024-01-15",
     "url": "https://voilesetvoiliers.ouest-france.fr/bateau/fiche-technique/voilier-monocoque-habitable-achil-1300-alu-v66/"
+   },
+   {
+    "titre": "Accueil Economie Économie Achil peut faire la queue dans les magasins pour vous",
+    "source": "A la Une",
+    "date": "2022-09-04",
+    "url": "https://www.estrepublicain.fr/economie/2022/09/05/achil-peut-faire-la-queue-dans-les-magasins-pour-vous"
+   },
+   {
+    "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
+    "source": "Ladepeche.fr",
+    "date": "2019-03-01",
+    "url": "https://www.ladepeche.fr/2019/03/01/lachil-cafe-debranche-ses-guitares-et-ferme-son-rideau,8044098.php"
    }
   ],
   "Ajinomoto": [
-   {
-    "titre": "[Ajinomoto] Complete Guide to New Graduate Job Hunting | Company Analysis, Entry Sheet, Interviews, Motivation Statement PDF",
-    "source": "note",
-    "date": "2026-11-30",
-    "url": "https://note.com/clean_auk3643/n/n5316212c381a?hl=en"
-   },
-   {
-    "titre": "Ajinomoto (Malaysia) Berhad presenta sus resultados del segundo trimestre y de los seis meses cerrados el 30 de septiembre de 2026",
-    "source": "MarketScreener",
-    "date": "2026-11-26",
-    "url": "https://es.marketscreener.com/noticias/ajinomoto-malaysia-berhad-presenta-sus-resultados-del-segundo-trimestre-y-de-los-seis-meses-cerrad-ce7851d9d98af421"
-   },
-   {
-    "titre": "Ajinomoto (Malaysia) Berhad rapporteert resultaten over het tweede kwartaal en de zes maanden eindigend op 30 september 2026",
-    "source": "MarketScreener",
-    "date": "2026-11-26",
-    "url": "https://nl.marketscreener.com/beursnieuws/ajinomoto-malaysia-berhad-rapporteert-resultaten-over-het-tweede-kwartaal-en-de-zes-maanden-eindig-ce7851d9d98af421"
-   },
    {
     "titre": "2802 - Ajinomoto Co., Inc.",
     "source": "Investing",
@@ -92,12 +74,31 @@
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
    },
    {
-    "titre": "O tempero que sustenta a IA: como a Ajinomoto domina 95% do mercado de chips",
-    "source": "exame",
-    "date": "2026-06-21",
-    "url": "https://exame.com/inteligencia-artificial/o-tempero-que-sustenta-a-ia-como-a-ajinomoto-domina-95-do-mercado-de-chips/"
+    "titre": "À Nesle, le japonais Ajinomoto fait des projets innovants et engagés",
+    "source": "lagazettefrance",
+    "date": "2026-09-01",
+    "url": "https://www.lagazettefrance.fr/article/a-nesle-le-japonais-ajinomoto-fait-des-projets-innovants-et-engages"
+   },
+   {
+    "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
+    "source": "agfeed.com.br",
+    "date": "2025-11-12",
+    "url": "https://agfeed.com.br/negocios/na-receita-da-ajinomoto-plano-e-repetir-melhor-ano-da-historia-nos-fertilizantes/"
+   },
+   {
+    "titre": "Cours Ajinomoto Co., Inc.",
+    "source": "Zonebourse",
+    "date": "2025-01-31",
+    "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
+   },
+   {
+    "titre": "Ajinomoto veut faire du Neubourg un pilier de sa production de gyozas",
+    "source": "actu",
+    "date": "2023-06-08",
+    "url": "https://actu.fr/normandie/le-neubourg_27428/ajinomoto-veut-faire-du-neubourg-un-pilier-de-sa-production-de-gyozas_59703131.html"
    }
   ],
+  "CAISSE PRIMAIRE D ASSURANCE MALADIE DU H": [],
   "Coactis Santé": [
    {
     "titre": "SantéBD : l’information médicale pour tous",
@@ -128,6 +129,38 @@
     "source": "ouiemagazine",
     "date": "2025-01-13",
     "url": "https://www.ouiemagazine.net/2025/01/13/bd-personnalisable-appareillage-auditif-coactis/"
+   }
+  ],
+  "DAYTONA": [
+   {
+    "titre": "L’effet Verstappen ? Daytona rajoute des billets pour les 24 Heures",
+    "source": "AutoHebdo",
+    "date": "2026-12-15",
+    "url": "https://www.autohebdo.fr/actualites/endurance/leffet-verstappen-daytona-rajoute-des-billets-pour-les-24-heures.html"
+   },
+   {
+    "titre": "Daytona – J2 : Dries Vanthoor et BMW en tête de la dernière journée, Nato reste la référence",
+    "source": "AutoHebdo",
+    "date": "2026-12-12",
+    "url": "https://www.autohebdo.fr/actualites/endurance/daytona-j2-dries-vanthoor-et-bmw-en-tete-de-la-derniere-journee-nato-reste-la-reference.html"
+   },
+   {
+    "titre": "24 Heures de Daytona 2027. Bourdais, Estre, Pin, Martins… Quinze pilotes français figurent sur la liste des engagés",
+    "source": "Ouest-France",
+    "date": "2026-12-10",
+    "url": "https://www.ouest-france.fr/sport/auto/endurance-imsa/24-heures-de-daytona-2027-bourdais-estre-pin-martins-quinze-pilotes-francais-figurent-sur-la-liste-des-engages-9d87fe16-f46f-11f1-9da8-b471bf7a4477"
+   },
+   {
+    "titre": "Daytona 2027 : Verstappen partage sa catégorie avec Ericsson pour son premier départ en Amérique",
+    "source": "Lente Desportiva via MSN",
+    "date": "2026-12-10",
+    "url": "https://www.msn.com/fr-ch/actualite/other/daytona-2027-verstappen-partage-sa-cat%C3%A9gorie-avec-ericsson-pour-son-premier-d%C3%A9part-en-am%C3%A9rique/ar-AA2jicgO"
+   },
+   {
+    "titre": "Max Verstappen dévoile sa livrée pour les 24 Heures de Daytona",
+    "source": "motorsport.com via MSN",
+    "date": "2026-12-09",
+    "url": "https://www.msn.com/fr-ca/autos/g%C3%A9n%C3%A9ral/max-verstappen-d%C3%A9voile-sa-livr%C3%A9e-pour-les-24-heures-de-daytona/ar-AA2jcSWh"
    }
   ],
   "DIGITAL MED": [],
@@ -185,16 +218,22 @@
   ],
   "FHF": [
    {
+    "titre": "\"Pris tôt, il y a des trajectoires qui peuvent changer\" : la psychiatrie face à la détresse des jeunes",
+    "source": "TF1 INFO",
+    "date": "2026-12-18",
+    "url": "https://www.tf1info.fr/sante/pris-tot-il-y-a-des-trajectoires-qui-peuvent-changer-la-psychiatrie-face-a-la-detresse-des-jeunes-2483396.html"
+   },
+   {
+    "titre": "Ophélie Labelle (CGT) succède à Céline Dugast à la présidence de l’ANFH",
+    "source": "business-times",
+    "date": "2026-12-17",
+    "url": "https://business-times.fr/ophelie-labelle-presidente-anfh-2027/"
+   },
+   {
     "titre": "FHF : la FIFA ouvre la porte des élections aux membres du Comité de normalisation",
     "source": "Le Nouvelliste",
     "date": "2026-12-08",
     "url": "https://lenouvelliste.com/article/274722/fhf-la-fifa-ouvre-la-porte-des-elections-aux-membres-du-comite-de-normalisation"
-   },
-   {
-    "titre": "Psychologues, comment prolonger le travail thérapeutique entre les séances avec les TCC en ligne ?",
-    "source": "Santé Mentale",
-    "date": "2026-12-08",
-    "url": "https://www.santementale.fr/2026/12/psychologues-comment-prolonger-le-travail-therapeutique-entre-les-seances-avec-les-tcc-en-ligne/"
    },
    {
     "titre": "Football : La FHF lance une formation préparatoire à la licence C de la Concacaf",
@@ -207,47 +246,16 @@
     "source": "Entrevue",
     "date": "2026-12-03",
     "url": "https://entrevue.fr/sante/renoncement-aux-soins-40-des-cas-lies-au-budget-alerte-le-barometre-fhf/"
-   },
-   {
-    "titre": "FHF CANCER",
-    "source": "fhf",
-    "date": "2026-11-23",
-    "url": "https://www.fhf.fr/fhf-cancer"
    }
   ],
-  "FONDATION MERIEUX": [
-   {
-    "titre": "Le président de la Fondation Mérieux et son épouse en visite au centre de santé mères-enfants de Amel",
-    "source": "L'Orient-Le Jour",
-    "date": "2022-12-15",
-    "url": "https://www.lorientlejour.com/article/1321726/le-president-de-la-fondation-merieux-et-son-epouse-en-visite-au-centre-de-sante-meres-enfants-de-amel.html"
-   },
-   {
-    "titre": "La Fondation Mérieux unifie et digitalise ses processus grâce à un système d'information cloud",
-    "source": "CIO Online",
-    "date": "2021-01-14",
-    "url": "https://www.cio-online.com/actualites/lire-la-fondation-merieux-unifie-et-digitalise-ses-processus-grace-a-un-systeme-d-information-cloud-12815.html"
-   },
-   {
-    "titre": "La Fondation Mérieux unifie et digitalise ses processus grâce à un système d'information cloud",
-    "source": "Le Monde Informatique",
-    "date": "2021-01-14",
-    "url": "https://www.lemondeinformatique.fr/it-direction/2021-01-15-la-fondation-merieux-unifie-et-digitalise-ses-processus-grace-a-un-systeme-d-information-cloud"
-   },
-   {
-    "titre": "La fondation Mérieux veut faire barrage au Covid-19 dans les pays en voie de développement",
-    "source": "Les Echos Patrimoine",
-    "date": "2020-05-14",
-    "url": "https://www.lesechos.fr/industrie-services/services-conseils/la-fondation-merieux-veut-faire-barrage-au-covid-19-dans-les-pays-en-voie-de-developpement-1203065"
-   },
-   {
-    "titre": "La Fondation Mérieux et l'Institut Pasteur créent une fondation commune",
-    "source": "La Tribune",
-    "date": "2019-09-25",
-    "url": "https://www.latribune.fr/en-bref/2019-09-26/la-fondation-merieux-et-l-institut-pasteur-creent-une-fondation-commune-828905.html"
-   }
-  ],
+  "FONDATION MERIEUX": [],
   "Fed Business": [
+   {
+    "titre": "Fed finance",
+    "source": "agence-api.ouest-france",
+    "date": "2026-07-01",
+    "url": "https://agence-api.ouest-france.fr/annuaire/societe/fed-a7be77b6-cb49-4eed-a6dc-ddbe514b4706"
+   },
    {
     "titre": "David Guyot (Fed Business) : « Responsable marketing digital, un profil recherché »",
     "source": "Emarketing",
@@ -274,45 +282,8 @@
    }
   ],
   "Forums Talents Handicap": [],
-  "GENOWAY": [
-   {
-    "titre": "Cotations genOway Deutsche Boerse AG",
-    "source": "Zonebourse",
-    "date": "2026-12-17",
-    "url": "https://www.zonebourse.com/cours/action/GENOWAY-50015/cotations/483912"
-   },
-   {
-    "titre": "Christian Grenier PDG de Genoway",
-    "source": "Boursier.com",
-    "date": "2026-12-09",
-    "url": "https://www.boursier.com/actions/actualites/interviews/christian-grenier-pdg-de-genoway-5076.html"
-   },
-   {
-    "titre": "genOway vise une croissance de plus de 20% des ventes de Modèles Catalogue au S1 2027",
-    "source": "ABC Bourse",
-    "date": "2026-11-03",
-    "url": "https://www.abcbourse.com/marches/genoway-vise-une-croissance-de-plus-de-20-des-ventes-de-modeles-catalogue-au-s1_705523"
-   },
-   {
-    "titre": "genOway annonce un accord de distribution stratégique exclusif avec Taconic Biosciences pour devenir le leader des modèles humanisés aux Etats-Unis",
-    "source": "ActusNews",
-    "date": "2026-09-23",
-    "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
-   },
-   {
-    "titre": "Genoway: genOway s'allie à Taconic Biosciences pour accélérer aux Etats-Unis",
-    "source": "Trading Sat",
-    "date": "2026-09-23",
-    "url": "https://www.tradingsat.com/genoway-FR0004053510/actualites/genoway-genoway-s-allie-a-taconic-biosciences-pour-accelerer-aux-etats-unis-1170661.html"
-   }
-  ],
+  "GENOWAY": [],
   "GLOBAL D": [
-   {
-    "titre": "Signature d'un paquet global d’accords avec la Suisse: le Conseil donne son feu vert",
-    "source": "consilium.europa",
-    "date": "2026-02-24",
-    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/02/24/council-greenlights-signing-of-package-of-agreements-with-switzerland/"
-   },
    {
     "titre": "Naxicap offre à Global D son indépendance",
     "source": "capitalfinance.lesechos",
@@ -332,42 +303,16 @@
     "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
    },
    {
+    "titre": "Global D – TRANSFERTS NUMERIQUES GLOBAL D",
+    "source": "dentaire365",
+    "date": "2014-11-24",
+    "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
+   },
+   {
     "titre": "Le lyonnais Global D innove dans les implants dentaires",
     "source": "Les Echos Patrimoine",
     "date": "2013-11-05",
     "url": "https://www.lesechos.fr/2013/11/le-lyonnais-global-d-innove-dans-les-implants-dentaires-331040"
-   }
-  ],
-  "GROUPE LEPINE": [
-   {
-    "titre": "Responsable Informatique F/H",
-    "source": "cadremploi",
-    "date": "2026-11-17",
-    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156590428187974369"
-   },
-   {
-    "titre": "Information n° R2607057 destinée aux pharmacies d'usage intérieur",
-    "source": "ansm.sante",
-    "date": "2026-03-11",
-    "url": "https://ansm.sante.fr/informations-de-securite/obturateur-centro-medullaire-a-ciment-orthopedie-obturateur-diaphysaire-airplug-t10-t12-groupe-lepine"
-   },
-   {
-    "titre": "Information n° R2603233 destinée aux établissements de santé",
-    "source": "ansm.sante",
-    "date": "2026-02-04",
-    "url": "https://ansm.sante.fr/informations-de-securite/implant-main-orthopedie-tige-metacarpienne-maia-t8s-groupe-lepine"
-   },
-   {
-    "titre": "Groupe Lépine: projet de 200 millions à Saint-Martin",
-    "source": "LaPresse",
-    "date": "2014-02-10",
-    "url": "https://www.lapresse.ca/affaires/economie/immobilier/201402/10/01-4737210-groupe-lepine-projet-de-200-millions-a-saint-martin.php"
-   },
-   {
-    "titre": "Groupe Lépine : Le fabricant se renforce à Genay",
-    "source": "Le Journal des Entreprises",
-    "date": "2009-03-05",
-    "url": "https://www.lejournaldesentreprises.com/article/groupe-lepine-le-fabricant-se-renforce-genay-52889"
    }
   ],
   "HACARE": [],
@@ -403,8 +348,47 @@
     "url": "https://www.biospace.com/b-horiba-abx-b-introduces-laboratory-automation-systems"
    }
   ],
-  "IN SITU TRAINING": [],
+  "IN SITU TRAINING": [
+   {
+    "titre": "In Situ Backpropagation Strategy That Progressively Updates Neural Network Layers Directly in HW (TU Eindhoven)",
+    "source": "Semiconductor Engineering",
+    "date": "2024-07-16",
+    "url": "https://semiengineering.com/in-situ-backpropagation-strategy-that-progressively-updates-neural-network-layers-directly-in-hw-tu-eindhoven/"
+   }
+  ],
   "INNOTHERA CORPORATE SERVICES": [],
+  "L'Etincelle RH": [
+   {
+    "titre": "Pour ses quinze ans, L’Étincelle RH s’implante à La Roche-sur-Yon",
+    "source": "informateurjudiciaire",
+    "date": "2025-06-19",
+    "url": "https://www.informateurjudiciaire.fr/actualites/pour-ses-quinze-ans-letincelle-rh-simplante-a-la-roche-sur-yon/"
+   },
+   {
+    "titre": "Le cabinet de recrutement nantais l'Étincelle RH s'implante à La Roche-sur-Yon pour ses 15 ans",
+    "source": "Le Journal des Entreprises",
+    "date": "2025-06-17",
+    "url": "https://www.lejournaldesentreprises.com/breve/le-cabinet-de-recrutement-nantais-letincelle-rh-simplante-la-roche-sur-yon-pour-ses-15-ans-2121790"
+   },
+   {
+    "titre": "L'étincelle RH on X: \"Hola @medicoop_63 Merci pour le follow Joie sur toi. Pour toute la semaine. Minimum. Le mois, l'année même \"",
+    "source": "x",
+    "date": "2021-07-27",
+    "url": "https://x.com/letincellerh/status/1420038983816470528"
+   },
+   {
+    "titre": "RH. L’Étincelle RH accueille un haut-cadre de Oui Care à son capital",
+    "source": "agence-api.ouest-france",
+    "date": "2021-06-23",
+    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/rh-letincelle-rh-accueille-un-haut-cadre-de-oui-care-a-son-capital-f851488f-7028-4bbb-b4e2-7fb9c21151d2"
+   },
+   {
+    "titre": "L'étincelle RH on X: \"On recherche un·e Assistant·e Commercial·e ⚠️ Job Alert Rien que pour toi #Business #PortesDuParadis #i4emploi https://t.co/89dIVTZso1\"",
+    "source": "x",
+    "date": "2020-08-31",
+    "url": "https://x.com/letincellerh/status/1300395915069607936"
+   }
+  ],
   "LABORATOIRES URGO HEALTHCARE": [
    {
     "titre": "Cadeaux aux pharmaciens : « Non, vraiment, fallait pas »",
@@ -427,10 +411,10 @@
     "url": "https://www.usatoday.com/press-release/story/61786/lhh-recruitment-solutions-earns-highest-rating-on-business-insiders-americas-top-recruiting-firms-2027-list/"
    },
    {
-    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
-    "source": "Yahoo Finance",
-    "date": "2026-08-06",
-    "url": "https://finance.yahoo.com/small-business/articles/lhh-recruitment-solutions-named-leader-170700427.html"
+    "titre": "Responsable HSE (h/f)",
+    "source": "L'Usine Nouvelle",
+    "date": "2026-11-14",
+    "url": "https://www.usinenouvelle.com/ils-recrutent-des-talents/offre-emploi/offre-emploi-responsable-hse-h-f-o-4344859"
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest’s U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
@@ -440,15 +424,15 @@
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
+    "source": "markets.financialcontent",
+    "date": "2026-08-06",
+    "url": "https://markets.financialcontent.com/stocks/article/accwirecq-2026-8-6-lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026"
+   },
+   {
+    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
     "source": "financialcontent",
     "date": "2026-08-06",
     "url": "https://www.financialcontent.com/article/accwirecq-2026-8-6-lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026"
-   },
-   {
-    "titre": "LHH Recruitment Solutions",
-    "source": "agence-api.ouest-france",
-    "date": "2026-07-01",
-    "url": "https://agence-api.ouest-france.fr/annuaire/societe/lhh-recruitment-solutions-247b41d0-b7de-4e3f-b3e8-587e7af549db"
    }
   ],
   "Laboratoire Aguettant": [
@@ -485,12 +469,6 @@
   ],
   "Le Mercato de l'Emploi": [],
   "MANPOWER": [
-   {
-    "titre": "On a discuté IA, emploi avec Riccardo Barberis, directeur France et Europe du Nord de ManpowerGroup",
-    "source": "Challenges",
-    "date": "2026-12-08",
-    "url": "https://www.challenges.fr/economie/on-a-discute-ia-emploi-avec-riccardo-barberis-directeur-france-et-europe-du-nord-de-manpowergroup_647476"
-   },
    {
     "titre": "Manpower Deutschland",
     "source": "XING",
@@ -543,13 +521,38 @@
    }
   ],
   "MEGA BIO PHARMA": [],
-  "Michael Page": [],
+  "Michael Page": [
+   {
+    "titre": "Khamzat Chimaev et Michael Page s’affronteront à Tbilissi",
+    "source": "Zamin.uz",
+    "date": "2026-12-08",
+    "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
+   },
+   {
+    "titre": "Fabrice lacombe",
+    "source": "Le Figaro",
+    "date": "2022-06-22",
+    "url": "https://www.lefigaro.fr/tag/fabrice-lacombe"
+   }
+  ],
   "NOVO NORDISK PRODUCTION SAS": [
+   {
+    "titre": "Novo Nordisk Production SAS",
+    "source": "Bing",
+    "date": "2026-10-16",
+    "url": "https://www.bing.com/maps/search?q=45+Avenue+d%27Orleans+Chartres+28000+Center+FR&cp=48.434078%7E1.511971&lvl=11&style=r"
+   },
    {
     "titre": "Féminisation des métiers de l’industrie : Novo Nordisk Production montre l’exemple !",
     "source": "Letudiant.fr",
     "date": "2026-06-09",
     "url": "https://www.letudiant.fr/orientation/feminisation-des-metiers-de-l-industrie-novo-nordisk-production-montre-l-exemple.html"
+   },
+   {
+    "titre": "Dans la vie de l'industrie: NOVO NORDISK - PRODUCTION - INVESTISSEMENT - DIABETE-OBESITE - USA",
+    "source": "apmnews",
+    "date": "2024-06-25",
+    "url": "https://www.apmnews.com/nostory?objet=411946"
    },
    {
     "titre": "NOVO NORDISK PRODUCTION SAS",
@@ -558,22 +561,10 @@
     "url": "https://www.petitesaffiches.fr/vie-des-societes/annonces-legales/novo-nordisk-production-sas-1017832206.html"
    },
    {
-    "titre": "Novo Nordisk Production SAS",
-    "source": "emploi-environnement",
-    "date": "2021-03-11",
-    "url": "https://www.emploi-environnement.com/recrutement/novo-nordisk-production-sas/9369/"
-   },
-   {
-    "titre": "Novo Nordisk Production",
-    "source": "emploi-environnement",
-    "date": "2021-03-07",
-    "url": "https://www.emploi-environnement.com/recrutement/novo-nordisk-production/16246/"
-   },
-   {
-    "titre": "Chartres : Deux remises de chèques de la part de Novo Nordisk Production",
-    "source": "l'Echo Républicain",
-    "date": "2016-12-10",
-    "url": "https://www.lechorepublicain.fr/chartres-28000/actualites/chartres-deux-remises-de-cheques-de-la-part-de-novo-nordisk-production_12204466/"
+    "titre": "Novo Nordisk annonce de nouveaux investissements et poursuit l’extension des capacités de production de son site de Chartres",
+    "source": "gazettelabo",
+    "date": "2023-01-22",
+    "url": "https://www.gazettelabo.fr/afrique/breves/12909Novo-Nordisk-Chartres.html"
    }
   ],
   "RH PARTNERS": [
@@ -584,10 +575,10 @@
     "url": "https://agence-api.ouest-france.fr/annuaire/societe/rh-partners-bretagne-7af8d2d8-1d9a-4b77-a66f-26f32197cb0d"
    },
    {
-    "titre": "RH Partners",
-    "source": "Aérocontact",
-    "date": "2018-01-14",
-    "url": "https://www.aerocontact.com/en/aerospace-company/company-rh-partners-3801/presentation"
+    "titre": "Nouvelle-Aquitaine : RH Partners, l’expertise RH",
+    "source": "Échos Judiciaires Girondins",
+    "date": "2023-01-12",
+    "url": "https://www.echos-judiciaires.com/actualites/rh-partners-lexpertise-rh/"
    },
    {
     "titre": "Jean-Marc Oluski prend la tête du réseau RH Partners",
@@ -608,33 +599,47 @@
     "url": "https://www.ouest-france.fr/bretagne/quimper-29000/le-groupe-gorioux-sassocie-rh-partners-3537850"
    }
   ],
-  "Randstad professional": [
+  "Randstad professional": [],
+  "Red Hot Talents": [
    {
-    "titre": "Randstad and Randstad Professional: career accelerators for aeronautics talent",
-    "source": "Aérocontact",
-    "date": "2026-11-06",
-    "url": "https://www.aerocontact.com/en/aerospace-aviation-news/100866-randstad-and-randstad-professional-career-accelerators-for-aeronautics-talent"
-   },
-   {
-    "titre": "Expectra devient Randstad Professional : une nouvelle étape dans le recrutement spécialisé",
-    "source": "Aérocontact",
-    "date": "2026-04-27",
-    "url": "https://www.aerocontact.com/actualite-aeronautique-spatiale/100411-expectra-devient-randstad-professional-une-nouvelle-etape-dans-le-recrutement-specialise"
-   },
-   {
-    "titre": "Miguel Mercado, director nacional de Randstad Professional: «El propósito y los valores corporativos influyen más que nunca»",
-    "source": "forbes",
-    "date": "2025-07-03",
-    "url": "https://forbes.es/brandvoice-contenido-patrocinado/749601/miguel-mercado-director-nacional-de-randstad-professional-el-proposito-y-los-valores-corporativos-influyen-mas-que-nunca/"
-   },
-   {
-    "titre": "Expert Sales Consultant Engineering - Randstad Professional",
-    "source": "XING",
-    "date": "2016-10-19",
-    "url": "https://www.xing.com/profile/Alexander_Grosskopf9"
+    "titre": "Nigeria: BornTroWay, Searching for Red Hot Talents",
+    "source": "AllAfrica.com",
+    "date": "2011-04-01",
+    "url": "https://allafrica.com/stories/201104010404.html"
    }
   ],
-  "Red Hot Talents": [],
+  "SANTE PUBLIQUE FRANCE": [
+   {
+    "titre": "La syphilis revient chez les femmes, +24 % en 2 ans, et de nouveau chez les bébés contaminés pendant la grossesse",
+    "source": "JeChange",
+    "date": "2026-12-18",
+    "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/syphilis-femmes-plus-24-pourcent-2-ans-bebes-contamines-grossesse"
+   },
+   {
+    "titre": "Les décès accidentels dus au monoxyde de carbone ont été divisés par 3 en 30 ans",
+    "source": "JeChange",
+    "date": "2026-12-17",
+    "url": "https://www.jechange.fr/energie/gaz/news/monoxyde-carbone-deces-accidentels-divises-par-3-30-ans-260-76-par-an"
+   },
+   {
+    "titre": "Grippe et Covid frappent-ils fort près de chez vous ? Nos graphiques pour suivre la situation dans votre département",
+    "source": "Le Parisien",
+    "date": "2026-12-17",
+    "url": "https://www.leparisien.fr/societe/sante/grippe-et-covid-frappent-ils-fort-pres-de-chez-vous-nos-graphiques-pour-suivre-la-situation-dans-votre-departement-17-12-2026-AWFXOYPSQBCSVEKW3KT7WY7UQY.php"
+   },
+   {
+    "titre": "Covid-19 : les cas \"en nette augmentation\" en France, qu'est ce que le nouveau variant \"Perijove\" ?",
+    "source": "Linternaute.com",
+    "date": "2026-12-17",
+    "url": "https://www.linternaute.com/sante/maladies/10313251-covid-epidemie-france-variant-perijove/"
+   },
+   {
+    "titre": "L'épidémie de grippe gagne toute la France, faut-il encore se faire vacciner ?",
+    "source": "Santé Magazine",
+    "date": "2026-12-17",
+    "url": "https://www.santemagazine.fr/actualites/actualites-sante/lepidemie-de-grippe-gagne-toute-la-france-faut-il-encore-se-faire-vacciner-1163987"
+   }
+  ],
   "Talents Commerciaux": [
    {
     "titre": "[Les Benchmarks du Business 2026] Les solutions de recrutement de talents commerciaux",
@@ -649,13 +654,19 @@
     "url": "https://www.cadremploi.fr/emploi/liste_offres?fct=30112&ville=elven-56"
    },
    {
-    "titre": "Atelier | Comment attirer les talents commerciaux ?",
+    "titre": "Talents Commerciaux, les comprendre pour mieux les attirer, les recruter et les engager",
     "source": "Actionco",
-    "date": "2025-04-22",
-    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/atelier-club-action-co-comment-attirer-talents-473287.htm"
+    "date": "2022-06-28",
+    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Talents-Commerciaux-comprendre-mieux-attirer-recruter-373426.htm"
    }
   ],
   "UCANSS": [
+   {
+    "titre": "Sécurité sociale : les agents retraités auront du temps pour le transfert de leur couverture santé, Alan et Allianz France ont finalement trouvé un accord avec les ...",
+    "source": "L'Argus de l'assurance",
+    "date": "2026-12-17",
+    "url": "https://www.argusdelassurance.com/assurance-de-personnes/sante/complementaire-sante/securite-sociale-les-agents-retraites-auront-du-temps-pour-le-transfert-de-leur-couverture-sante-alan-et-allianz-france-ont-finalement-trouve-un-accord-avec-les-assureurs-actuels.AHQ57GMZIBF3VF5G7XMNLUTRYM.html"
+   },
    {
     "titre": "Contrat santé de la Sécu : la justice tranche en faveur d'Alan et Allianz",
     "source": "Les Echos",
@@ -679,12 +690,6 @@
     "source": "cftc",
     "date": "2026-07-23",
     "url": "https://www.cftc.fr/actualites/lutte-contre-les-violences-sexistes-et-sexuelles-a-lucanss-la-cftc-signe-un-accord-dentreprise-pour-proteger-les-travailleurs"
-   },
-   {
-    "titre": "La Gendarmerie et les 300 organismes de Sécurité Sociale représentés par l’UCANSS s’engagent pour favoriser l’accès à l’emploi des conjoints de gendarme.",
-    "source": "gendarmerie.interieur.gouv.fr",
-    "date": "2025-06-17",
-    "url": "https://www.gendarmerie.interieur.gouv.fr/reconversion/actualites/la-gendarmerie-et-les-300-organismes-de-securite-sociale-representes-par-l-ucanss-s-engagent-pour-favoriser-l-acces-a-l-emploi-des-conjoints-de-gen"
    }
   ],
   "Yalink": [

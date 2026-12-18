@@ -1,12 +1,12 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 77,
-   "lues": 77,
-   "sante": 12
+   "annoncees": 75,
+   "lues": 75,
+   "sante": 11
   },
   {
    "recherche": "pharma",
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 128,
- "nb_sante": 26,
- "nb_sante_marketing": 6,
- "nb_fonctions": 47,
+ "nb_offres": 126,
+ "nb_sante": 25,
+ "nb_sante_marketing": 5,
+ "nb_fonctions": 45,
  "offres": [
   {
    "id": "247270",
@@ -140,28 +140,6 @@
    "marketing": true
   },
   {
-   "id": "249572",
-   "entreprise": "SANOFI WINTHROP INDUSTRIE",
-   "intitule": "Communication & Project Management Office Specialist (H/F)",
-   "lieu": "MAROC - CASABLANCA",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249572",
-   "extrait": "About the job As Communication & Project Management Office Specialist VIE within our Communication team, you’ll be part of the implementation of several transformation projects and you will work closely with the Africa Head of Communication. Join the team transforming how healthcare is delivered for",
-   "sante": true,
-   "fonctions": [
-    "marketing",
-    "gestion de projet"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-12-14",
-   "expire": "2027-01-13",
-   "debut": "2027-06-01",
-   "marketing": true
-  },
-  {
    "id": "249462",
    "entreprise": "AIR CLOUD",
    "intitule": "ACCOUNT EXECUTIVE (H/F)",
@@ -201,6 +179,50 @@
    "publiee": "2026-12-10",
    "expire": "2027-01-09",
    "debut": "2027-05-01",
+   "marketing": true
+  },
+  {
+   "id": "249794",
+   "entreprise": "AKUR8",
+   "intitule": "Event and Content Marketing (H/F)",
+   "lieu": "CANADA - MONTREAL -QC",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249794",
+   "extrait": "Akur8 is looking for an Event and Content Marketing for the U.S. and Canada. You'll join our Marketing team and help plan and run the conferences and events where we meet insurers and actuaries across the region. You'll also help create the content that brings...",
+   "sante": false,
+   "fonctions": [
+    "marketing",
+    "digital",
+    "événementiel"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-17",
+   "expire": "2027-01-16",
+   "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
+   "id": "249787",
+   "entreprise": "APTISKILLS",
+   "intitule": "Chargé(e) de communication 360° (H/F)",
+   "lieu": "PORTUGAL - CASCAIS",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249787",
+   "extrait": "Et si ta carrière prenait une dimension internationale ? Tu sors d’une grande école et tu aimes autant trouver les mots justes que choisir les premières images d’une vidéo ? Tu aimerais voir tes créations diffusées en France et à l’étranger ? Bienvenue chez AptiSkills...",
+   "sante": false,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "chef de produit"
+   ],
+   "publiee": "2026-12-17",
+   "expire": "2027-01-16",
+   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -458,27 +480,6 @@
    "marketing": true
   },
   {
-   "id": "248393",
-   "entreprise": "DILYNX",
-   "intitule": "Deployment project Manager (H/F)",
-   "lieu": "PORTUGAL - PORTO",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248393",
-   "extrait": "En tant que Deployment Project Manager, vous êtes le point de contact privilégié de nos nouveaux clients dès la vente. Vous prenez le relais de l’équipe Sales, pilotez le déploiement de Stafiz chez le client et formez ses utilisateurs pour qu’ils tirent pleinement parti de...",
-   "sante": false,
-   "fonctions": [
-    "gestion de projet"
-   ],
-   "recherches": [
-    "chef de produit"
-   ],
-   "publiee": "2026-11-17",
-   "expire": "2026-12-17",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
    "id": "247119",
    "entreprise": "DUNASYS INGENIERIE",
    "intitule": "VIE INDE TECHNICO-COMMERCIAL (H/F)",
@@ -629,7 +630,7 @@
    "id": "249162",
    "entreprise": "J2S3",
    "intitule": "Strategic Account Executive (H/F)",
-   "lieu": "PORTUGAL - PORTO",
+   "lieu": "PORTUGAL - LISBONNE",
    "type": "VIE",
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249162",
@@ -650,7 +651,7 @@
    "id": "249163",
    "entreprise": "J2S3",
    "intitule": "Strategic Account Manager (H/F)",
-   "lieu": "PORTUGAL - PORTO",
+   "lieu": "PORTUGAL - LISBONNE",
    "type": "VIE",
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249163",
@@ -774,69 +775,6 @@
    "marketing": true
   },
   {
-   "id": "247496",
-   "entreprise": "NOVARC",
-   "intitule": "Chargé(e) de développement commercial (H/F)",
-   "lieu": "ESPAGNE - Gijon",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247496",
-   "extrait": "Le Groupe engage l’accélération de ses activités commerciale de sa BU matériel Transmission et Distribution (T&D) / ferroviaire / industrie (sites AFELEC, Dervieux, Maltep en France, KLK en Espagne), avec un objectif de croissance de 100 à 250 M€ de chiffre d'affaires. Le développement à...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-17",
-   "expire": "2026-12-17",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "247432",
-   "entreprise": "NOVARC",
-   "intitule": "Chargé(e) de développement commercial (H/F)",
-   "lieu": "ALLEMAGNE - KIERSPE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247432",
-   "extrait": "Le Groupe engage l’accélération de ses activités commerciale de sa BU matériel Transmission et Distribution (T&D) / ferroviaire / industrie (sites AFELEC, Dervieux, Maltep en France, KLK en Espagne), avec un objectif de croissance de 100 à 250 M€ de chiffre d'affaires. Le développement à...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-17",
-   "expire": "2026-12-17",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
-   "id": "247430",
-   "entreprise": "NOVARC",
-   "intitule": "Chargé(e) de développement commercial (H/F)",
-   "lieu": "ITALIE - ANCONA",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247430",
-   "extrait": "Le Groupe engage l’accélération de ses activités commerciale de sa BU matériel Transmission et Distribution (T&D) / ferroviaire / industrie (sites AFELEC, Dervieux, Maltep en France, KLK en Espagne), avec un objectif de croissance de 100 à 250 M€ de chiffre d'affaires. Le développement à...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-17",
-   "expire": "2026-12-17",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
    "id": "249366",
    "entreprise": "NUMBERLY",
    "intitule": "Data & Digital Marketing Consultant (H/F)",
@@ -855,6 +793,27 @@
    ],
    "publiee": "2026-12-09",
    "expire": "2027-01-08",
+   "debut": "2027-04-01",
+   "marketing": true
+  },
+  {
+   "id": "249844",
+   "entreprise": "OOOVATION",
+   "intitule": "Sales & Business Development – USA (H/F)",
+   "lieu": "ETATS-UNIS - ATLANTA -GA-",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249844",
+   "extrait": "INTERNATIONAL BUSINESS DEVELOPER – USA (VIE) Entreprise : OOOVATION Localisation :Atlanta, Géorgie, États-Unis Durée : 24 mois Date de début : 1er avril 2027 Secteur :Événementiel sportif international Qui sommes-nous ? OOOVATION est une entreprise française en forte croissance, spécialisée dans la ",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-18",
+   "expire": "2027-01-17",
    "debut": "2027-04-01",
    "marketing": true
   },
@@ -1772,6 +1731,22 @@
    "marketing": false
   },
   {
+   "id": "249797",
+   "entreprise": "FLEURY MICHON",
+   "intitule": "Ingénieur Performance Industrielle (H/F)",
+   "lieu": "CANADA - RIGAUD -QC",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249797",
+   "extrait": "Rejoignez notre site industriel agroalimentaire et participez activement à la transformation de nos opérations. Cette mission constitue une opportunité idéale pour un(e) jeune ingénieur souhaitant développer une expertise à la fois en gestion de projets et performance industrielle et en environnemen",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "248761",
    "entreprise": "FORTIL GROUP",
    "intitule": "TALENT ACQUISITION (H/F)",
@@ -1881,22 +1856,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249731",
-   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
-   "intitule": "Chargé(e) de mission (pôle enjeux globaux) (H/F)",
-   "lieu": "ETATS-UNIS - NEW YORK -NY-",
-   "type": "VIA",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249731",
-   "extrait": "ATTENTION : Veillez à postuler via cette plate-forme pendant que l’offre est en ligne, celle-ci disparaîtra de ce site le jour d’expiration mentionné dans l’annonce à 00h01. *** Sous l’autorité hiérarchique du Chef du Pôle Enjeux Globaux, le/la VIA exercera les missions suivantes : 1/...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },
@@ -2112,7 +2071,7 @@
    "id": "249450",
    "entreprise": "SAGEMCOM BROADBAND SAS",
    "intitule": "Ingénieur Support Technique (FAE) - Portugal H/F) (H/F)",
-   "lieu": "PORTUGAL - PORTO",
+   "lieu": "PORTUGAL - LISBONNE",
    "type": "VIE",
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249450",

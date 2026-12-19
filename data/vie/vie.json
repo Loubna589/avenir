@@ -1,11 +1,11 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 75,
-   "lues": 75,
+   "annoncees": 77,
+   "lues": 77,
    "sante": 11
   },
   {
@@ -16,22 +16,22 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 26,
-   "lues": 26,
+   "annoncees": 27,
+   "lues": 27,
    "sante": 10
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 31,
-   "lues": 31,
+   "annoncees": 30,
+   "lues": 30,
    "sante": 3
   }
  ],
  "incompletes": [],
- "nb_offres": 126,
+ "nb_offres": 127,
  "nb_sante": 25,
  "nb_sante_marketing": 5,
- "nb_fonctions": 45,
+ "nb_fonctions": 43,
  "offres": [
   {
    "id": "247270",
@@ -202,27 +202,6 @@
    "publiee": "2026-12-17",
    "expire": "2027-01-16",
    "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "249787",
-   "entreprise": "APTISKILLS",
-   "intitule": "Chargé(e) de communication 360° (H/F)",
-   "lieu": "PORTUGAL - CASCAIS",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249787",
-   "extrait": "Et si ta carrière prenait une dimension internationale ? Tu sors d’une grande école et tu aimes autant trouver les mots justes que choisir les premières images d’une vidéo ? Tu aimerais voir tes créations diffusées en France et à l’étranger ? Bienvenue chez AptiSkills...",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "chef de produit"
-   ],
-   "publiee": "2026-12-17",
-   "expire": "2027-01-16",
-   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -861,27 +840,6 @@
    "marketing": true
   },
   {
-   "id": "248377",
-   "entreprise": "RENAULT SAS",
-   "intitule": "Product Manager LCV (H/F)",
-   "lieu": "AUTRICHE - VIENNE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248377",
-   "extrait": "Mission Principale Au sein de la Direction Marketing de Renault Österreich, vous participez à la gestion et au développement de la gamme Véhicules Utilitaires Légers (LCV) sur le marché autrichien. En support du Brand Manager LCV, vous contribuez à la définition et au déploiement de...",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-16",
-   "expire": "2026-12-16",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
    "id": "239998",
    "entreprise": "SCALIAN",
    "intitule": "PROJECT MANAGEMENT OFFICER AERONAUTIQUE (H/F)",
@@ -1410,6 +1368,22 @@
    "marketing": false
   },
   {
+   "id": "249840",
+   "entreprise": "AMUNDI ASSET MANAGEMENT",
+   "intitule": "Fixed Income Investment Specialist (H/F)",
+   "lieu": "HONG KONG - HONG KONG",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249840",
+   "extrait": "The VIE will sit within the Fixed Income Investment team. As an Investment Specialist (IS), the VIE will work in close collaboration with Portfolio Managers, Marketing, Sales and Client Servicing teams. IS acts as the subject matter expert for specific investment strategies and is able...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
    "id": "246978",
    "entreprise": "ATEME",
    "intitule": "Solutions Engineer (H/F)",
@@ -1498,6 +1472,22 @@
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/247931",
    "extrait": "As a VIE R&D Chemist, you will : - Contribute to the development, optimization, and validation of UV-curable adhesive systems and support the continuous improvement of existing products. - Assist in designing, performing, and analyzing laboratory experiments to develop new formulations and evaluate ",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "247376",
+   "entreprise": "BUSINESS FRANCE",
+   "intitule": "VIA Chargé(e) de développement Agro – Vins & Spiritueux (H/F) à San Francisco",
+   "lieu": "ETATS-UNIS - SAN FRANCISCO -CA-",
+   "type": "VIA",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/247376",
+   "extrait": "Au sein de l’équipe Agrotech Amérique du Nord et basé à San Francisco, le chargé de développement a comme mission principale de collaborer avec les entreprises françaises du secteur VSB souhaitant trouver des débouchés pour leurs produits aux Etats Unis, et notamment dans l’Ouest des...",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -2210,6 +2200,23 @@
    "recherches": [
     "marketing",
     "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249842",
+   "entreprise": "TELCO OI",
+   "intitule": "PROJECT MANAGER STRATEGIC PLANNING & PROCESS (H/F)",
+   "lieu": "MADAGASCAR - ANTANANARIVO",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249842",
+   "extrait": "Présentation de WeLight Fondée en 2018 par le Groupe Axian, Sagemcom et Norfund, WeLight est une entreprise pionnière de l’électrification rurale en Afrique subsaharienne. L’entrée au capital de la Société financière internationale du Groupe de la Banque mondiale en 2026 vient confirmer ce positionn",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing",
+    "santé"
    ],
    "marketing": false
   },

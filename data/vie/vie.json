@@ -1,11 +1,11 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 77,
-   "lues": 77,
+   "annoncees": 76,
+   "lues": 76,
    "sante": 11
   },
   {
@@ -16,8 +16,8 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 27,
-   "lues": 27,
+   "annoncees": 24,
+   "lues": 24,
    "sante": 10
   },
   {
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 127,
+ "nb_offres": 123,
  "nb_sante": 25,
  "nb_sante_marketing": 5,
- "nb_fonctions": 43,
+ "nb_fonctions": 42,
  "offres": [
   {
    "id": "247270",
@@ -202,27 +202,6 @@
    "publiee": "2026-12-17",
    "expire": "2027-01-16",
    "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "248523",
-   "entreprise": "BEAUTE PRESTIGE INTERNATIONAL",
-   "intitule": "Operational product Manager Clé de Peau Beauté (H/F)",
-   "lieu": "PAYS-BAS - AMSTERDAM",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248523",
-   "extrait": "Be the local Clé de Peau Beauté ambassador and become the key contact for the brand Implement the global Clé de Peau Beauté vision/ strategy in the Benelux market and align all related product launches to business objectives Develop launch strategy plan together with the...",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-19",
-   "expire": "2026-12-19",
-   "debut": "2027-04-01",
    "marketing": true
   },
   {
@@ -1525,54 +1504,6 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248508",
-   "entreprise": "CEGEDIM.CLOUD",
-   "intitule": "ADMINISTRATEUR réseaux (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248508",
-   "extrait": "Fondée en 1969, Cegedim est une entreprise innovante de technologies et de services spécialisée dans la gestion des flux numériques de l’écosystème santé et BtoB, ainsi que dans la conception de logiciels métier destinés aux professionnels de santé et de l’assurance. Cegedim compte plus de...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248507",
-   "entreprise": "CEGEDIM.CLOUD",
-   "intitule": "ADMINISTRATEUR IT - Windows (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248507",
-   "extrait": "Fondée en 1969, Cegedim est une entreprise innovante de technologies et de services spécialisée dans la gestion des flux numériques de l’écosystème santé et BtoB, ainsi que dans la conception de logiciels métier destinés aux professionnels de santé et de l’assurance. Cegedim compte plus de...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248506",
-   "entreprise": "CEGEDIM.CLOUD",
-   "intitule": "ADMINISTRATEUR IT - Linux (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248506",
-   "extrait": "Fondée en 1969, Cegedim est une entreprise innovante de technologies et de services spécialisée dans la gestion des flux numériques de l’écosystème santé et BtoB, ainsi que dans la conception de logiciels métier destinés aux professionnels de santé et de l’assurance. Cegedim compte plus de...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },

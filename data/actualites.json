@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ANAP": [
@@ -16,25 +16,31 @@
     "url": "https://www.bretagne.ars.sante.fr/agir-vss-sante-lapplication-pour-agir-contre-les-violences-sexistes-et-sexuelles-au-travail-en"
    },
    {
-    "titre": "Restitution du rapport de l'ANAP : un diagnostic qui appelle des actions rapides et structurelles pour l'avenir des hôpitaux de Digne-les-Bains et de Manosque",
-    "source": "paca.ars.sante",
-    "date": "2026-07-10",
-    "url": "https://www.paca.ars.sante.fr/restitution-du-rapport-de-lanap-un-diagnostic-qui-appelle-des-actions-rapides-et-structurelles-pour"
-   },
-   {
-    "titre": "Ruptures de parcours : l'Anap déploie sa boîte à outils",
-    "source": "ash",
-    "date": "2026-03-08",
-    "url": "https://www.ash.tm.fr/management-reseaux/ruptures-de-parcours-lanap-deploie-sa-boite-a-outils-972494.php"
-   },
-   {
     "titre": "L'Anap aide à évaluer les coûts des travaux liés à l'amélioration des locaux sanitaires",
     "source": "infirmiers.com",
     "date": "2025-07-17",
     "url": "https://www.infirmiers.com/services/cadre-de-sante/lanap-aide-evaluer-les-couts-des-travaux-lies-lamelioration-des-locaux-sanitaires"
+   },
+   {
+    "titre": "Gestion des plannings hospitaliers : l’IA remporte le Duel organisé par l’Anap",
+    "source": "Actu IA",
+    "date": "2025-04-02",
+    "url": "https://www.actuia.com/actualite/gestion-des-plannings-hospitaliers-lia-remporte-le-duel-organise-par-lanap/"
+   },
+   {
+    "titre": "L’Anap et la Commission nationale de psychiatrie s’engagent pour soutenir les établissements psychiatriques",
+    "source": "santementale",
+    "date": "2025-03-25",
+    "url": "https://www.santementale.fr/2025/03/lanap-et-la-commission-nationale-de-psychiatrie-cnp-sengagent-pour-soutenir-les-etablissements-psychiatriques/"
    }
   ],
   "Achil.": [
+   {
+    "titre": "Customer Success Manager – Mobilité électrique (H/F/X)",
+    "source": "cadremploi",
+    "date": "2026-10-16",
+    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156552180967978769"
+   },
    {
     "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
     "source": "journaldesfemmes",
@@ -58,12 +64,6 @@
     "source": "Ladepeche.fr",
     "date": "2019-03-01",
     "url": "https://www.ladepeche.fr/2019/03/01/lachil-cafe-debranche-ses-guitares-et-ferme-son-rideau,8044098.php"
-   },
-   {
-    "titre": "Prénom Achil, masculin, grec, mixte : signification",
-    "source": "Le Figaro",
-    "date": "2012-06-25",
-    "url": "https://madame.lefigaro.fr/prenoms/prenom/garcon/achil"
    }
   ],
   "Ajinomoto": [
@@ -74,28 +74,28 @@
     "url": "https://maquinadoesporte.com.br/mercado/ajinomoto-completa-portfolio-de-nutricao-para-provas-de-resistencia-com-lancamento-de-pre-treino/"
    },
    {
-    "titre": "Ajinomoto Malaysia Bhd (AJIN)",
-    "source": "Investing.com",
-    "date": "2026-12-16",
-    "url": "https://jp.investing.com/equities/ajinomoto-(malaysia)-bhd"
+    "titre": "À Nesle, le japonais Ajinomoto fait des projets innovants et engagés",
+    "source": "lagazettefrance",
+    "date": "2026-09-01",
+    "url": "https://www.lagazettefrance.fr/article/a-nesle-le-japonais-ajinomoto-fait-des-projets-innovants-et-engages"
    },
    {
-    "titre": "Ajinomoto Co Inc ADR的资讯和分析评论",
-    "source": "英为财情",
-    "date": "2026-12-09",
-    "url": "https://cn.investing.com/equities/ajinomoto-co-inc"
+    "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
+    "source": "agfeed.com.br",
+    "date": "2025-11-12",
+    "url": "https://agfeed.com.br/negocios/na-receita-da-ajinomoto-plano-e-repetir-melhor-ano-da-historia-nos-fertilizantes/"
    },
    {
-    "titre": "Ajinomoto Buka Suara Soal Insiden di Mojokerto, Fokus Pemulihan Pekerja dan Gandeng Disnaker",
-    "source": "Surya.co.id",
-    "date": "2026-12-02",
-    "url": "https://surabaya.tribunnews.com/jawa-timur/1955975/ajinomoto-buka-suara-soal-insiden-di-mojokerto-fokus-pemulihan-pekerja-dan-gandeng-disnaker"
+    "titre": "Cours Ajinomoto Co., Inc.",
+    "source": "Zonebourse",
+    "date": "2025-01-31",
+    "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
    },
    {
-    "titre": "Ajinomoto Soal Insiden di Pabrik Mojokerto, Prioritaskan Pemulihan Pekerja dan Penguatan Keselamatan",
-    "source": "Tribunjatim.com",
-    "date": "2026-12-02",
-    "url": "https://jatim.tribunnews.com/mojokerto/568543/ajinomoto-soal-insiden-di-pabrik-mojokerto-prioritaskan-pemulihan-pekerja-dan-penguatan-keselamatan"
+    "titre": "Ajinomoto veut faire du Neubourg un pilier de sa production de gyozas",
+    "source": "actu",
+    "date": "2023-06-08",
+    "url": "https://actu.fr/normandie/le-neubourg_27428/ajinomoto-veut-faire-du-neubourg-un-pilier-de-sa-production-de-gyozas_59703131.html"
    }
   ],
   "Biotech Dental": [
@@ -165,10 +165,10 @@
   ],
   "DAYTONA": [
    {
-    "titre": "Luke Browning reste pilote de réserve de Williams en 2027 et disputera les 24 Heures de Daytona",
+    "titre": "Charles Milesi rejoint Era Motorsport pour une cinquième participation aux 24 Heures de Daytona",
     "source": "AutoHebdo",
-    "date": "2026-12-17",
-    "url": "https://www.autohebdo.fr/actualites/f1/luke-browning-reste-pilote-de-reserve-de-williams-en-2027-et-disputera-les-24-heures-de-daytona.html"
+    "date": "2026-12-20",
+    "url": "https://www.autohebdo.fr/actualites/endurance/charles-milesi-rejoint-era-motorsport-pour-une-cinquieme-participation-aux-24-heures-de-daytona.html"
    },
    {
     "titre": "L’effet Verstappen ? Daytona rajoute des billets pour les 24 Heures",
@@ -218,6 +218,12 @@
   ],
   "Eurobio Scientific": [
    {
+    "titre": "Forum Bourse Eurobio Scientific",
+    "source": "boursier.com",
+    "date": "2026-12-15",
+    "url": "https://www.boursier.com/actions/forum/eurobio-scientific-ex-diaxonhit-FR0013240934,FR.html"
+   },
+   {
     "titre": "L'OPR sur les actions Eurobio-Scientific démarre ce lundi",
     "source": "Zonebourse",
     "date": "2026-12-07",
@@ -236,25 +242,13 @@
     "url": "https://www.ideal-investisseur.fr/actions-b/eurobio-scientific-loffre-publique-de-retrait-a-2655-ouverte-du-7-au-18-decembre/31078.html"
    },
    {
-    "titre": "Eurobio Scientific : ouverture de l’offre publique de retrait jusqu’au 18 décembre",
-    "source": "Yahoo Finance",
-    "date": "2026-12-04",
-    "url": "https://fr.finance.yahoo.com/actualites/eurobio-scientific-ouverture-l-offre-150000302.html"
-   },
-   {
     "titre": "Eurobio Scientific : l'OPR sera ouverte du lundi 7 au vendredi 18 décembre",
-    "source": "Fortuneo",
+    "source": "Fortuneo Bourse",
     "date": "2026-12-03",
     "url": "https://bourse.fortuneo.fr/actualites/eurobio-scientific-l-opr-sera-ouverte-du-lundi-7-au-vendredi-18-decembre-6381523"
    }
   ],
   "FHF": [
-   {
-    "titre": "PLFSS 2027 : une adoption nécessaire, des moyens toujours insuffisants, une campagne budgétaire et tarifaire désormais déterminante",
-    "source": "fhf",
-    "date": "2026-12-18",
-    "url": "https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-une-adoption-necessaire-des-moyens-toujours-insuffisants-une-campagne-budgetaire-et"
-   },
    {
     "titre": "\"Pris tôt, il y a des trajectoires qui peuvent changer\" : la psychiatrie face à la détresse des jeunes",
     "source": "TF1 INFO",
@@ -262,10 +256,10 @@
     "url": "https://www.tf1info.fr/sante/pris-tot-il-y-a-des-trajectoires-qui-peuvent-changer-la-psychiatrie-face-a-la-detresse-des-jeunes-2483396.html"
    },
    {
-    "titre": "Conditions de réussite de la réforme SERAFIN-PH : lettre ouverte à la ministre déléguée chargée de l’Autonomie et des Personnes handicapées",
+    "titre": "PLFSS 2027 : une adoption nécessaire, des moyens toujours insuffisants, une campagne budgétaire et tarifaire désormais déterminante",
     "source": "fhf",
-    "date": "2026-12-14",
-    "url": "https://www.fhf.fr/actualites/articles/conditions-de-reussite-de-la-reforme-serafin-ph-lettre-ouverte-la-ministre-deleguee-chargee-de"
+    "date": "2026-12-18",
+    "url": "https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-une-adoption-necessaire-des-moyens-toujours-insuffisants-une-campagne-budgetaire-et"
    },
    {
     "titre": "FHF : la FIFA ouvre la porte des élections aux membres du Comité de normalisation",
@@ -274,24 +268,30 @@
     "url": "https://lenouvelliste.com/article/274722/fhf-la-fifa-ouvre-la-porte-des-elections-aux-membres-du-comite-de-normalisation"
    },
    {
-    "titre": "« Je ne suis pas là pour faire le gendarme » : à la tête des hôpitaux de Paca, Agnès Buzyn veut « jouer collectif »",
-    "source": "Nice-Matin",
+    "titre": "Football : La FHF lance une formation préparatoire à la licence C de la Concacaf",
+    "source": "Vant Bèf Info",
     "date": "2026-12-07",
-    "url": "https://www.nicematin.com/sante/je-ne-suis-pas-la-pour-faire-le-gendarme-a-la-tete-des-hopitaux-de-paca-agnes-buzyn-veut-jouer-collectif-10771579"
+    "url": "https://vantbefinfo.com/football-la-fhf-lance-une-formation-preparatoire-a-la-licence-c-de-la-concacaf/"
+   },
+   {
+    "titre": "Financement de l’hôpital : pourquoi Agnès Buzyn dénonce l’« effet pervers » de la tarification à l’activité",
+    "source": "Nice-Matin",
+    "date": "2026-12-06",
+    "url": "https://www.nicematin.com/sante/financement-de-l-hopital-pourquoi-agnes-buzyn-denonce-l-effet-pervers-de-la-tarification-a-l-activite-10771595"
    }
   ],
   "FONDATION MERIEUX": [
    {
-    "titre": "Candidatez pour ce nouveau poste à la Fondation Mérieux – 15 octobre 2026",
+    "titre": "La Fondation Mérieux recrute pour ce poste : canditatez dès maintenant (19 mars 2026)",
     "source": "yop.l-frii",
-    "date": "2026-12-16",
-    "url": "https://yop.l-frii.com/candidatez-pour-ce-nouveau-poste-a-la-fondation-merieux-15-octobre-2026/"
+    "date": "2026-03-19",
+    "url": "https://yop.l-frii.com/la-fondation-merieux-recrute-pour-ce-poste-canditatez-des-maintenant-19-mars-2026/"
    },
    {
-    "titre": "Juriste (F/H)",
-    "source": "Coordination",
-    "date": "2026-12-15",
-    "url": "https://www.coordinationsud.org/offre-emploi/juriste-f-h-2/"
+    "titre": "Dorothée Lintner nommée à la direction de la Fondation Mérieux",
+    "source": "lyondecideurs",
+    "date": "2025-10-22",
+    "url": "https://lyondecideurs.com/2025/10/les-decideurs/ils-bougent/dorothee-lintner-nommee-a-la-direction-de-la-fondation-merieux/"
    },
    {
     "titre": "Le président de la Fondation Mérieux et son épouse en visite au centre de santé mères-enfants de Amel",
@@ -336,6 +336,12 @@
     "source": "Actionco",
     "date": "2012-10-22",
     "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Fed-Business-nouveau-venu-dans-secteur-recrutement-profils-commerciaux-195258.htm"
+   },
+   {
+    "titre": "Le groupe de recrutement FED rachète le Groupe PARTNER",
+    "source": "Fusacq",
+    "date": "2012-09-18",
+    "url": "https://www.fusacq.com/buzz/le-groupe-de-recrutement-fed-rachete-le-groupe-partner-a36743_ch_"
    }
   ],
   "Forums Talents Handicap": [],
@@ -345,18 +351,6 @@
     "source": "Zonebourse",
     "date": "2026-12-17",
     "url": "https://www.zonebourse.com/cours/action/GENOWAY-50015/cotations/483912"
-   },
-   {
-    "titre": "Actualité GENOWAY : news financières, résultats, Bourse et analystes",
-    "source": "ideal-investisseur",
-    "date": "2026-12-17",
-    "url": "https://www.ideal-investisseur.fr/actualite-bourse/genoway/FR0004053510"
-   },
-   {
-    "titre": "Société Genoway — identité, dirigeants et registre légal",
-    "source": "ideal-investisseur",
-    "date": "2026-12-17",
-    "url": "https://www.ideal-investisseur.fr/actions/genoway-FR0004053510-societe.html"
    },
    {
     "titre": "Christian Grenier PDG de Genoway",
@@ -369,38 +363,50 @@
     "source": "ActusNews",
     "date": "2026-09-23",
     "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
+   },
+   {
+    "titre": "Genoway: genOway s'allie à Taconic Biosciences pour accélérer aux Etats-Unis",
+    "source": "Trading Sat",
+    "date": "2026-09-23",
+    "url": "https://www.tradingsat.com/genoway-FR0004053510/actualites/genoway-genoway-s-allie-a-taconic-biosciences-pour-accelerer-aux-etats-unis-1170661.html"
+   },
+   {
+    "titre": "GenOway clôture 2025 avec un chiffre d'affaires de 21 millions d'euros, en repli de 5%",
+    "source": "ideal-investisseur",
+    "date": "2026-01-26",
+    "url": "https://www.ideal-investisseur.fr/actions-b/genoway-clture-2025-avec-un-chiffre-daffaires-de-21-millions-deuros-en-repli-de-5/12746.html"
    }
   ],
   "GLOBAL D": [
    {
-    "titre": "Signature d'un paquet global d’accords avec la Suisse: le Conseil donne son feu vert",
-    "source": "consilium.europa",
-    "date": "2026-02-24",
-    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/02/24/council-greenlights-signing-of-package-of-agreements-with-switzerland/"
+    "titre": "Robertet investit dans un nouveau centre mondial d’innovation dédié aux arômes à Grasse",
+    "source": "petitesaffiches",
+    "date": "2026-12-17",
+    "url": "https://www.petitesaffiches.fr/actualites,069/economie,045/robertet-investit-dans-un-nouveau,48339.html"
    },
    {
-    "titre": "Naxicap offre à Global D son indépendance",
-    "source": "capitalfinance.lesechos",
-    "date": "2024-11-13",
-    "url": "https://capitalfinance.lesechos.fr/deals/lbo/naxicap-offre-a-global-d-son-independance-2131351"
+    "titre": "ROBERTET POSE LA PREMIÈRE PIERRE DE SON FUTUR CENTRE GLOBAL D’INNOVATION DÉDIÉ AUX ARÔMES À GRASSE",
+    "source": "Yahoo Finance",
+    "date": "2026-12-16",
+    "url": "https://fr.finance.yahoo.com/actualites/robertet-pose-premi%C3%A8re-pierre-futur-170000171.html"
    },
    {
-    "titre": "Global D",
-    "source": "dentaire365",
-    "date": "2022-10-05",
-    "url": "https://www.dentaire365.fr/exposant/global-d/"
+    "titre": "Robertet renforce son ancrage à Grasse",
+    "source": "Boursier.com",
+    "date": "2026-12-16",
+    "url": "https://www.boursier.com/actions/actualites/news/robertet-renforce-son-ancrage-a-grasse-1000451.html"
    },
    {
-    "titre": "Global D",
-    "source": "Caducee",
-    "date": "2016-10-05",
-    "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
+    "titre": "Robertet lance à Grasse un centre d’innovation Arômes de 2 268 m² attendu en 2028",
+    "source": "ABC Bourse",
+    "date": "2026-12-16",
+    "url": "https://www.abcbourse.com/marches/robertet-lance-a-grasse-un-centre-dinnovation-aromes-de-2-268-m%C2%B2-attendu-en-202_707769"
    },
    {
-    "titre": "Global D – TRANSFERTS NUMERIQUES GLOBAL D",
-    "source": "dentaire365",
-    "date": "2014-11-24",
-    "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
+    "titre": "« Un lieu de vie, de collaboration et d’excellence » : le groupe Robertet pose à Grasse la première pierre de son centre mondial d’innovation dédié aux arômes",
+    "source": "Nice-Matin",
+    "date": "2026-12-16",
+    "url": "https://www.nicematin.com/economie/un-lieu-de-vie-de-collaboration-et-d-excellence-le-groupe-robertet-pose-a-grasse-la-premiere-pierre-de-son-centre-mondial-d-innovation-dedie-aux-aromes-10776675"
    }
   ],
   "HACARE": [],
@@ -410,12 +416,6 @@
     "source": "ansm.sante",
     "date": "2024-04-08",
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
-   },
-   {
-    "titre": "Horiba ABX SAS",
-    "source": "Nature",
-    "date": "2024-03-31",
-    "url": "https://www.nature.com/nature-index/institution-outputs/France/Horiba%20ABX%20SAS/5614a88c140ba05b7f8b456c"
    },
    {
     "titre": "Horiba ABX Pentra 60C+ User manual",
@@ -434,6 +434,12 @@
     "source": "BioSpace",
     "date": "2008-10-30",
     "url": "https://www.biospace.com/b-horiba-abx-b-introduces-laboratory-automation-systems"
+   },
+   {
+    "titre": "Horiba ABX mise sur les réactifs",
+    "source": "L'Usine Nouvelle",
+    "date": "2007-07-03",
+    "url": "https://www.usinenouvelle.com/article/horiba-abx-mise-sur-les-reactifs.N19270"
    }
   ],
   "IN SITU TRAINING": [],
@@ -492,22 +498,22 @@
     "url": "https://www.usatoday.com/press-release/story/61786/lhh-recruitment-solutions-earns-highest-rating-on-business-insiders-americas-top-recruiting-firms-2027-list/"
    },
    {
-    "titre": "Responsable HSE (h/f)",
+    "titre": "Ingénieur santé sécurité H/F",
     "source": "L'Usine Nouvelle",
-    "date": "2026-11-14",
-    "url": "https://www.usinenouvelle.com/ils-recrutent-des-talents/offre-emploi/offre-emploi-responsable-hse-h-f-o-4344859"
+    "date": "2026-11-10",
+    "url": "https://www.usinenouvelle.com/ils-recrutent-des-talents/offre-emploi/offre-emploi-ingenieur-sante-securite-h-f-o-4349590"
+   },
+   {
+    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
+    "source": "Yahoo Finance",
+    "date": "2026-08-06",
+    "url": "https://finance.yahoo.com/small-business/articles/lhh-recruitment-solutions-named-leader-170700427.html"
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest’s U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
     "source": "USA Today",
     "date": "2026-08-06",
     "url": "https://www.usatoday.com/press-release/story/39419/lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-u-s-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026/"
-   },
-   {
-    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
-    "source": "markets.financialcontent",
-    "date": "2026-08-06",
-    "url": "https://markets.financialcontent.com/stocks/article/accwirecq-2026-8-6-lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026"
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
@@ -530,12 +536,6 @@
     "url": "https://ansm.sante.fr/informations-de-securite/ketoprofene-aguettant-100-mg-solution-pour-perfusion-laboratoire-aguettant"
    },
    {
-    "titre": "Le Laboratoire Aguettant procède, en accord avec l’ANSM, au rappel du lot mentionné ci-dessous de la spécialité :",
-    "source": "ansm.sante",
-    "date": "2022-07-31",
-    "url": "https://ansm.sante.fr/informations-de-securite/chlorure-de-sodium-proamp-0-0585-mg-ml-5-85-solution-a-diluer-pour-perfusion-laboratoire-aguettant"
-   },
-   {
     "titre": "Le laboratoire Aguettant s'appuie sur France Relance pour doper sa production d'anesthésiants",
     "source": "La Tribune",
     "date": "2021-01-22",
@@ -546,6 +546,12 @@
     "source": "Le Dauphiné Libéré",
     "date": "2020-12-09",
     "url": "https://www.ledauphine.com/economie/2020/12/10/champagne-le-laboratoire-aguettant-mobilise-dans-le-cadre-du-plan-de-relance"
+   },
+   {
+    "titre": "Le Laboratoire Aguettant choisit une solution de supervision en SaaS",
+    "source": "CIO Online",
+    "date": "2020-07-26",
+    "url": "https://www.cio-online.com/actualites/lire-le-laboratoire-aguettant-choisit-une-solution-de-supervision-en-saas-12404.html"
    }
   ],
   "Le Mercato de l'Emploi": [],
@@ -557,16 +563,10 @@
     "url": "https://www.aerocontact.com/actualite-aeronautique-spatiale/100798-aeronautique-et-defense-la-penurie-de-competences-freinera-t-elle-la-montee-en-puissance-industrielle"
    },
    {
-    "titre": "On a discuté IA, emploi avec Riccardo Barberis, directeur France et Europe du Nord de ManpowerGroup",
-    "source": "Challenges",
-    "date": "2026-12-08",
-    "url": "https://www.challenges.fr/economie/on-a-discute-ia-emploi-avec-riccardo-barberis-directeur-france-et-europe-du-nord-de-manpowergroup_647476"
-   },
-   {
-    "titre": "What Is Manpower Utilization?",
-    "source": "Houston Chronicle",
-    "date": "2011-07-14",
-    "url": "https://smallbusiness.chron.com/manpower-utilization-13122.html"
+    "titre": "SDF manpower capacity may be lowered amid recruit shortage",
+    "source": "朝日新聞社",
+    "date": "2026-04-25",
+    "url": "https://www.asahi.com/ajw/articles/16459323"
    }
   ],
   "MAYOLY": [
@@ -601,14 +601,7 @@
     "url": "https://www.laprovence.com/article/economie/62981805332726/lentreprise-mayoly-inaugure-une-nouvelle-ligne-de-production-sur-son-site-de-lisle-sur-la-sorgue"
    }
   ],
-  "MEGA BIO PHARMA": [
-   {
-    "titre": "La révolution dermo-cosmétique signée Crème de Nacre",
-    "source": "mariefrance",
-    "date": "2025-01-07",
-    "url": "https://www.mariefrance.fr/beaute/mon-fil-dactu/la-revolution-dermo-cosmetique-signee-creme-de-nacre-1111794.html"
-   }
-  ],
+  "MEGA BIO PHARMA": [],
   "Michael Page": [
    {
     "titre": "Khamzat Chimaev et Michael Page s’affronteront à Tbilissi",
@@ -617,10 +610,22 @@
     "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
    },
    {
+    "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
+    "source": "ufc-fr",
+    "date": "2026-09-05",
+    "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
+   },
+   {
     "titre": "Fabrice lacombe",
     "source": "Le Figaro",
     "date": "2022-06-22",
     "url": "https://www.lefigaro.fr/tag/fabrice-lacombe"
+   },
+   {
+    "titre": "Michael Page",
+    "source": "rhmatin",
+    "date": "2015-07-05",
+    "url": "https://www.rhmatin.com/annuaires/recrutement-talents/michael-page.html"
    }
   ],
   "NOVO NORDISK PRODUCTION SAS": [
@@ -669,12 +674,6 @@
     "url": "https://www.emploi-environnement.com/recrutement/groupe-rh-partners/19173/"
    },
    {
-    "titre": "RH Partners",
-    "source": "Aérocontact",
-    "date": "2018-01-14",
-    "url": "https://www.aerocontact.com/en/aerospace-company/company-rh-partners-3801/presentation"
-   },
-   {
     "titre": "Jean-Marc Oluski prend la tête du réseau RH Partners",
     "source": "La Tribune",
     "date": "2016-08-29",
@@ -685,15 +684,15 @@
     "source": "autoactu.com",
     "date": "2015-07-30",
     "url": "https://www.autoactu.com/actualites/rh-partners-poursuit-son-developpement-en-france-et-a-l-international"
+   },
+   {
+    "titre": "Le groupe Gorioux s'associe à RH Partners",
+    "source": "Ouest-France",
+    "date": "2015-07-02",
+    "url": "https://www.ouest-france.fr/bretagne/quimper-29000/le-groupe-gorioux-sassocie-rh-partners-3537850"
    }
   ],
   "Randstad professional": [
-   {
-    "titre": "Randstad and Randstad Professional: career accelerators for aeronautics talent",
-    "source": "Aérocontact",
-    "date": "2026-11-06",
-    "url": "https://www.aerocontact.com/en/aerospace-aviation-news/100866-randstad-and-randstad-professional-career-accelerators-for-aeronautics-talent"
-   },
    {
     "titre": "Expectra devient Randstad Professional : une nouvelle étape dans le recrutement spécialisé",
     "source": "Aérocontact",
@@ -716,22 +715,22 @@
   "Red Hot Talents": [],
   "SANTE PUBLIQUE FRANCE": [
    {
+    "titre": "\"Il n'est pas trop tard pour se faire vacciner\": les virus de l'hiver continuent de circuler en Nouvelle-Aquitaine",
+    "source": "ici",
+    "date": "2026-12-19",
+    "url": "https://www.ici.fr/nouvelle-aquitaine/il-n-est-pas-trop-tard-pour-se-faire-vacciner-les-virus-de-l-hiver-continuent-de-circuler-en-nouvelle-aquitaine-9935536"
+   },
+   {
+    "titre": "Comment limiter les risques d'intoxication à Noël ? Voici les cinq précautions à prendre en cuisine",
+    "source": "TF1 INFO",
+    "date": "2026-12-19",
+    "url": "https://www.tf1info.fr/sante/comment-limiter-les-risques-d-intoxication-a-noel-voici-les-cinq-precautions-a-prendre-en-cuisine-2483607.html"
+   },
+   {
     "titre": "Visualisez la recrudescence de la grippe et du Covid-19 dans l’Hexagone, à quelques jours de Noël",
     "source": "France Info",
     "date": "2026-12-18",
     "url": "https://www.franceinfo.fr/sante/maladie/grippe/visualisez-la-recrudescence-de-la-grippe-et-du-covid-19-dans-l-hexagone-a-quelques-jours-de-noel_8334771.html"
-   },
-   {
-    "titre": "Covid-19 : les hospitalisations repartent à la hausse, le variant Perijove n'est pas le seul qui circule en France",
-    "source": "Cosmopolitan via MSN",
-    "date": "2026-12-18",
-    "url": "https://www.msn.com/fr-fr/actualite/other/covid-19-les-hospitalisations-repartent-%C3%A0-la-hausse-le-variant-perijove-nest-pas-le-seul-qui-circule-en-france/ar-AA2jUh6e"
-   },
-   {
-    "titre": "L'épidémie de grippe gagne toute la France, faut-il encore se faire vacciner ?",
-    "source": "Santé Magazine",
-    "date": "2026-12-17",
-    "url": "https://www.santemagazine.fr/actualites/actualites-sante/lepidemie-de-grippe-gagne-toute-la-france-faut-il-encore-se-faire-vacciner-1163987"
    },
    {
     "titre": "Les décès accidentels dus au monoxyde de carbone ont été divisés par 3 en 30 ans",
@@ -760,10 +759,10 @@
     "url": "https://www.cadremploi.fr/emploi/liste_offres?fct=30112&ville=elven-56"
    },
    {
-    "titre": "Talents Commerciaux, les comprendre pour mieux les attirer, les recruter et les engager",
+    "titre": "Que faire pour combattre la fuite des talents commerciaux?",
     "source": "Actionco",
-    "date": "2022-06-28",
-    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Talents-Commerciaux-comprendre-mieux-attirer-recruter-373426.htm"
+    "date": "2008-01-31",
+    "url": "https://www.actionco.fr/Action-Commerciale/Article/Que-faire-pour-combattre-la-fuite-des-talents-commerciaux--23511-1.htm"
    }
   ],
   "UCANSS": [

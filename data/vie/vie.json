@@ -1,37 +1,37 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 76,
-   "lues": 76,
+   "annoncees": 74,
+   "lues": 74,
    "sante": 11
   },
   {
    "recherche": "pharma",
-   "annoncees": 8,
-   "lues": 8,
+   "annoncees": 9,
+   "lues": 9,
    "sante": 6
   },
   {
    "recherche": "santé",
-   "annoncees": 24,
-   "lues": 24,
-   "sante": 10
+   "annoncees": 30,
+   "lues": 30,
+   "sante": 11
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 30,
-   "lues": 30,
-   "sante": 3
+   "annoncees": 31,
+   "lues": 31,
+   "sante": 5
   }
  ],
  "incompletes": [],
- "nb_offres": 123,
- "nb_sante": 25,
- "nb_sante_marketing": 5,
- "nb_fonctions": 42,
+ "nb_offres": 126,
+ "nb_sante": 27,
+ "nb_sante_marketing": 7,
+ "nb_fonctions": 45,
  "offres": [
   {
    "id": "247270",
@@ -53,6 +53,49 @@
    "publiee": "2026-11-17",
    "expire": "2026-12-17",
    "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
+   "id": "249885",
+   "entreprise": "COMPAGNIE DE SAINT-GOBAIN",
+   "intitule": "Chef de Projet Recyclage & Économie Circulaire (H/F)",
+   "lieu": "PAYS-BAS - RIJEN",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249885",
+   "extrait": "📍 Rijen, Pays-Bas 📅 Durée : 12 mois, renouvelables jusqu'à 24 mois 🌍 Environnement international | Organisation hybride Rejoignez Saint-Gobain Cultilene, spécialiste des solutions de culture hors-sol en laine de roche destinées aux professionnels de l'horticulture. Nos produits permettent notamment ",
+   "sante": true,
+   "fonctions": [
+    "gestion de projet"
+   ],
+   "recherches": [
+    "chef de produit"
+   ],
+   "publiee": "2026-12-21",
+   "expire": "2027-01-20",
+   "debut": "2027-04-01",
+   "marketing": true
+  },
+  {
+   "id": "249841",
+   "entreprise": "EFE INTERNATIONAL",
+   "intitule": "Chargé(e) de développement commercial (H/F)",
+   "lieu": "GABON - LIBREVILLE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249841",
+   "extrait": "A propos de l'entreprise : Archemia Gabon est un fournisseur spécialisé dans la distribution de dispositifs médicaux et de solutions d'hygiène professionnelle au Gabon. L'entreprise accompagne les structures de santé (hôpitaux, cliniques), les industries, les collectivités ainsi que le secteur de l'",
+   "sante": true,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "santé",
+    "chef de produit"
+   ],
+   "publiee": "2026-12-21",
+   "expire": "2027-01-20",
+   "debut": "2027-04-01",
    "marketing": true
   },
   {
@@ -161,6 +204,28 @@
    "marketing": true
   },
   {
+   "id": "249949",
+   "entreprise": "AIRBUS",
+   "intitule": "VIE 2027 - China - Services sales operations - M/F (H/F)",
+   "lieu": "CHINE - PEKIN",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249949",
+   "extrait": "We are seeking a versatile, high-energy candidate to act as the operational backbone and strategic right hand to the Service Sales leadership team. In this hybrid role, you will operate across three core domains: driving business performance analytics to guide revenue strategy, leading cross-functio",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing",
+    "santé"
+   ],
+   "publiee": "2026-12-21",
+   "expire": "2027-01-20",
+   "debut": "2027-07-01",
+   "marketing": true
+  },
+  {
    "id": "249413",
    "entreprise": "AIRBUS",
    "intitule": "VIE 2027-India-Employment Marketing Specialist-H/F (H/F)",
@@ -205,24 +270,24 @@
    "marketing": true
   },
   {
-   "id": "248556",
-   "entreprise": "BFR SYSTEMS",
-   "intitule": "Commercial Irlande (H/F)",
-   "lieu": "IRLANDE - NAAS",
+   "id": "249878",
+   "entreprise": "AMARIS FRANCE SAS",
+   "intitule": "B2B Marketing Officer - French speaker [F/M/X] (H/F)",
+   "lieu": "ESPAGNE - BARCELONE",
    "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248556",
-   "extrait": "Votre mission consistera notamment à : - Accompagner la force commerciale export et les filières dans le développement des ventes dans les iles Britanniques. Cet accompagnement sera très varié : * participation aux actions de prospection des clients finaux, des différents prescripteurs (bureaux d’en",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249878",
+   "extrait": "Part if Mantu, within Eleven VMS’s marketing function, this role connects brand, demand generation and sales enablement across an international consulting group. You will turn business priorities into focused campaigns, strengthen market credibility and improve marketing’s contribution to qualified ",
    "sante": false,
    "fonctions": [
-    "commercial"
+    "marketing"
    ],
    "recherches": [
     "marketing"
    ],
-   "publiee": "2026-11-20",
-   "expire": "2026-12-20",
-   "debut": "2027-02-01",
+   "publiee": "2026-12-21",
+   "expire": "2027-01-20",
+   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -627,27 +692,6 @@
    "marketing": true
   },
   {
-   "id": "246537",
-   "entreprise": "KYKA GROUP",
-   "intitule": "Growth Manager (H/F)",
-   "lieu": "PORTUGAL - PORTO",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246537",
-   "extrait": "Rattaché à la directrice marketing au sein de l’équipe Marketing vous contribuerez à la croissance du groupe de manière rentable; vous pilotez les canaux d'acquisition et arbitrez les budgets selon le CAC et la contribution, pour attirer les bons clients au meilleur coût. Vous développez...",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-13",
-   "expire": "2026-12-13",
-   "debut": "2027-01-01",
-   "marketing": true
-  },
-  {
    "id": "247013",
    "entreprise": "KYKA GROUP",
    "intitule": "Growth Manager (H/F)",
@@ -666,6 +710,27 @@
    "publiee": "2026-11-10",
    "expire": "2026-12-10",
    "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
+   "id": "246537",
+   "entreprise": "KYKA GROUP",
+   "intitule": "Growth Manager (H/F)",
+   "lieu": "PORTUGAL - PORTO",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/246537",
+   "extrait": "Rattaché à la directrice marketing au sein de l’équipe Marketing vous contribuerez à la croissance du groupe de manière rentable; vous pilotez les canaux d'acquisition et arbitrez les budgets selon le CAC et la contribution, pour attirer les bons clients au meilleur coût. Vous développez...",
+   "sante": false,
+   "fonctions": [
+    "digital"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-11-13",
+   "expire": "2026-12-13",
+   "debut": "2027-01-01",
    "marketing": true
   },
   {
@@ -708,6 +773,27 @@
    "publiee": "2026-10-29",
    "expire": "2026-11-28",
    "debut": "2027-01-01",
+   "marketing": true
+  },
+  {
+   "id": "249892",
+   "entreprise": "MOZZAIK365",
+   "intitule": "Marketing Officer – V.I.E (M/F) | Montreal (H/F)",
+   "lieu": "CANADA - MONTREAL -QC",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249892",
+   "extrait": "An unconventional V.I.E: help us scale our Canadian subsidiary We launched our Canadian office in July 2025, and the local team is growing fast. You’ll be one of the early hires shaping how we win in Canada, with all the ownership and impact that comes...",
+   "sante": false,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-21",
+   "expire": "2027-01-20",
+   "debut": "2027-04-01",
    "marketing": true
   },
   {
@@ -861,27 +947,6 @@
    "publiee": "2026-10-28",
    "expire": "2026-11-27",
    "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
-   "id": "246470",
-   "entreprise": "SQUARE",
-   "intitule": "Business Manager (H/F)",
-   "lieu": "LUXEMBOURG - STRASSEN",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/246470",
-   "extrait": "Square Management Luxembourg is part of Square Management Group of over 900 consultants. Our strategy and organization consulting firm has experienced one of the strongest growth rates in its market over the past 15 years. It operates in 10 practices that concentrate the expertise of...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-10-26",
-   "expire": "2026-11-25",
-   "debut": "2027-01-01",
    "marketing": true
   },
   {
@@ -1315,6 +1380,38 @@
    "marketing": false
   },
   {
+   "id": "249882",
+   "entreprise": "AIRBUS",
+   "intitule": "VIE-2027 USA - Strategic Procurement & Artificial Intelligence (H/F)",
+   "lieu": "ETATS-UNIS - HERNDON -VA-",
+   "type": "VIE",
+   "duree": "18 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249882",
+   "extrait": "Basé au siège d'Airbus Americas situé à Herndon, en Virginie, près de Washington DC, vous ferez partie du Bureau Régional des Achats Amérique du Nord qui rend compte à la fonction Achats en Europe, et à Airbus Americas Inc., une filiale d'Airbus basée aux États-Unis....",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249881",
+   "entreprise": "ALLIANCE GREEN SERVICES FRANCE NS",
+   "intitule": "INGÉNIEUR QHSE JUNIOR H/F (H/F)",
+   "lieu": "LUXEMBOURG - DIFFERDANGE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249881",
+   "extrait": "Le VIE Santé et Sécurité joue un rôle clé dans la promotion d'un environnement de travail sûr, sain et responsable. Ce poste de débutant se concentre sur la mise en œuvre et le maintien des protocoles de santé et de sécurité, sur la réalisation d'évaluations...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "245314",
    "entreprise": "ALLIO FRANCE",
    "intitule": "Field engineer - Ingénieur terrain (H/F)",
@@ -1411,22 +1508,6 @@
    "marketing": false
   },
   {
-   "id": "248527",
-   "entreprise": "BEAUTE PRESTIGE INTERNATIONAL",
-   "intitule": "Demand Planning Specialist (H/F)",
-   "lieu": "ITALIE - MILAN",
-   "type": "VIE",
-   "duree": "13 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248527",
-   "extrait": "1. Demand Forecasting & Business Intelligence • Supervise, consolidate, and validate local forecasts ensuring accuracy, consistency, and timely delivery. • Integrate historical data, statistical modelling, market trends, and commercial plans into the forecasting process. • Manage the impact of new p",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "249021",
    "entreprise": "BEL",
    "intitule": "Formulation Scientist (H/F)",
@@ -1475,6 +1556,23 @@
    "marketing": false
   },
   {
+   "id": "249950",
+   "entreprise": "BUSINESS FRANCE",
+   "intitule": "VIA Chargé(e) de développement Santé - Export (H/F) à Boston",
+   "lieu": "ETATS-UNIS - BOSTON -MA-",
+   "type": "VIA",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249950",
+   "extrait": "MISSION ET ATTRIBUTIONS DU COLLABORATEUR : (contexte, hiérarchie, secteurs concernés, tâches spécifiques) Sous l’autorité de la Chef de pôle Conseil de la filière Santé, le ou la Chargé(e) de développement accompagne les entreprises françaises tout au long de leur stratégie de développement aux État",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "pharma",
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "247608",
    "entreprise": "CARREFOUR MANAGEMENT",
    "intitule": "Chef(fe) de Projet Développement de l'écosystème promotionnel (H/F)",
@@ -1487,22 +1585,6 @@
    "fonctions": [],
    "recherches": [
     "marketing",
-    "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247635",
-   "entreprise": "CARREFOUR MANAGEMENT",
-   "intitule": "Chef.fe de projet transformation supply (H/F)",
-   "lieu": "BELGIQUE - ZAVENTEM",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247635",
-   "extrait": "V.I.E Chef.fe de projet transformation supply (F/H) - Belgique 📍Date : Février 2027 🌎Ville/Pays : Zaventem, Belgique ⏱️Durée : 12 mois renouvelables (24 mois au total) Participer à l’aventure d’un groupe en pleine transformation, ça te tente ? Créateur de l’hypermarché, deuxième distributeur mondial",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
     "chef de produit"
    ],
    "marketing": false
@@ -1664,22 +1746,6 @@
    "fonctions": [],
    "recherches": [
     "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248761",
-   "entreprise": "FORTIL GROUP",
-   "intitule": "TALENT ACQUISITION (H/F)",
-   "lieu": "BELGIQUE - BRUXELLES",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248761",
-   "extrait": "Poste et missions: Intégré(e) au sein de la Division TA, vous rejoignez une équipe jeune et dynamique dont le rôle est : - Identification des talents > Sourcing & Relation Ecoles - Attraction des talents > Marketing & communication - Recrutement des talents > Entretien...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
    ],
    "marketing": false
   },
@@ -2184,22 +2250,6 @@
    "marketing": false
   },
   {
-   "id": "248260",
-   "entreprise": "TOTALENERGIES MARKETING SERVICES",
-   "intitule": "Chargé de projets RH & Développement Business H/F – Luxembourg (H/F)",
-   "lieu": "LUXEMBOURG - WICKRANGE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248260",
-   "extrait": "Contexte et environnement Vous souhaitez démarrer votre parcours international avec une mission qui vous permette de comprendre le fonctionnement d’une entreprise dans sa globalité, à l’interface entre People, Business et Performance ? Rejoignez TotalEnergies au Luxembourg pour un VIE particulièreme",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "245999",
    "entreprise": "TWYCE",
    "intitule": "AGENT METHODE (H/F)",
@@ -2208,6 +2258,22 @@
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/245999",
    "extrait": "Poste et missions: • Travailler en étroite collaboration avec les fonctions de l’ingénierie, de la production, de la logistique et de la qualité. • Investiguer les causes racines de problèmes et analyser les solutions potentielles en évaluant les coûts, les impacts et les risques d’un...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249874",
+   "entreprise": "VINCI AIRPORTS",
+   "intitule": "Strategic and Financial Planning VIE (H/F)",
+   "lieu": "REPUBLIQUE DOMINICAINE - SAINT DOMINGUE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249874",
+   "extrait": "VINCI Airports, the leading private airport operator in the world, manages 72 airports in 14 countries around the world. We harness our expertise as a comprehensive integrator to develop, finance, build and operate airports, while leveraging our investment capability and expertise in optimizing oper",
    "sante": false,
    "fonctions": [],
    "recherches": [

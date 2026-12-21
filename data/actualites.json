@@ -1,8 +1,14 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ANAP": [
+   {
+    "titre": "« Agir VSS Santé » : une application pour lutter contre les violences sexistes et sexuelles au travail",
+    "source": "ordre-sages-femmes.fr",
+    "date": "2026-12-21",
+    "url": "https://www.ordre-sages-femmes.fr/2026/agir-vss-sante-une-application-pour-lutter-contre-les-violences-sexistes-et-sexuelles-au-travail/"
+   },
    {
     "titre": "L'Anap publie un guide sur la gestion des systèmes d'information dans le médico-social",
     "source": "ticsante",
@@ -10,48 +16,30 @@
     "url": "https://www.ticsante.com/story?ID=8578"
    },
    {
+    "titre": "Rôle et organisation de l’Anap",
+    "source": "Weka",
+    "date": "2026-12-17",
+    "url": "https://www.weka.fr/fiches-et-outils/role-et-organisation-de-l-anap-5560/"
+   },
+   {
+    "titre": "L’Anap et la performance des ESMS",
+    "source": "Weka",
+    "date": "2026-12-15",
+    "url": "https://www.weka.fr/fiches-et-outils/l-anap-et-la-performance-des-esms-5561/"
+   },
+   {
     "titre": "Agir VSS Santé : l'application pour agir contre les violences sexistes et sexuelles au travail, en établissements sanitaires et médico-sociaux",
     "source": "Agence régionale de santé Bretagne",
     "date": "2026-12-07",
     "url": "https://www.bretagne.ars.sante.fr/agir-vss-sante-lapplication-pour-agir-contre-les-violences-sexistes-et-sexuelles-au-travail-en"
-   },
-   {
-    "titre": "L'Anap aide à évaluer les coûts des travaux liés à l'amélioration des locaux sanitaires",
-    "source": "infirmiers.com",
-    "date": "2025-07-17",
-    "url": "https://www.infirmiers.com/services/cadre-de-sante/lanap-aide-evaluer-les-couts-des-travaux-lies-lamelioration-des-locaux-sanitaires"
-   },
-   {
-    "titre": "Gestion des plannings hospitaliers : l’IA remporte le Duel organisé par l’Anap",
-    "source": "Actu IA",
-    "date": "2025-04-02",
-    "url": "https://www.actuia.com/actualite/gestion-des-plannings-hospitaliers-lia-remporte-le-duel-organise-par-lanap/"
-   },
-   {
-    "titre": "L’Anap et la Commission nationale de psychiatrie s’engagent pour soutenir les établissements psychiatriques",
-    "source": "santementale",
-    "date": "2025-03-25",
-    "url": "https://www.santementale.fr/2025/03/lanap-et-la-commission-nationale-de-psychiatrie-cnp-sengagent-pour-soutenir-les-etablissements-psychiatriques/"
    }
   ],
   "Achil.": [
-   {
-    "titre": "Customer Success Manager – Mobilité électrique (H/F/X)",
-    "source": "cadremploi",
-    "date": "2026-10-16",
-    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156552180967978769"
-   },
    {
     "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
     "source": "journaldesfemmes",
     "date": "2026-07-24",
     "url": "https://www.journaldesfemmes.fr/prenoms/achil/prenom-64199"
-   },
-   {
-    "titre": "ACHIL KOMODO",
-    "source": "Infoconcert.com",
-    "date": "2026-04-25",
-    "url": "https://www.infoconcert.com/artiste/achil-komodo-34314/concerts"
    },
    {
     "titre": "Monocoque habitable | Achil 1300 Alu",
@@ -60,10 +48,22 @@
     "url": "https://voilesetvoiliers.ouest-france.fr/bateau/fiche-technique/voilier-monocoque-habitable-achil-1300-alu-v66/"
    },
    {
+    "titre": "Accueil Economie Économie Achil peut faire la queue dans les magasins pour vous",
+    "source": "A la Une",
+    "date": "2022-09-04",
+    "url": "https://www.estrepublicain.fr/economie/2022/09/05/achil-peut-faire-la-queue-dans-les-magasins-pour-vous"
+   },
+   {
     "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
     "source": "Ladepeche.fr",
     "date": "2019-03-01",
     "url": "https://www.ladepeche.fr/2019/03/01/lachil-cafe-debranche-ses-guitares-et-ferme-son-rideau,8044098.php"
+   },
+   {
+    "titre": "Prénom Achil, masculin, grec, mixte : signification",
+    "source": "Le Figaro",
+    "date": "2012-06-25",
+    "url": "https://madame.lefigaro.fr/prenoms/prenom/garcon/achil"
    }
   ],
   "Ajinomoto": [
@@ -74,10 +74,16 @@
     "url": "https://maquinadoesporte.com.br/mercado/ajinomoto-completa-portfolio-de-nutricao-para-provas-de-resistencia-com-lancamento-de-pre-treino/"
    },
    {
-    "titre": "À Nesle, le japonais Ajinomoto fait des projets innovants et engagés",
-    "source": "lagazettefrance",
-    "date": "2026-09-01",
-    "url": "https://www.lagazettefrance.fr/article/a-nesle-le-japonais-ajinomoto-fait-des-projets-innovants-et-engages"
+    "titre": "L’État, la Région et la CUD effacent les créances de HSWT, victime d’un important incendie en mars",
+    "source": "La Voix du Nord",
+    "date": "2026-12-18",
+    "url": "https://www.lavoixdunord.fr/1765030/article/2026-12-18/l-etat-la-region-et-la-cud-effacent-les-creances-de-hswt-victime-d-un-important"
+   },
+   {
+    "titre": "2802 - Ajinomoto Co., Inc.",
+    "source": "Investing",
+    "date": "2026-11-25",
+    "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
    },
    {
     "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
@@ -90,12 +96,6 @@
     "source": "Zonebourse",
     "date": "2025-01-31",
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
-   },
-   {
-    "titre": "Ajinomoto veut faire du Neubourg un pilier de sa production de gyozas",
-    "source": "actu",
-    "date": "2023-06-08",
-    "url": "https://actu.fr/normandie/le-neubourg_27428/ajinomoto-veut-faire-du-neubourg-un-pilier-de-sa-production-de-gyozas_59703131.html"
    }
   ],
   "Biotech Dental": [
@@ -195,7 +195,20 @@
     "url": "https://www.msn.com/fr-ca/autos/g%C3%A9n%C3%A9ral/max-verstappen-d%C3%A9voile-sa-livr%C3%A9e-pour-les-24-heures-de-daytona/ar-AA2jcSWh"
    }
   ],
-  "DIGITAL MED": [],
+  "DIGITAL MED": [
+   {
+    "titre": "Plagiarism and Duplicate Publication",
+    "source": "Nature",
+    "date": "2026-12-09",
+    "url": "https://www.nature.com/npjdigitalmed/for-authors-and-reviewers/about/editorial-policies/plagiarism-duplicate-publications"
+   },
+   {
+    "titre": "Reviews & Analysis",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "url": "https://www.nature.com/npjdigitalmed/reviews-and-analysis?year=2026"
+   }
+  ],
   "E consulting RH": [
    {
     "titre": "E-consulting RH",
@@ -204,24 +217,36 @@
     "url": "https://agence-api.ouest-france.fr/annuaire/societe/e-consulting-rh-3ca6cb18-e76b-43b1-9742-00af3f97dec1"
    },
    {
-    "titre": "consulting RH ouvre une agence à Nantes",
-    "source": "agence-api.ouest-france",
-    "date": "2008-04-17",
-    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/consulting-rh-ouvre-une-agence-a-nantes-8ee20f07-89d9-42bc-8627-9756fc7531ff"
+    "titre": "Big data : une assistance pour les RH et une éthique à respecter",
+    "source": "ITespresso.fr",
+    "date": "2016-10-07",
+    "url": "https://www.itespresso.fr/big-data-assistance-rh-ethique-respecter-139993.html"
    },
    {
-    "titre": "Entretien avec Eric Lecamus, Fondateur, E-consulting RH",
-    "source": "cadremploi",
-    "date": "2007-04-09",
-    "url": "https://www.cadremploi.fr/editorial/actualites/actu-emploi/detail/article/entretien-avec-eric-lecamus.html"
+    "titre": "E-consulting RH recherche responsable des ressources humaines H/F – CDI",
+    "source": "nicepremium",
+    "date": "2009-09-10",
+    "url": "https://www.nicepremium.fr/breves/e-consulting-rh-recherche-responsable-des-ressources-humaines-h-f-cdi134/"
+   },
+   {
+    "titre": "Trois acteurs du recrutement fondent l’association GP2S",
+    "source": "rhmatin",
+    "date": "2008-07-02",
+    "url": "https://www.rhmatin.com/recrutement-talents/interim/trois-acteurs-du-recrutement-fondent-l-association-gp2s.html"
+   },
+   {
+    "titre": "Création du Groupement des Professionnels de la Présélection et du Sourcing",
+    "source": "journaldunet.com",
+    "date": "2008-06-20",
+    "url": "https://www.journaldunet.com/management/ressources-humaines/1000950-creation-du-groupement-des-professionnels-de-la-preselection-et-du-sourcing/"
    }
   ],
   "Eurobio Scientific": [
    {
-    "titre": "Forum Bourse Eurobio Scientific",
-    "source": "boursier.com",
-    "date": "2026-12-15",
-    "url": "https://www.boursier.com/actions/forum/eurobio-scientific-ex-diaxonhit-FR0013240934,FR.html"
+    "titre": "Ariane 6, Eurobio, Christian Dior : l’agenda économique de la semaine du 21 décembre",
+    "source": "refrance",
+    "date": "2026-12-20",
+    "url": "https://refrance.fr/agenda-economique-semaine-21-decembre-2026/"
    },
    {
     "titre": "L'OPR sur les actions Eurobio-Scientific démarre ce lundi",
@@ -242,10 +267,10 @@
     "url": "https://www.ideal-investisseur.fr/actions-b/eurobio-scientific-loffre-publique-de-retrait-a-2655-ouverte-du-7-au-18-decembre/31078.html"
    },
    {
-    "titre": "Eurobio Scientific : l'OPR sera ouverte du lundi 7 au vendredi 18 décembre",
-    "source": "Fortuneo Bourse",
-    "date": "2026-12-03",
-    "url": "https://bourse.fortuneo.fr/actualites/eurobio-scientific-l-opr-sera-ouverte-du-lundi-7-au-vendredi-18-decembre-6381523"
+    "titre": "Eurobio Scientific : EB Development obtient une très large majorité du capital avec 88,9% détenus à l’issue de l’Offre Réouverte pour poursuivre son développement ...",
+    "source": "Zonebourse",
+    "date": "2024-12-19",
+    "url": "https://www.zonebourse.com/cours/action/EUROBIO-SCIENTIFIC-37705718/actualite/Eurobio-Scientific-EB-Development-obtient-une-tres-large-majorite-du-capital-avec-88-9-detenus-48624846/"
    }
   ],
   "FHF": [
@@ -268,16 +293,16 @@
     "url": "https://lenouvelliste.com/article/274722/fhf-la-fifa-ouvre-la-porte-des-elections-aux-membres-du-comite-de-normalisation"
    },
    {
+    "titre": "La newsletter FHF",
+    "source": "fhf",
+    "date": "2026-12-07",
+    "url": "https://www.fhf.fr/actualites/newsletter"
+   },
+   {
     "titre": "Football : La FHF lance une formation préparatoire à la licence C de la Concacaf",
     "source": "Vant Bèf Info",
     "date": "2026-12-07",
     "url": "https://vantbefinfo.com/football-la-fhf-lance-une-formation-preparatoire-a-la-licence-c-de-la-concacaf/"
-   },
-   {
-    "titre": "Financement de l’hôpital : pourquoi Agnès Buzyn dénonce l’« effet pervers » de la tarification à l’activité",
-    "source": "Nice-Matin",
-    "date": "2026-12-06",
-    "url": "https://www.nicematin.com/sante/financement-de-l-hopital-pourquoi-agnes-buzyn-denonce-l-effet-pervers-de-la-tarification-a-l-activite-10771595"
    }
   ],
   "FONDATION MERIEUX": [
@@ -336,16 +361,16 @@
     "source": "Actionco",
     "date": "2012-10-22",
     "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Fed-Business-nouveau-venu-dans-secteur-recrutement-profils-commerciaux-195258.htm"
-   },
-   {
-    "titre": "Le groupe de recrutement FED rachète le Groupe PARTNER",
-    "source": "Fusacq",
-    "date": "2012-09-18",
-    "url": "https://www.fusacq.com/buzz/le-groupe-de-recrutement-fed-rachete-le-groupe-partner-a36743_ch_"
    }
   ],
   "Forums Talents Handicap": [],
   "GENOWAY": [
+   {
+    "titre": "La CRO genOway accélère à l’international",
+    "source": "actulabo.com",
+    "date": "2026-12-21",
+    "url": "https://actulabo.com/strategies/breves/la-cro-genoway-accelere-a-linternational"
+   },
    {
     "titre": "Cotations genOway Deutsche Boerse AG",
     "source": "Zonebourse",
@@ -369,44 +394,38 @@
     "source": "Trading Sat",
     "date": "2026-09-23",
     "url": "https://www.tradingsat.com/genoway-FR0004053510/actualites/genoway-genoway-s-allie-a-taconic-biosciences-pour-accelerer-aux-etats-unis-1170661.html"
-   },
-   {
-    "titre": "GenOway clôture 2025 avec un chiffre d'affaires de 21 millions d'euros, en repli de 5%",
-    "source": "ideal-investisseur",
-    "date": "2026-01-26",
-    "url": "https://www.ideal-investisseur.fr/actions-b/genoway-clture-2025-avec-un-chiffre-daffaires-de-21-millions-deuros-en-repli-de-5/12746.html"
    }
   ],
   "GLOBAL D": [
    {
-    "titre": "Robertet investit dans un nouveau centre mondial d’innovation dédié aux arômes à Grasse",
-    "source": "petitesaffiches",
-    "date": "2026-12-17",
-    "url": "https://www.petitesaffiches.fr/actualites,069/economie,045/robertet-investit-dans-un-nouveau,48339.html"
+    "titre": "Signature d'un paquet global d’accords avec la Suisse: le Conseil donne son feu vert",
+    "source": "consilium.europa",
+    "date": "2026-02-24",
+    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/02/24/council-greenlights-signing-of-package-of-agreements-with-switzerland/"
    },
    {
-    "titre": "ROBERTET POSE LA PREMIÈRE PIERRE DE SON FUTUR CENTRE GLOBAL D’INNOVATION DÉDIÉ AUX ARÔMES À GRASSE",
-    "source": "Yahoo Finance",
-    "date": "2026-12-16",
-    "url": "https://fr.finance.yahoo.com/actualites/robertet-pose-premi%C3%A8re-pierre-futur-170000171.html"
+    "titre": "Naxicap offre à Global D son indépendance",
+    "source": "capitalfinance.lesechos",
+    "date": "2024-11-13",
+    "url": "https://capitalfinance.lesechos.fr/deals/lbo/naxicap-offre-a-global-d-son-independance-2131351"
    },
    {
-    "titre": "Robertet renforce son ancrage à Grasse",
-    "source": "Boursier.com",
-    "date": "2026-12-16",
-    "url": "https://www.boursier.com/actions/actualites/news/robertet-renforce-son-ancrage-a-grasse-1000451.html"
+    "titre": "Global D",
+    "source": "dentaire365",
+    "date": "2022-10-05",
+    "url": "https://www.dentaire365.fr/exposant/global-d/"
    },
    {
-    "titre": "Robertet lance à Grasse un centre d’innovation Arômes de 2 268 m² attendu en 2028",
-    "source": "ABC Bourse",
-    "date": "2026-12-16",
-    "url": "https://www.abcbourse.com/marches/robertet-lance-a-grasse-un-centre-dinnovation-aromes-de-2-268-m%C2%B2-attendu-en-202_707769"
+    "titre": "Global D",
+    "source": "Caducee",
+    "date": "2016-10-05",
+    "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
    },
    {
-    "titre": "« Un lieu de vie, de collaboration et d’excellence » : le groupe Robertet pose à Grasse la première pierre de son centre mondial d’innovation dédié aux arômes",
-    "source": "Nice-Matin",
-    "date": "2026-12-16",
-    "url": "https://www.nicematin.com/economie/un-lieu-de-vie-de-collaboration-et-d-excellence-le-groupe-robertet-pose-a-grasse-la-premiere-pierre-de-son-centre-mondial-d-innovation-dedie-aux-aromes-10776675"
+    "titre": "Global D – TRANSFERTS NUMERIQUES GLOBAL D",
+    "source": "dentaire365",
+    "date": "2014-11-24",
+    "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
    }
   ],
   "HACARE": [],
@@ -416,6 +435,12 @@
     "source": "ansm.sante",
     "date": "2024-04-08",
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
+   },
+   {
+    "titre": "Horiba ABX SAS",
+    "source": "Nature",
+    "date": "2024-03-31",
+    "url": "https://www.nature.com/nature-index/institution-outputs/France/Horiba%20ABX%20SAS/5614a88c140ba05b7f8b456c"
    },
    {
     "titre": "Horiba ABX Pentra 60C+ User manual",
@@ -434,12 +459,6 @@
     "source": "BioSpace",
     "date": "2008-10-30",
     "url": "https://www.biospace.com/b-horiba-abx-b-introduces-laboratory-automation-systems"
-   },
-   {
-    "titre": "Horiba ABX mise sur les réactifs",
-    "source": "L'Usine Nouvelle",
-    "date": "2007-07-03",
-    "url": "https://www.usinenouvelle.com/article/horiba-abx-mise-sur-les-reactifs.N19270"
    }
   ],
   "IN SITU TRAINING": [],
@@ -522,38 +541,7 @@
     "url": "https://www.financialcontent.com/article/accwirecq-2026-8-6-lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026"
    }
   ],
-  "Laboratoire Aguettant": [
-   {
-    "titre": "Wind: E at 2.06 M/S",
-    "source": "Le Monde du Droit",
-    "date": "2026-09-27",
-    "url": "https://www.lemondedudroit.fr/deals/11660-mercure-avocats-a-conseille-le-laboratoire-aguettant.html"
-   },
-   {
-    "titre": "Aucun numéro d'alerte n'a été attribué",
-    "source": "ansm.sante",
-    "date": "2026-01-21",
-    "url": "https://ansm.sante.fr/informations-de-securite/ketoprofene-aguettant-100-mg-solution-pour-perfusion-laboratoire-aguettant"
-   },
-   {
-    "titre": "Le laboratoire Aguettant s'appuie sur France Relance pour doper sa production d'anesthésiants",
-    "source": "La Tribune",
-    "date": "2021-01-22",
-    "url": "https://www.latribune.fr/strategie/sante/2021-01-22/laboratoire-aguettant-un-projet-de-45-millions-pour-repondre-a-la-pandemie-873822.html"
-   },
-   {
-    "titre": "Ardèche Champagne : le laboratoire Aguettant mobilisé dans le cadre du plan de relance",
-    "source": "Le Dauphiné Libéré",
-    "date": "2020-12-09",
-    "url": "https://www.ledauphine.com/economie/2020/12/10/champagne-le-laboratoire-aguettant-mobilise-dans-le-cadre-du-plan-de-relance"
-   },
-   {
-    "titre": "Le Laboratoire Aguettant choisit une solution de supervision en SaaS",
-    "source": "CIO Online",
-    "date": "2020-07-26",
-    "url": "https://www.cio-online.com/actualites/lire-le-laboratoire-aguettant-choisit-une-solution-de-supervision-en-saas-12404.html"
-   }
-  ],
+  "Laboratoire Aguettant": [],
   "Le Mercato de l'Emploi": [],
   "MANPOWER": [
    {
@@ -563,10 +551,10 @@
     "url": "https://www.aerocontact.com/actualite-aeronautique-spatiale/100798-aeronautique-et-defense-la-penurie-de-competences-freinera-t-elle-la-montee-en-puissance-industrielle"
    },
    {
-    "titre": "SDF manpower capacity may be lowered amid recruit shortage",
-    "source": "朝日新聞社",
-    "date": "2026-04-25",
-    "url": "https://www.asahi.com/ajw/articles/16459323"
+    "titre": "Manpower Planning and Development Process",
+    "source": "Houston Chronicle",
+    "date": "2011-07-18",
+    "url": "https://smallbusiness.chron.com/manpower-planning-development-process-14690.html"
    }
   ],
   "MAYOLY": [
@@ -610,56 +598,13 @@
     "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
    },
    {
-    "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
-    "source": "ufc-fr",
-    "date": "2026-09-05",
-    "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
-   },
-   {
     "titre": "Fabrice lacombe",
     "source": "Le Figaro",
     "date": "2022-06-22",
     "url": "https://www.lefigaro.fr/tag/fabrice-lacombe"
-   },
-   {
-    "titre": "Michael Page",
-    "source": "rhmatin",
-    "date": "2015-07-05",
-    "url": "https://www.rhmatin.com/annuaires/recrutement-talents/michael-page.html"
    }
   ],
-  "NOVO NORDISK PRODUCTION SAS": [
-   {
-    "titre": "Féminisation des métiers de l’industrie : Novo Nordisk Production montre l’exemple !",
-    "source": "Letudiant.fr",
-    "date": "2026-06-09",
-    "url": "https://www.letudiant.fr/orientation/feminisation-des-metiers-de-l-industrie-novo-nordisk-production-montre-l-exemple.html"
-   },
-   {
-    "titre": "NOVO NORDISK PRODUCTION SAS",
-    "source": "petitesaffiches",
-    "date": "2023-07-05",
-    "url": "https://www.petitesaffiches.fr/vie-des-societes/annonces-legales/novo-nordisk-production-sas-1017832206.html"
-   },
-   {
-    "titre": "Novo Nordisk Production SAS",
-    "source": "emploi-environnement",
-    "date": "2021-03-11",
-    "url": "https://www.emploi-environnement.com/recrutement/novo-nordisk-production-sas/9369/"
-   },
-   {
-    "titre": "Novo Nordisk Production",
-    "source": "emploi-environnement",
-    "date": "2021-03-07",
-    "url": "https://www.emploi-environnement.com/recrutement/novo-nordisk-production/16246/"
-   },
-   {
-    "titre": "Chartres : Deux remises de chèques de la part de Novo Nordisk Production",
-    "source": "l'Echo Républicain",
-    "date": "2016-12-10",
-    "url": "https://www.lechorepublicain.fr/chartres-28000/actualites/chartres-deux-remises-de-cheques-de-la-part-de-novo-nordisk-production_12204466/"
-   }
-  ],
+  "NOVO NORDISK PRODUCTION SAS": [],
   "RH PARTNERS": [
    {
     "titre": "RH Partners Bretagne",
@@ -674,6 +619,12 @@
     "url": "https://www.emploi-environnement.com/recrutement/groupe-rh-partners/19173/"
    },
    {
+    "titre": "Chargé Environnement et Innovation H/F",
+    "source": "emploi-environnement",
+    "date": "2025-11-30",
+    "url": "https://www.emploi-environnement.com/offre/groupe-rh-partners-charge-environnement-innovation-h-f-333636.html"
+   },
+   {
     "titre": "Jean-Marc Oluski prend la tête du réseau RH Partners",
     "source": "La Tribune",
     "date": "2016-08-29",
@@ -684,15 +635,15 @@
     "source": "autoactu.com",
     "date": "2015-07-30",
     "url": "https://www.autoactu.com/actualites/rh-partners-poursuit-son-developpement-en-france-et-a-l-international"
-   },
-   {
-    "titre": "Le groupe Gorioux s'associe à RH Partners",
-    "source": "Ouest-France",
-    "date": "2015-07-02",
-    "url": "https://www.ouest-france.fr/bretagne/quimper-29000/le-groupe-gorioux-sassocie-rh-partners-3537850"
    }
   ],
   "Randstad professional": [
+   {
+    "titre": "FORMATION INSPECTEUR QUALITE QLS 2027 (H/F)",
+    "source": "Aérocontact",
+    "date": "2026-12-06",
+    "url": "https://www.aerocontact.com/emploi-aeronautique/formation-inspecteur-qualite-qls-2027-hf~1218500.html"
+   },
    {
     "titre": "Expectra devient Randstad Professional : une nouvelle étape dans le recrutement spécialisé",
     "source": "Aérocontact",
@@ -715,6 +666,18 @@
   "Red Hot Talents": [],
   "SANTE PUBLIQUE FRANCE": [
    {
+    "titre": "Grippe et Covid gagnent du terrain à quelques jours de Noël : ces précautions pourraient sauver votre réveillon",
+    "source": "PasseportSanté via MSN",
+    "date": "2026-12-21",
+    "url": "https://www.msn.com/fr-fr/actualite/other/grippe-et-covid-gagnent-du-terrain-%C3%A0-quelques-jours-de-no%C3%ABl-ces-pr%C3%A9cautions-pourraient-sauver-votre-r%C3%A9veillon/ar-AA2k2u8I"
+   },
+   {
+    "titre": "Grippe : toute la France en rouge, ce qui inquiète vraiment les hôpitaux pour les prochaines semaines",
+    "source": "Doctissimo",
+    "date": "2026-12-20",
+    "url": "https://www.doctissimo.fr/sante/news-sante/grippe-toute-la-france-en-rouge-ce-qui-inquiete-vraiment-les-hopitaux-pour-les-prochaines-semaines-840353.htm"
+   },
+   {
     "titre": "\"Il n'est pas trop tard pour se faire vacciner\": les virus de l'hiver continuent de circuler en Nouvelle-Aquitaine",
     "source": "ici",
     "date": "2026-12-19",
@@ -731,18 +694,6 @@
     "source": "France Info",
     "date": "2026-12-18",
     "url": "https://www.franceinfo.fr/sante/maladie/grippe/visualisez-la-recrudescence-de-la-grippe-et-du-covid-19-dans-l-hexagone-a-quelques-jours-de-noel_8334771.html"
-   },
-   {
-    "titre": "Les décès accidentels dus au monoxyde de carbone ont été divisés par 3 en 30 ans",
-    "source": "JeChange",
-    "date": "2026-12-17",
-    "url": "https://www.jechange.fr/energie/gaz/news/monoxyde-carbone-deces-accidentels-divises-par-3-30-ans-260-76-par-an"
-   },
-   {
-    "titre": "Grippe : l'épidémie sévit dans tout l'Hexagone, le Covid-19 progresse chez les personnes âgées",
-    "source": "CNEWS",
-    "date": "2026-12-16",
-    "url": "https://www.cnews.fr/sante/2026-12-16/grippe-lepidemie-sevit-dans-tout-lhexagone-le-covid-19-progresse-chez-les"
    }
   ],
   "Talents Commerciaux": [
@@ -773,6 +724,12 @@
     "url": "https://www.argusdelassurance.com/assurance-de-personnes/sante/complementaire-sante/securite-sociale-les-agents-retraites-auront-du-temps-pour-le-transfert-de-leur-couverture-sante-alan-et-allianz-france-ont-finalement-trouve-un-accord-avec-les-assureurs-actuels.AHQ57GMZIBF3VF5G7XMNLUTRYM.html"
    },
    {
+    "titre": "Complémentaire santé des agents de la Sécurité Sociale: une mise en oeuvre de changement d'opérateur plutôt chaotique",
+    "source": "Miroir Social",
+    "date": "2026-12-15",
+    "url": "https://www.miroirsocial.com/participatif/complementaire-sante-des-agents-de-la-securite-sociale-une-mise-en-oeuvre-de"
+   },
+   {
     "titre": "Contrat santé de la Sécu : la justice tranche en faveur d'Alan et Allianz",
     "source": "Les Echos",
     "date": "2026-12-02",
@@ -789,12 +746,6 @@
     "source": "mind",
     "date": "2026-10-28",
     "url": "https://www.mind.eu.com/fintech/article/alan-et-allianz-remportent-un-contrat-a-3-milliards-deuros-aupres-de-lucanss/"
-   },
-   {
-    "titre": "Sécurité sociale : l’Etat écarte les partenaires sociaux pour l’attribution du marché de la couverture santé des agents, Alan a engagé plusieurs contentieux",
-    "source": "l'Argus de l'assurance",
-    "date": "2026-10-20",
-    "url": "https://www.argusdelassurance.com/assurance-de-personnes/sante/direction-de-la-securite-sociale-dss/securite-sociale-letat-ecarte-les-partenaires-sociaux-pour-lattribution-du-marche-de-la-couverture-sante-des-agents-alan-a-engage-plusieurs-contentieux.EMJPKI3LLFH7VPSTAMGYBA5V3M.html"
    }
   ],
   "Yalink": [

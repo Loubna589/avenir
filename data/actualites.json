@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ANAP": [
@@ -16,25 +16,31 @@
     "url": "https://www.ticsante.com/story?ID=8578"
    },
    {
-    "titre": "Rôle et organisation de l’Anap",
-    "source": "Weka",
-    "date": "2026-12-17",
-    "url": "https://www.weka.fr/fiches-et-outils/role-et-organisation-de-l-anap-5560/"
-   },
-   {
-    "titre": "L’Anap et la performance des ESMS",
-    "source": "Weka",
-    "date": "2026-12-15",
-    "url": "https://www.weka.fr/fiches-et-outils/l-anap-et-la-performance-des-esms-5561/"
-   },
-   {
     "titre": "Agir VSS Santé : l'application pour agir contre les violences sexistes et sexuelles au travail, en établissements sanitaires et médico-sociaux",
     "source": "Agence régionale de santé Bretagne",
     "date": "2026-12-07",
     "url": "https://www.bretagne.ars.sante.fr/agir-vss-sante-lapplication-pour-agir-contre-les-violences-sexistes-et-sexuelles-au-travail-en"
+   },
+   {
+    "titre": "L’Anap et la Commission nationale de psychiatrie s’engagent pour soutenir les établissements psychiatriques",
+    "source": "santementale",
+    "date": "2025-03-25",
+    "url": "https://www.santementale.fr/2025/03/lanap-et-la-commission-nationale-de-psychiatrie-cnp-sengagent-pour-soutenir-les-etablissements-psychiatriques/"
+   },
+   {
+    "titre": "Comment l’Anap prévoit de booster performance et QVT dans les établissements médico-sociaux en 2024",
+    "source": "ash",
+    "date": "2024-02-12",
+    "url": "https://www.ash.tm.fr/management-reseaux/comment-lanap-prevoit-de-booster-performance-et-qvt-dans-les-etablissements-medico-sociaux-en-2024-890902.php"
    }
   ],
   "Achil.": [
+   {
+    "titre": "Customer Success Manager – Mobilité électrique (H/F/X)",
+    "source": "cadremploi",
+    "date": "2026-10-16",
+    "url": "https://www.cadremploi.fr/emploi/detail_offre?offreId=156552180967978769"
+   },
    {
     "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
     "source": "journaldesfemmes",
@@ -46,12 +52,6 @@
     "source": "voilesetvoiliers.ouest-france",
     "date": "2024-01-15",
     "url": "https://voilesetvoiliers.ouest-france.fr/bateau/fiche-technique/voilier-monocoque-habitable-achil-1300-alu-v66/"
-   },
-   {
-    "titre": "Accueil Economie Économie Achil peut faire la queue dans les magasins pour vous",
-    "source": "A la Une",
-    "date": "2022-09-04",
-    "url": "https://www.estrepublicain.fr/economie/2022/09/05/achil-peut-faire-la-queue-dans-les-magasins-pour-vous"
    },
    {
     "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
@@ -74,16 +74,16 @@
     "url": "https://maquinadoesporte.com.br/mercado/ajinomoto-completa-portfolio-de-nutricao-para-provas-de-resistencia-com-lancamento-de-pre-treino/"
    },
    {
-    "titre": "L’État, la Région et la CUD effacent les créances de HSWT, victime d’un important incendie en mars",
-    "source": "La Voix du Nord",
-    "date": "2026-12-18",
-    "url": "https://www.lavoixdunord.fr/1765030/article/2026-12-18/l-etat-la-region-et-la-cud-effacent-les-creances-de-hswt-victime-d-un-important"
-   },
-   {
     "titre": "2802 - Ajinomoto Co., Inc.",
     "source": "Investing",
     "date": "2026-11-25",
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
+   },
+   {
+    "titre": "Michelin industrialise son projet de production de molécules par fermentation DragonFly sur le site d’Ajinomoto à Nesle",
+    "source": "L'Usine Nouvelle",
+    "date": "2026-10-09",
+    "url": "https://www.usinenouvelle.com/biosource/produits-biosources/michelin-industrialise-son-projet-de-production-de-molecules-par-fermentation-dragonfly-sur-le-site-dajinomoto-a-nesle.OKPO6PTMBVDSFNWBEZHRI6GZ5A.html"
    },
    {
     "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
@@ -165,6 +165,12 @@
   ],
   "DAYTONA": [
    {
+    "titre": "Après Daytona, Max Verstappen envisage de disputer les 24 Heures de Spa en 2027",
+    "source": "F1i Magazine",
+    "date": "2026-12-22",
+    "url": "https://f1i.autojournal.fr/infos/endurance-infos/apres-daytona-max-verstappen-envisage-de-disputer-les-24-heures-de-spa-en-2027/"
+   },
+   {
     "titre": "Charles Milesi rejoint Era Motorsport pour une cinquième participation aux 24 Heures de Daytona",
     "source": "AutoHebdo",
     "date": "2026-12-20",
@@ -183,32 +189,13 @@
     "url": "https://www.ouest-france.fr/sport/auto/endurance-imsa/24-heures-de-daytona-2027-bourdais-estre-pin-martins-quinze-pilotes-francais-figurent-sur-la-liste-des-engages-9d87fe16-f46f-11f1-9da8-b471bf7a4477"
    },
    {
-    "titre": "Daytona 2027 : Verstappen partage sa catégorie avec Ericsson pour son premier départ en Amérique",
-    "source": "Lente Desportiva via MSN",
+    "titre": "VIDÉO. 24 Heures de Daytona : Max Verstappen dévoile sa Mercedes-AMG GT3 aux couleurs de Red Bull et découvre le circuit",
+    "source": "Ouest-France",
     "date": "2026-12-10",
-    "url": "https://www.msn.com/fr-ch/actualite/other/daytona-2027-verstappen-partage-sa-cat%C3%A9gorie-avec-ericsson-pour-son-premier-d%C3%A9part-en-am%C3%A9rique/ar-AA2jicgO"
-   },
-   {
-    "titre": "Max Verstappen dévoile sa livrée pour les 24 Heures de Daytona",
-    "source": "motorsport.com via MSN",
-    "date": "2026-12-09",
-    "url": "https://www.msn.com/fr-ca/autos/g%C3%A9n%C3%A9ral/max-verstappen-d%C3%A9voile-sa-livr%C3%A9e-pour-les-24-heures-de-daytona/ar-AA2jcSWh"
+    "url": "https://www.ouest-france.fr/sport/formule-1/max-verstappen/video-24-heures-de-daytona-max-verstappen-devoile-sa-mercedes-amg-gt3-aux-couleurs-de-red-bull-et-decouvre-le-circuit-2c7ab82a-e506-3018-a3ea-86bb2196a946"
    }
   ],
-  "DIGITAL MED": [
-   {
-    "titre": "Plagiarism and Duplicate Publication",
-    "source": "Nature",
-    "date": "2026-12-09",
-    "url": "https://www.nature.com/npjdigitalmed/for-authors-and-reviewers/about/editorial-policies/plagiarism-duplicate-publications"
-   },
-   {
-    "titre": "Reviews & Analysis",
-    "source": "Nature",
-    "date": "2026-12-08",
-    "url": "https://www.nature.com/npjdigitalmed/reviews-and-analysis?year=2026"
-   }
-  ],
+  "DIGITAL MED": [],
   "E consulting RH": [
    {
     "titre": "E-consulting RH",
@@ -217,63 +204,25 @@
     "url": "https://agence-api.ouest-france.fr/annuaire/societe/e-consulting-rh-3ca6cb18-e76b-43b1-9742-00af3f97dec1"
    },
    {
-    "titre": "Big data : une assistance pour les RH et une éthique à respecter",
-    "source": "ITespresso.fr",
-    "date": "2016-10-07",
-    "url": "https://www.itespresso.fr/big-data-assistance-rh-ethique-respecter-139993.html"
+    "titre": "consulting RH ouvre une agence à Nantes",
+    "source": "agence-api.ouest-france",
+    "date": "2008-04-17",
+    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/consulting-rh-ouvre-une-agence-a-nantes-8ee20f07-89d9-42bc-8627-9756fc7531ff"
    },
    {
-    "titre": "E-consulting RH recherche responsable des ressources humaines H/F – CDI",
-    "source": "nicepremium",
-    "date": "2009-09-10",
-    "url": "https://www.nicepremium.fr/breves/e-consulting-rh-recherche-responsable-des-ressources-humaines-h-f-cdi134/"
-   },
-   {
-    "titre": "Trois acteurs du recrutement fondent l’association GP2S",
-    "source": "rhmatin",
-    "date": "2008-07-02",
-    "url": "https://www.rhmatin.com/recrutement-talents/interim/trois-acteurs-du-recrutement-fondent-l-association-gp2s.html"
-   },
-   {
-    "titre": "Création du Groupement des Professionnels de la Présélection et du Sourcing",
-    "source": "journaldunet.com",
-    "date": "2008-06-20",
-    "url": "https://www.journaldunet.com/management/ressources-humaines/1000950-creation-du-groupement-des-professionnels-de-la-preselection-et-du-sourcing/"
-   }
-  ],
-  "Eurobio Scientific": [
-   {
-    "titre": "Ariane 6, Eurobio, Christian Dior : l’agenda économique de la semaine du 21 décembre",
-    "source": "refrance",
-    "date": "2026-12-20",
-    "url": "https://refrance.fr/agenda-economique-semaine-21-decembre-2026/"
-   },
-   {
-    "titre": "L'OPR sur les actions Eurobio-Scientific démarre ce lundi",
-    "source": "Zonebourse",
-    "date": "2026-12-07",
-    "url": "https://www.zonebourse.com/actualite-bourse/l-opr-sur-les-actions-eurobio-scientific-demarre-ce-lundi-ce7851d3d88cf527"
-   },
-   {
-    "titre": "Eurobio Scientific : l’offre de retrait à 26,55 euros par action s’ouvre lundi, jusqu’au 18 décembre",
-    "source": "refrance",
-    "date": "2026-12-06",
-    "url": "https://refrance.fr/eurobio-scientific-loffre-de-retrait-a-2655-euros-par-action-souvre-lundi-jusquau-18-decembre/"
-   },
-   {
-    "titre": "Eurobio Scientific : l'offre publique de retrait à 26,55 € ouverte du 7 au 18 décembre",
-    "source": "Idéal Investisseur",
-    "date": "2026-12-04",
-    "url": "https://www.ideal-investisseur.fr/actions-b/eurobio-scientific-loffre-publique-de-retrait-a-2655-ouverte-du-7-au-18-decembre/31078.html"
-   },
-   {
-    "titre": "Eurobio Scientific : EB Development obtient une très large majorité du capital avec 88,9% détenus à l’issue de l’Offre Réouverte pour poursuivre son développement ...",
-    "source": "Zonebourse",
-    "date": "2024-12-19",
-    "url": "https://www.zonebourse.com/cours/action/EUROBIO-SCIENTIFIC-37705718/actualite/Eurobio-Scientific-EB-Development-obtient-une-tres-large-majorite-du-capital-avec-88-9-detenus-48624846/"
+    "titre": "Entretien avec Eric Lecamus, Fondateur, E-consulting RH",
+    "source": "cadremploi",
+    "date": "2007-04-09",
+    "url": "https://www.cadremploi.fr/editorial/actualites/actu-emploi/detail/article/entretien-avec-eric-lecamus.html"
    }
   ],
   "FHF": [
+   {
+    "titre": "PLFSS 2027 : la FHF juge les moyens hospitaliers encore insuffisants",
+    "source": "Journal International de Médecine",
+    "date": "2026-12-20",
+    "url": "https://www.jim.fr/viewarticle/plfss-2027-fhf-juge-moyens-hospitaliers-encore-insuffisants-2026a1001di7"
+   },
    {
     "titre": "\"Pris tôt, il y a des trajectoires qui peuvent changer\" : la psychiatrie face à la détresse des jeunes",
     "source": "TF1 INFO",
@@ -287,25 +236,25 @@
     "url": "https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-une-adoption-necessaire-des-moyens-toujours-insuffisants-une-campagne-budgetaire-et"
    },
    {
-    "titre": "FHF : la FIFA ouvre la porte des élections aux membres du Comité de normalisation",
-    "source": "Le Nouvelliste",
-    "date": "2026-12-08",
-    "url": "https://lenouvelliste.com/article/274722/fhf-la-fifa-ouvre-la-porte-des-elections-aux-membres-du-comite-de-normalisation"
-   },
-   {
     "titre": "La newsletter FHF",
     "source": "fhf",
     "date": "2026-12-07",
     "url": "https://www.fhf.fr/actualites/newsletter"
    },
    {
-    "titre": "Football : La FHF lance une formation préparatoire à la licence C de la Concacaf",
-    "source": "Vant Bèf Info",
-    "date": "2026-12-07",
-    "url": "https://vantbefinfo.com/football-la-fhf-lance-une-formation-preparatoire-a-la-licence-c-de-la-concacaf/"
+    "titre": "La FHF veut un fonds vert hospitalier d’1 milliard d’euros",
+    "source": "univadis",
+    "date": "2026-09-13",
+    "url": "https://www.univadis.fr/viewarticle/fhf-veut-fonds-vert-hospitalier-d1-milliard-deuros-2026a1000xkf"
    }
   ],
   "FONDATION MERIEUX": [
+   {
+    "titre": "Avis de recrutement à la Fondation Mérieux – 04 décembre 2026",
+    "source": "yop.l-frii",
+    "date": "2026-12-05",
+    "url": "https://yop.l-frii.com/avis-de-recrutement-a-la-fondation-merieux-04-decembre-2026/"
+   },
    {
     "titre": "La Fondation Mérieux recrute pour ce poste : canditatez dès maintenant (19 mars 2026)",
     "source": "yop.l-frii",
@@ -313,54 +262,30 @@
     "url": "https://yop.l-frii.com/la-fondation-merieux-recrute-pour-ce-poste-canditatez-des-maintenant-19-mars-2026/"
    },
    {
-    "titre": "Dorothée Lintner nommée à la direction de la Fondation Mérieux",
-    "source": "lyondecideurs",
-    "date": "2025-10-22",
-    "url": "https://lyondecideurs.com/2025/10/les-decideurs/ils-bougent/dorothee-lintner-nommee-a-la-direction-de-la-fondation-merieux/"
+    "titre": "Congo-Kinshasa: Politique du Genre de l'INRB - La Fondation Mérieux salue une avancée vers l'excellence scientifique",
+    "source": "AllAfrica.com",
+    "date": "2026-03-15",
+    "url": "https://fr.allafrica.com/stories/202603160226.html"
    },
    {
-    "titre": "Le président de la Fondation Mérieux et son épouse en visite au centre de santé mères-enfants de Amel",
-    "source": "L'Orient-Le Jour",
-    "date": "2022-12-15",
-    "url": "https://www.lorientlejour.com/article/1321726/le-president-de-la-fondation-merieux-et-son-epouse-en-visite-au-centre-de-sante-meres-enfants-de-amel.html"
+    "titre": "Mickaël Jubran nommé DSI de la Fondation Mérieux",
+    "source": "republikgroup.com",
+    "date": "2026-01-21",
+    "url": "https://www.republikgroup.com/articles/ec5cf514-921c-f111-9a49-000d3a2f771b/mickael-jubran-nomme-dsi-de-la-fondation-merieux"
    },
    {
-    "titre": "La Fondation Mérieux unifie et digitalise ses processus grâce à un système d'information cloud",
-    "source": "CIO Online",
-    "date": "2021-01-14",
-    "url": "https://www.cio-online.com/actualites/lire-la-fondation-merieux-unifie-et-digitalise-ses-processus-grace-a-un-systeme-d-information-cloud-12815.html"
-   },
-   {
-    "titre": "La Fondation Mérieux unifie et digitalise ses processus grâce à un système d'information cloud",
-    "source": "Le Monde Informatique",
-    "date": "2021-01-14",
-    "url": "https://www.lemondeinformatique.fr/it-direction/2021-01-15-la-fondation-merieux-unifie-et-digitalise-ses-processus-grace-a-un-systeme-d-information-cloud"
+    "titre": "Les archives de l’Institut et de la Fondation Mérieux confiées aux Archives départementales et métropolitaines",
+    "source": "Tribune de Lyon",
+    "date": "2025-12-11",
+    "url": "https://tribunedelyon.fr/patrimoine/archives-institut-merieux-transfert-archives-departementales/"
    }
   ],
   "Fed Business": [
    {
-    "titre": "David Guyot (Fed Business) : « Responsable marketing digital, un profil recherché »",
+    "titre": "Marketing digital : un marché de l’emploi saturé ou en croissance ?",
     "source": "Emarketing",
-    "date": "2013-02-12",
-    "url": "https://www.e-marketing.fr/Thematique/management-1090/Breves/David-Guyot-Fed-Business-Responsable-marketing-digital-profil-recherche-184471.htm"
-   },
-   {
-    "titre": "Fed Business se positionne sur le secteur du recrutement de commerciaux",
-    "source": "Actionco",
-    "date": "2012-11-29",
-    "url": "https://www.actionco.fr/Action-Commerciale/Article/Fed-Business-se-positionne-sur-le-secteur-du-recrutement-de-commerciaux-45045-1.htm"
-   },
-   {
-    "titre": "Recrutement : création de Fed Business",
-    "source": "Emarketing",
-    "date": "2012-11-15",
-    "url": "https://www.e-marketing.fr/Thematique/management-1090/Breves/Recrutement-creation-Fed-Business-185686.htm"
-   },
-   {
-    "titre": "Fed Business, nouveau venu dans le secteur du recrutement de profils commerciaux",
-    "source": "Actionco",
-    "date": "2012-10-22",
-    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/Fed-Business-nouveau-venu-dans-secteur-recrutement-profils-commerciaux-195258.htm"
+    "date": "2023-03-15",
+    "url": "https://www.e-marketing.fr/Thematique/management-1090/salaires-profils-2247/Breves/Marketing-digital-un-marche-de-l-emploi-sature-ou-en-379844.htm"
    }
   ],
   "Forums Talents Handicap": [],
@@ -398,12 +323,6 @@
   ],
   "GLOBAL D": [
    {
-    "titre": "Signature d'un paquet global d’accords avec la Suisse: le Conseil donne son feu vert",
-    "source": "consilium.europa",
-    "date": "2026-02-24",
-    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/02/24/council-greenlights-signing-of-package-of-agreements-with-switzerland/"
-   },
-   {
     "titre": "Naxicap offre à Global D son indépendance",
     "source": "capitalfinance.lesechos",
     "date": "2024-11-13",
@@ -426,6 +345,44 @@
     "source": "dentaire365",
     "date": "2014-11-24",
     "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
+   },
+   {
+    "titre": "Le lyonnais Global D innove dans les implants dentaires",
+    "source": "Les Echos Patrimoine",
+    "date": "2013-11-05",
+    "url": "https://www.lesechos.fr/2013/11/le-lyonnais-global-d-innove-dans-les-implants-dentaires-331040"
+   }
+  ],
+  "Groupe Lactalis": [
+   {
+    "titre": "Lait : Lactalis lance une gamme de produits équitables, avec Agri Ethique",
+    "source": "agra",
+    "date": "2026-12-21",
+    "url": "https://www.agra.fr/lives/lait-lactalis-lance-une-gamme-de-produits-equitables-avec-agri-ethique"
+   },
+   {
+    "titre": "Vesoul « Au litre, ça fait 1,43 centime » : la hausse du prix du lait annoncée par Lactalis jugée insuffisante",
+    "source": "L'Est Républicain",
+    "date": "2026-12-16",
+    "url": "https://www.estrepublicain.fr/economie/2026/12/16/au-litre-ca-fait-1-43-centime-la-hausse-du-prix-du-lait-annoncee-par-lactalis-jugee-insuffisante"
+   },
+   {
+    "titre": "Riom-ès-Montagnes : grève chez Lactalis après le licenciement de deux salariés expérimentés",
+    "source": "La Montagne",
+    "date": "2026-12-14",
+    "url": "https://www.lamontagne.fr/riom-es-montagnes-15400/economie/riom-es-montagnes-greve-chez-lactalis-apres-le-licenciement-de-deux-salaries-experimentes_15109316/"
+   },
+   {
+    "titre": "Pouvoir d'achat : sous la pression d'un géant du lait, ces produits vont augmenter dans vos supermarchés en 2027",
+    "source": "Planet",
+    "date": "2026-12-07",
+    "url": "https://www.planet.fr/pouvoir-dachat-sous-la-pression-dun-geant-du-lait-ces-produits-vont-augmenter-dans-vos-supermarches-en-2027.3000729.817030.html"
+   },
+   {
+    "titre": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
+    "source": "France Info",
+    "date": "2026-12-04",
+    "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html"
    }
   ],
   "HACARE": [],
@@ -435,12 +392,6 @@
     "source": "ansm.sante",
     "date": "2024-04-08",
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
-   },
-   {
-    "titre": "Horiba ABX SAS",
-    "source": "Nature",
-    "date": "2024-03-31",
-    "url": "https://www.nature.com/nature-index/institution-outputs/France/Horiba%20ABX%20SAS/5614a88c140ba05b7f8b456c"
    },
    {
     "titre": "Horiba ABX Pentra 60C+ User manual",
@@ -459,6 +410,12 @@
     "source": "BioSpace",
     "date": "2008-10-30",
     "url": "https://www.biospace.com/b-horiba-abx-b-introduces-laboratory-automation-systems"
+   },
+   {
+    "titre": "Horiba ABX mise sur les réactifs",
+    "source": "L'Usine Nouvelle",
+    "date": "2007-07-03",
+    "url": "https://www.usinenouvelle.com/article/horiba-abx-mise-sur-les-reactifs.N19270"
    }
   ],
   "IN SITU TRAINING": [],
@@ -517,16 +474,10 @@
     "url": "https://www.usatoday.com/press-release/story/61786/lhh-recruitment-solutions-earns-highest-rating-on-business-insiders-americas-top-recruiting-firms-2027-list/"
    },
    {
-    "titre": "Ingénieur santé sécurité H/F",
-    "source": "L'Usine Nouvelle",
-    "date": "2026-11-10",
-    "url": "https://www.usinenouvelle.com/ils-recrutent-des-talents/offre-emploi/offre-emploi-ingenieur-sante-securite-h-f-o-4349590"
-   },
-   {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
-    "source": "Yahoo Finance",
+    "source": "newswire",
     "date": "2026-08-06",
-    "url": "https://finance.yahoo.com/small-business/articles/lhh-recruitment-solutions-named-leader-170700427.html"
+    "url": "https://www.newswire.com/view/content/lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-u-s"
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest’s U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
@@ -535,13 +486,82 @@
     "url": "https://www.usatoday.com/press-release/story/39419/lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-u-s-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026/"
    },
    {
-    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
-    "source": "financialcontent",
-    "date": "2026-08-06",
-    "url": "https://www.financialcontent.com/article/accwirecq-2026-8-6-lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026"
+    "titre": "LHH Recruitment Solutions",
+    "source": "agence-api.ouest-france",
+    "date": "2026-07-01",
+    "url": "https://agence-api.ouest-france.fr/annuaire/societe/lhh-recruitment-solutions-247b41d0-b7de-4e3f-b3e8-587e7af549db"
+   },
+   {
+    "titre": "LHH RECRUITMENT SOLUTIONS NAMED BY FORBES AS ONE OF AMERICA'S DREAM EMPLOYERS 2025",
+    "source": "Yahoo Finance",
+    "date": "2024-12-02",
+    "url": "https://finance.yahoo.com/news/lhh-recruitment-solutions-named-forbes-154500442.html"
    }
   ],
-  "Laboratoire Aguettant": [],
+  "Laboratoire Aguettant": [
+   {
+    "titre": "Wind: E at 2.06 M/S",
+    "source": "Le Monde du Droit",
+    "date": "2026-09-27",
+    "url": "https://www.lemondedudroit.fr/deals/11660-mercure-avocats-a-conseille-le-laboratoire-aguettant.html"
+   },
+   {
+    "titre": "Aucun numéro d'alerte n'a été attribué",
+    "source": "ansm.sante",
+    "date": "2026-01-21",
+    "url": "https://ansm.sante.fr/informations-de-securite/ketoprofene-aguettant-100-mg-solution-pour-perfusion-laboratoire-aguettant"
+   },
+   {
+    "titre": "Souveraineté sanitaire: Euroapi participe à la relocalisation engagée par Emmanuel Macron",
+    "source": "Le Figaro",
+    "date": "2023-06-13",
+    "url": "https://bourse.lefigaro.fr/actu-conseils/souverainete-sanitaire-euroapi-participe-a-la-relocalisation-engagee-par-emmanuel-macron-20230613"
+   },
+   {
+    "titre": "Le Laboratoire Aguettant procède, en accord avec l’ANSM, au rappel du lot mentionné ci-dessous de la spécialité :",
+    "source": "ansm.sante",
+    "date": "2022-07-31",
+    "url": "https://ansm.sante.fr/informations-de-securite/chlorure-de-sodium-proamp-0-0585-mg-ml-5-85-solution-a-diluer-pour-perfusion-laboratoire-aguettant"
+   },
+   {
+    "titre": "Ardèche Champagne : le laboratoire Aguettant mobilisé dans le cadre du plan de relance",
+    "source": "Le Dauphiné Libéré",
+    "date": "2020-12-09",
+    "url": "https://www.ledauphine.com/economie/2020/12/10/champagne-le-laboratoire-aguettant-mobilise-dans-le-cadre-du-plan-de-relance"
+   }
+  ],
+  "Laboratoires Thea": [
+   {
+    "titre": "Les Laboratoires Théa musclent leur gestion des achats",
+    "source": "Décisions Achats",
+    "date": "2025-01-07",
+    "url": "https://www.decision-achats.fr/Thematique/strategie-achats-1236/performance-2266/Breves/laboratoires-thea-gestion-achats-466338.htm"
+   },
+   {
+    "titre": "Ophtalmologie: une filiale des laboratoires Théa voit le jour en Tunisie",
+    "source": "realites",
+    "date": "2024-05-17",
+    "url": "https://realites.com.tn/fr/ophtalmologie-une-filiale-des-laboratoires-thea-voit-le-jour-en-tunisie/"
+   },
+   {
+    "titre": "Le français « Laboratoires Théa » s’implante en Tunisie",
+    "source": "L'Économiste Maghrébin",
+    "date": "2024-05-10",
+    "url": "https://www.leconomistemaghrebin.com/2024/05/10/le-francais-laboratoires-thea-simplante-en-tunisie/"
+   },
+   {
+    "titre": "Dentons conseille les laboratoires Théa dans le cadre de l’acquisition des actifs ophtalmologiques Sepofarsen et Ultevursen auprès de la biotech ProQR Therapeutics",
+    "source": "Le Monde du Droit",
+    "date": "2024-01-08",
+    "url": "https://www.lemondedudroit.fr/deals/90713-dentons-conseille-laboratoires-thea-acquisition-actifs-ophtalmologiques-sepofarsen-ultevursen-aupres-biotech-proqr-therapeutics.html"
+   },
+   {
+    "titre": "Les Laboratoires Théa S.A.S. ont acquis les actifs ophtalmologiques Sepofarsen et Ultevursen de ProQR Therapeutics N.V. (NasdaqCM:PRQR).",
+    "source": "Zonebourse",
+    "date": "2023-12-06",
+    "url": "https://www.zonebourse.com/cours/action/PROQR-THERAPEUTICS-N-V-17916812/actualite/Les-Laboratoires-Thea-S-A-S-ont-acquis-les-actifs-ophtalmologiques-Sepofarsen-et-Ultevursen-de-Pro-45533810/"
+   }
+  ],
   "Le Mercato de l'Emploi": [],
   "MANPOWER": [
    {
@@ -555,15 +575,15 @@
     "source": "Houston Chronicle",
     "date": "2011-07-18",
     "url": "https://smallbusiness.chron.com/manpower-planning-development-process-14690.html"
+   },
+   {
+    "titre": "What Is Manpower Utilization?",
+    "source": "Houston Chronicle",
+    "date": "2011-07-14",
+    "url": "https://smallbusiness.chron.com/manpower-utilization-13122.html"
    }
   ],
   "MAYOLY": [
-   {
-    "titre": "CODEINE-ERYSIMUM MAYOLY SPINDLER SANS SUCRE, sirop",
-    "source": "vidal",
-    "date": "2026-11-18",
-    "url": "https://www.vidal.fr/medicaments/codeine-erysimum-mayoly-spindler-sirop-sans-sucre-6456.html"
-   },
    {
     "titre": "Suppositoire A La Glycerine Mayoly Spindler : posologie, effets secondaires, équivalents",
     "source": "sante.journaldesfemmes",
@@ -575,6 +595,12 @@
     "source": "Le Monde.fr",
     "date": "2026-06-23",
     "url": "https://www.lemonde.fr/economie/article/2026/06/23/le-laboratoire-mayoly-relocalise-en-france-la-production-de-colchicine-un-medicament-essentiel-contre-la-goutte_6708616_3234.html"
+   },
+   {
+    "titre": "Mayoly : « Le contrat-cadre est aussi un avantage pour les cabinets »",
+    "source": "republikgroup.com",
+    "date": "2026-06-14",
+    "url": "https://www.republikgroup.com/articles/098f4851-2a81-f111-b337-000d3a3a1397/mayoly--le-contrat-cadre-est-aussi-un-avantage-pour-les-cabinets-"
    },
    {
     "titre": "Mayoly mise sur la France",
@@ -598,13 +624,62 @@
     "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
    },
    {
-    "titre": "Fabrice lacombe",
-    "source": "Le Figaro",
-    "date": "2022-06-22",
-    "url": "https://www.lefigaro.fr/tag/fabrice-lacombe"
+    "titre": "Michael Page plc maintient ses prévisions de bénéfices pour l’exercice 2026",
+    "source": "Zonebourse",
+    "date": "2026-10-13",
+    "url": "https://www.zonebourse.com/actualite-bourse/michael-page-plc-maintient-ses-previsions-de-benefices-pour-la-exercice-2026-ce785ddddc8ef12d"
+   },
+   {
+    "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
+    "source": "ufc-fr",
+    "date": "2026-09-05",
+    "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
+   },
+   {
+    "titre": "PARIS : Frédéric BENAY : « Nous avons fait le choix de la simplicité et de la cohérence »",
+    "source": "presseagence",
+    "date": "2026-08-14",
+    "url": "https://presseagence.fr/paris-frederic-benay-nous-avons-fait-le-choix-de-la-simplicite-et-de-la-coherence/"
+   },
+   {
+    "titre": "PageGroup devient Michael Page et regroupe toutes ses expertises sous une marque unique",
+    "source": "business-times",
+    "date": "2026-08-11",
+    "url": "https://business-times.fr/pagegroup-devient-michael-page-et-regroupe-toutes-ses-expertises-sous-une-marque-unique/"
    }
   ],
-  "NOVO NORDISK PRODUCTION SAS": [],
+  "NOVO NORDISK PRODUCTION SAS": [
+   {
+    "titre": "Féminisation des métiers de l’industrie : Novo Nordisk Production montre l’exemple !",
+    "source": "Letudiant.fr",
+    "date": "2026-06-09",
+    "url": "https://www.letudiant.fr/orientation/feminisation-des-metiers-de-l-industrie-novo-nordisk-production-montre-l-exemple.html"
+   },
+   {
+    "titre": "NOVO NORDISK PRODUCTION SAS",
+    "source": "petitesaffiches",
+    "date": "2023-07-05",
+    "url": "https://www.petitesaffiches.fr/vie-des-societes/annonces-legales/novo-nordisk-production-sas-1017832206.html"
+   },
+   {
+    "titre": "Novo Nordisk Production SAS",
+    "source": "emploi-environnement",
+    "date": "2021-03-11",
+    "url": "https://www.emploi-environnement.com/recrutement/novo-nordisk-production-sas/9369/"
+   },
+   {
+    "titre": "Novo Nordisk Production",
+    "source": "emploi-environnement",
+    "date": "2021-03-07",
+    "url": "https://www.emploi-environnement.com/recrutement/novo-nordisk-production/16246/"
+   },
+   {
+    "titre": "Chartres : Deux remises de chèques de la part de Novo Nordisk Production",
+    "source": "l'Echo Républicain",
+    "date": "2016-12-10",
+    "url": "https://www.lechorepublicain.fr/chartres-28000/actualites/chartres-deux-remises-de-cheques-de-la-part-de-novo-nordisk-production_12204466/"
+   }
+  ],
   "RH PARTNERS": [
    {
     "titre": "RH Partners Bretagne",
@@ -639,10 +714,10 @@
   ],
   "Randstad professional": [
    {
-    "titre": "FORMATION INSPECTEUR QUALITE QLS 2027 (H/F)",
+    "titre": "COORDINATEUR TECHNIQUE A320 (H/F)",
     "source": "Aérocontact",
-    "date": "2026-12-06",
-    "url": "https://www.aerocontact.com/emploi-aeronautique/formation-inspecteur-qualite-qls-2027-hf~1218500.html"
+    "date": "2026-12-07",
+    "url": "https://www.aerocontact.com/emploi-aeronautique/coordinateur-technique-a320-fh~1218815.html"
    },
    {
     "titre": "Expectra devient Randstad Professional : une nouvelle étape dans le recrutement spécialisé",
@@ -663,8 +738,33 @@
     "url": "https://www.xing.com/profile/Alexander_Grosskopf9"
    }
   ],
-  "Red Hot Talents": [],
+  "Red Hot Talents": [
+   {
+    "titre": "Nigeria: BornTroWay, Searching for Red Hot Talents",
+    "source": "AllAfrica.com",
+    "date": "2011-04-01",
+    "url": "https://allafrica.com/stories/201104010404.html"
+   }
+  ],
   "SANTE PUBLIQUE FRANCE": [
+   {
+    "titre": "Réforme des agences : Santé publique France plaide pour un recentrage pragmatique de ses missions",
+    "source": "Acteurs publics",
+    "date": "2026-12-22",
+    "url": "https://acteurspublics.fr/articles/reforme-des-agences-sante-publique-france-plaide-pour-un-recentrage-pragmatique-de-ses-missions/"
+   },
+   {
+    "titre": "Épidémie de grippe en France : est-il toujours temps de se faire vacciner ?",
+    "source": "ici",
+    "date": "2026-12-21",
+    "url": "https://www.ici.fr/nouvelle-aquitaine/landes-40/mont-de-marsan/epidemie-de-grippe-en-france-est-il-toujours-temps-de-se-faire-vacciner-7029586"
+   },
+   {
+    "titre": "Grippe : tout l'Hexagone est en épidémie, le pic est attendu cette semaine de Noël",
+    "source": "Linternaute.com",
+    "date": "2026-12-21",
+    "url": "https://www.linternaute.com/sante/guide-de-la-sante/1353255-grippe-epidemie-pic-noel/"
+   },
    {
     "titre": "Grippe et Covid gagnent du terrain à quelques jours de Noël : ces précautions pourraient sauver votre réveillon",
     "source": "PasseportSanté via MSN",
@@ -672,28 +772,10 @@
     "url": "https://www.msn.com/fr-fr/actualite/other/grippe-et-covid-gagnent-du-terrain-%C3%A0-quelques-jours-de-no%C3%ABl-ces-pr%C3%A9cautions-pourraient-sauver-votre-r%C3%A9veillon/ar-AA2k2u8I"
    },
    {
-    "titre": "Grippe : toute la France en rouge, ce qui inquiète vraiment les hôpitaux pour les prochaines semaines",
-    "source": "Doctissimo",
-    "date": "2026-12-20",
-    "url": "https://www.doctissimo.fr/sante/news-sante/grippe-toute-la-france-en-rouge-ce-qui-inquiete-vraiment-les-hopitaux-pour-les-prochaines-semaines-840353.htm"
-   },
-   {
-    "titre": "\"Il n'est pas trop tard pour se faire vacciner\": les virus de l'hiver continuent de circuler en Nouvelle-Aquitaine",
-    "source": "ici",
-    "date": "2026-12-19",
-    "url": "https://www.ici.fr/nouvelle-aquitaine/il-n-est-pas-trop-tard-pour-se-faire-vacciner-les-virus-de-l-hiver-continuent-de-circuler-en-nouvelle-aquitaine-9935536"
-   },
-   {
     "titre": "Comment limiter les risques d'intoxication à Noël ? Voici les cinq précautions à prendre en cuisine",
     "source": "TF1 INFO",
     "date": "2026-12-19",
     "url": "https://www.tf1info.fr/sante/comment-limiter-les-risques-d-intoxication-a-noel-voici-les-cinq-precautions-a-prendre-en-cuisine-2483607.html"
-   },
-   {
-    "titre": "Visualisez la recrudescence de la grippe et du Covid-19 dans l’Hexagone, à quelques jours de Noël",
-    "source": "France Info",
-    "date": "2026-12-18",
-    "url": "https://www.franceinfo.fr/sante/maladie/grippe/visualisez-la-recrudescence-de-la-grippe-et-du-covid-19-dans-l-hexagone-a-quelques-jours-de-noel_8334771.html"
    }
   ],
   "Talents Commerciaux": [
@@ -718,16 +800,16 @@
   ],
   "UCANSS": [
    {
+    "titre": "« Nous savions que ça allait être un gros chantier » : les tensions persistent après l'attribution à Alan du mégacontrat de la Sécu",
+    "source": "Les Echos",
+    "date": "2026-12-18",
+    "url": "https://www.lesechos.fr/finance-marches/banque-assurances/nous-savions-que-ca-allait-etre-un-gros-chantier-les-tensions-persistent-apres-lattribution-a-alan-du-megacontrat-de-la-secu-2268768"
+   },
+   {
     "titre": "Sécurité sociale : les agents retraités auront du temps pour le transfert de leur couverture santé, Alan et Allianz France ont finalement trouvé un accord avec les ...",
     "source": "L'Argus de l'assurance",
     "date": "2026-12-17",
     "url": "https://www.argusdelassurance.com/assurance-de-personnes/sante/complementaire-sante/securite-sociale-les-agents-retraites-auront-du-temps-pour-le-transfert-de-leur-couverture-sante-alan-et-allianz-france-ont-finalement-trouve-un-accord-avec-les-assureurs-actuels.AHQ57GMZIBF3VF5G7XMNLUTRYM.html"
-   },
-   {
-    "titre": "Complémentaire santé des agents de la Sécurité Sociale: une mise en oeuvre de changement d'opérateur plutôt chaotique",
-    "source": "Miroir Social",
-    "date": "2026-12-15",
-    "url": "https://www.miroirsocial.com/participatif/complementaire-sante-des-agents-de-la-securite-sociale-une-mise-en-oeuvre-de"
    },
    {
     "titre": "Contrat santé de la Sécu : la justice tranche en faveur d'Alan et Allianz",
@@ -742,10 +824,10 @@
     "url": "https://www.lefigaro.fr/flash-eco/alan-decroche-la-complementaire-sante-des-agents-de-la-secu-au-terme-d-une-procedure-contestee-20261028"
    },
    {
-    "titre": "Alan et Allianz remportent un contrat à 3 milliards d’euros auprès de l’Ucanss",
-    "source": "mind",
-    "date": "2026-10-28",
-    "url": "https://www.mind.eu.com/fintech/article/alan-et-allianz-remportent-un-contrat-a-3-milliards-deuros-aupres-de-lucanss/"
+    "titre": "La Gendarmerie et les 300 organismes de Sécurité Sociale représentés par l’UCANSS s’engagent pour favoriser l’accès à l’emploi des conjoints de gendarme.",
+    "source": "gendarmerie.interieur.gouv.fr",
+    "date": "2025-06-17",
+    "url": "https://www.gendarmerie.interieur.gouv.fr/reconversion/actualites/la-gendarmerie-et-les-300-organismes-de-securite-sociale-representes-par-l-ucanss-s-engagent-pour-favoriser-l-acces-a-l-emploi-des-conjoints-de-gen"
    }
   ],
   "Yalink": [

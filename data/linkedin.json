@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "Alertes e-mail LinkedIn, recopiées par Google Apps Script dans un Google Sheets publié en CSV",
  "lues": 159,
  "offres": [
@@ -659,72 +659,6 @@
    ]
   },
   {
-   "id": "li-4491627773",
-   "intitule": "",
-   "entreprise": "Novartis",
-   "lieu": "Paris",
-   "pays": "France",
-   "france": true,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4491627773",
-   "alerte": "CHEF DE PROJET OMNICANAL - STG chez Novartis",
-   "vie": false,
-   "fonctions": [
-    "marketing",
-    "gestion de projet"
-   ]
-  },
-  {
-   "id": "li-4465694026",
-   "intitule": "Chef de projet Expérience Professionnels de Santé (H/F/X) - France (Paris)",
-   "entreprise": "Sunday Natural",
-   "lieu": "Paris, Île-de-France, France",
-   "pays": "France",
-   "france": true,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4465694026",
-   "alerte": "Chef De Projet Marketing Santé (France)",
-   "vie": false,
-   "fonctions": [
-    "gestion de projet"
-   ]
-  },
-  {
-   "id": "li-4489580112",
-   "intitule": "Assistant.e chef de projet Marketing",
-   "entreprise": "Antipodes Médical",
-   "lieu": "Paris, Île-de-France, France",
-   "pays": "France",
-   "france": true,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4489580112",
-   "alerte": "Chef De Projet Marketing Santé (France)",
-   "vie": false,
-   "fonctions": [
-    "marketing",
-    "gestion de projet"
-   ]
-  },
-  {
-   "id": "li-4341774333",
-   "intitule": "",
-   "entreprise": "Sogeti",
-   "lieu": "Nantes",
-   "pays": "France",
-   "france": true,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4341774333",
-   "alerte": "Chef.fe de produit junior (H/F) chez Vente-unique.com",
-   "vie": false,
-   "fonctions": [
-    "commercial"
-   ]
-  },
-  {
    "id": "li-4470488899",
    "intitule": "",
    "entreprise": "Arthrex",
@@ -1093,102 +1027,6 @@
    "recue_le": "2026-11-22",
    "url": "https://www.linkedin.com/jobs/view/4493200831",
    "alerte": "Associate Product Manager - Dermatology chez FFF Enterprises",
-   "vie": false,
-   "fonctions": [
-    "marketing"
-   ]
-  },
-  {
-   "id": "li-4492428447",
-   "intitule": "Associate Product Manager",
-   "entreprise": "Johnson & Johnson Innovative Medicine",
-   "lieu": "Maidenhead",
-   "pays": "étranger",
-   "france": false,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4492428447",
-   "alerte": "Associate Product Manager chez Johnson & Johnson Innovative Medicine",
-   "vie": false,
-   "fonctions": [
-    "marketing"
-   ]
-  },
-  {
-   "id": "li-4492733490",
-   "intitule": "",
-   "entreprise": "Walgreens",
-   "lieu": "Deerfield, IL",
-   "pays": "États-Unis",
-   "france": false,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4492733490",
-   "alerte": "Associate Product Manager chez Globus Medical",
-   "vie": false,
-   "fonctions": [
-    "marketing"
-   ]
-  },
-  {
-   "id": "li-4492729654",
-   "intitule": "",
-   "entreprise": "Walgreens",
-   "lieu": "Deerfield, IL",
-   "pays": "États-Unis",
-   "france": false,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4492729654",
-   "alerte": "Associate Product Manager chez Globus Medical",
-   "vie": false,
-   "fonctions": [
-    "marketing"
-   ]
-  },
-  {
-   "id": "li-4492791062",
-   "intitule": "",
-   "entreprise": "Organon",
-   "lieu": "Shanghai",
-   "pays": "étranger",
-   "france": false,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4492791062",
-   "alerte": "Organon recrute au poste de Product Manager",
-   "vie": false,
-   "fonctions": [
-    "marketing"
-   ]
-  },
-  {
-   "id": "li-4489561501",
-   "intitule": "",
-   "entreprise": "Công ty Cổ phần Dược phẩm Thiên Thảo",
-   "lieu": "Hanoï, Hanoï, Viêt Nam",
-   "pays": "Viêt Nam",
-   "france": false,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4489561501",
-   "alerte": "Product Manager Healthcare (Viêt Nam)",
-   "vie": false,
-   "fonctions": [
-    "marketing"
-   ]
-  },
-  {
-   "id": "li-4477983611",
-   "intitule": "",
-   "entreprise": "CÔNG TY TNHH THIẾT BỊ Y TẾ PHƯƠNG ĐÔNG",
-   "lieu": "District de Bình Thủy, Can Tho, Viêt Nam",
-   "pays": "Viêt Nam",
-   "france": false,
-   "salaire": "",
-   "recue_le": "2026-11-21",
-   "url": "https://www.linkedin.com/jobs/view/4477983611",
-   "alerte": "Product Manager Healthcare (Viêt Nam)",
    "vie": false,
    "fonctions": [
     "marketing"

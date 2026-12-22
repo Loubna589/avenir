@@ -1,23 +1,23 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 74,
-   "lues": 74,
+   "annoncees": 77,
+   "lues": 77,
    "sante": 11
   },
   {
    "recherche": "pharma",
-   "annoncees": 9,
-   "lues": 9,
-   "sante": 6
+   "annoncees": 8,
+   "lues": 8,
+   "sante": 5
   },
   {
    "recherche": "santé",
-   "annoncees": 30,
-   "lues": 30,
+   "annoncees": 32,
+   "lues": 32,
    "sante": 11
   },
   {
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 126,
- "nb_sante": 27,
+ "nb_offres": 130,
+ "nb_sante": 26,
  "nb_sante_marketing": 7,
- "nb_fonctions": 45,
+ "nb_fonctions": 47,
  "offres": [
   {
    "id": "247270",
@@ -692,6 +692,27 @@
    "marketing": true
   },
   {
+   "id": "249961",
+   "entreprise": "KOHA SOLUTIONS",
+   "intitule": "ACCOUNT MANAGER (H/F)",
+   "lieu": "BELGIQUE - BRUXELLES",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249961",
+   "extrait": "Description de la société : Depuis 13 ans, le groupe LIVERENTAL (liverental.com) propose aux entreprises un accompagnement digital et informatique complet pour l'organisation d’événements professionnels (salons, événements d’entreprise, conférences, formations, activation marketing, etc.) Sous ses m",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-22",
+   "expire": "2027-01-21",
+   "debut": "2027-04-01",
+   "marketing": true
+  },
+  {
    "id": "247013",
    "entreprise": "KYKA GROUP",
    "intitule": "Growth Manager (H/F)",
@@ -947,6 +968,27 @@
    "publiee": "2026-10-28",
    "expire": "2026-11-27",
    "debut": "2027-02-01",
+   "marketing": true
+  },
+  {
+   "id": "246470",
+   "entreprise": "SQUARE",
+   "intitule": "Business Manager (H/F)",
+   "lieu": "LUXEMBOURG - LUXEMBOURG",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/246470",
+   "extrait": "Square Management Luxembourg is part of Square Management Group of over 900 consultants. Our strategy and organization consulting firm has experienced one of the strongest growth rates in its market over the past 15 years. It operates in 10 practices that concentrate the expertise of...",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-21",
+   "expire": "2027-01-20",
+   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -1268,22 +1310,6 @@
    "marketing": false
   },
   {
-   "id": "247145",
-   "entreprise": "UCB PHARMA",
-   "intitule": "Bioprocess Engineer Junior (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247145",
-   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
-   ],
-   "marketing": false
-  },
-  {
    "id": "249069",
    "entreprise": "UCB PHARMA",
    "intitule": "Raw Materials Associate Scientist (H/F)",
@@ -1590,6 +1616,22 @@
    "marketing": false
   },
   {
+   "id": "248508",
+   "entreprise": "CEGEDIM.CLOUD",
+   "intitule": "ADMINISTRATEUR réseaux (H/F)",
+   "lieu": "ESPAGNE - BARCELONE",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248508",
+   "extrait": "Fondée en 1969, Cegedim est une entreprise innovante de technologies et de services spécialisée dans la gestion des flux numériques de l’écosystème santé et BtoB, ainsi que dans la conception de logiciels métier destinés aux professionnels de santé et de l’assurance. Cegedim compte plus de...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "249234",
    "entreprise": "COLLABORATION BETTERS THE WORLD",
    "intitule": "ESG Officer (H/F)",
@@ -1598,6 +1640,22 @@
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249234",
    "extrait": "Bienvenue chez CBTW, notre global tech compagny, où nous exploitons le pouvoir de la collaboration pour créer et fournir des solutions technologiques et business innovantes. Chez CBTW, nous nous engageons à fournir des solutions technologiques à forte valeur ajoutée, avec des modes d’engagement agil",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249962",
+   "entreprise": "COMPAGNIE DE SAINT-GOBAIN",
+   "intitule": "Ingénieur Développement Produits & Procédés (H/F)",
+   "lieu": "PAYS-BAS - ETTEN LEUR",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249962",
+   "extrait": "📢 Rejoignez notre équipe Développement Produits & Procédés ! Vous souhaitez contribuer au développement de produits innovants tout en évoluant au cœur d'un environnement industriel ? Rejoignez Saint-Gobain ISOVER à Etten-Leur, aux Pays-Bas, et participez au développement et à l'amélioration de nos s",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -1799,6 +1857,22 @@
    "marketing": false
   },
   {
+   "id": "245471",
+   "entreprise": "I-CARE",
+   "intitule": "Ingénieur de Projet de Fiabilité (Reliability Engineer) (H/F)",
+   "lieu": "BELGIQUE - MONS",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/245471",
+   "extrait": "I-care, société belge implantée dans le monde entier, pionnière dans le secteur de la maintenance industrielle 4.0, est à la recherche d’un ingénieur en fiabilité pour renforcer ses équipes dans le cadre de sa croissance permanente. Nos forces sont le dynamisme et la formation continue...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
    "id": "248355",
    "entreprise": "INEO SCLE FERROVIAIRE",
    "intitule": "VIE Chargé(e) HSE (H/F)",
@@ -1827,6 +1901,22 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "249959",
+   "entreprise": "IVECO FRANCE",
+   "intitule": "Product Portfolio Specialist (H/F)",
+   "lieu": "ITALIE - TURIN",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249959",
+   "extrait": "We are looking for a curious, proactive and analytical candidate to join the After Sales Product Marketing team. The candidate will support the management and development of the Accessories portfolio, contributing to new product launches, communications to markets and the dealer network, and perform",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -1987,22 +2077,6 @@
    "fonctions": [],
    "recherches": [
     "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249425",
-   "entreprise": "PLANISWARE",
-   "intitule": "Business Systems Engineer (H/F)",
-   "lieu": "ETATS-UNIS - SAN FRANCISCO -CA-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249425",
-   "extrait": "Planisware is a global software provider for project and strategic portfolio management. For nearly 30 years, we have helped organizations improve innovation, operational excellence, and portfolio decision-making. Today, more than 1,000 companies worldwide rely on Planisware to manage projects, reso",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
    ],
    "marketing": false
   },

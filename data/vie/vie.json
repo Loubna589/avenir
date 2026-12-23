@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 77,
-   "lues": 77,
-   "sante": 11
+   "annoncees": 80,
+   "lues": 80,
+   "sante": 14
   },
   {
    "recherche": "pharma",
@@ -22,16 +22,16 @@
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 31,
-   "lues": 31,
+   "annoncees": 30,
+   "lues": 30,
    "sante": 5
   }
  ],
  "incompletes": [],
- "nb_offres": 130,
- "nb_sante": 26,
- "nb_sante_marketing": 7,
- "nb_fonctions": 47,
+ "nb_offres": 133,
+ "nb_sante": 29,
+ "nb_sante_marketing": 9,
+ "nb_fonctions": 49,
  "offres": [
   {
    "id": "247270",
@@ -180,6 +180,48 @@
    "publiee": "2026-10-29",
    "expire": "2026-11-28",
    "debut": "2027-01-01",
+   "marketing": true
+  },
+  {
+   "id": "249990",
+   "entreprise": "SANOFI WINTHROP INDUSTRIE",
+   "intitule": "Marketing & Brand Coordination Associate (H/F)",
+   "lieu": "ALLEMAGNE - BERLIN",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249990",
+   "extrait": "About the job As Marketing & Brand Coordination Associate VIE, you will actively support the Marketing Team for Rezurock® and Teizeild® - the Brand Lead and the aT1D Customer Lead - in the day-to-day marketing and customer engagement activities for both brands, from brand planning...",
+   "sante": true,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-22",
+   "expire": "2027-01-21",
+   "debut": "2027-04-01",
+   "marketing": true
+  },
+  {
+   "id": "249989",
+   "entreprise": "SANOFI WINTHROP INDUSTRIE",
+   "intitule": "Global Brand Marketing Associate — Hemophilia (H/F)",
+   "lieu": "ETATS-UNIS - CAMBRIDGE -MA-",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/249989",
+   "extrait": "About the job As Global Brand Marketing Associate — Hemophilia VIE within our Hemophilia Global Brand team based in Cambridge, MA, USA, within the Global Rare Diseases Franchise in the Specialty Care Business Unit, you’ll actively contribute to the global brand strategy for ALTUVIIIO and...",
+   "sante": true,
+   "fonctions": [
+    "marketing"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-22",
+   "expire": "2027-01-21",
+   "debut": "2027-04-01",
    "marketing": true
   },
   {
@@ -373,28 +415,6 @@
    "publiee": "2026-12-08",
    "expire": "2027-01-07",
    "debut": "2027-04-01",
-   "marketing": true
-  },
-  {
-   "id": "247634",
-   "entreprise": "CARREFOUR MANAGEMENT",
-   "intitule": "Chef.fe de Projet Stratégie Commerciale et RSE (H/F)",
-   "lieu": "BRESIL - SAO PAULO",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247634",
-   "extrait": "V.I.E Chef.fe de Projet Stratégie Commerciale et RSE (F/H) - Brésil 📍Date : Mars 2027 🌎Pays : São Paulo, Brésil ⏱️Durée : 12 mois renouvelables (24 mois au total) Participer à l’aventure d’un groupe en pleine transformation, ça te tente ? Créateur de l’hypermarché, deuxième...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing",
-    "chef de produit"
-   ],
-   "publiee": "2026-10-28",
-   "expire": "2026-11-27",
-   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -904,6 +924,28 @@
    "marketing": true
   },
   {
+   "id": "250000",
+   "entreprise": "P.B.O.",
+   "intitule": "Business Analyst Marketing & Après vente (H/F)",
+   "lieu": "BULGARIE - SOFIA",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/250000",
+   "extrait": "Rejoignez le Groupe Emil Frey dans le cadre d'une mission VIE en Bulgarie et contribuez au pilotage de la performance des activités pièces de rechange et véhicules neufs, notamment pour les marques Renault et Dacia. À la croisée des enjeux financiers, commerciaux et marketing, vous...",
+   "sante": false,
+   "fonctions": [
+    "marketing",
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-23",
+   "expire": "2027-01-22",
+   "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
    "id": "246954",
    "entreprise": "PURESSENTIEL FRANCE",
    "intitule": "Assistant Commercial & Chargé de l’Administration des Ventes (F/H) (H/F)",
@@ -1241,6 +1283,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "248805",
+   "entreprise": "SANOFI WINTHROP INDUSTRIE",
+   "intitule": "Junior Circular Economy Lead (H/F)",
+   "lieu": "ALLEMAGNE - BERLIN",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248805",
+   "extrait": "About the job As Junior Circular Economy Lead VIE within our EcoDesign team, you will support reducing Sanofi environmental footprint across our operations by integrating Circularity into our processes. We are committed to engaging sites and global functions, sharing best practices, and driving impr",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -2161,22 +2219,6 @@
    "marketing": false
   },
   {
-   "id": "247424",
-   "entreprise": "SOCIETE POUR L'INFORMATIQUE INDUSTRIELLE",
-   "intitule": "TALENT ACQUISITION PARTNER – BARCELONE (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247424",
-   "extrait": "Vous souhaitez évoluer dans un environnement international, gagner rapidement en responsabilités et avoir un réel impact sur le développement d'un groupe en forte croissance ? Rejoignez SII Group Spain à Barcelone et vivez une expérience professionnelle unique au cœur du recrutement international. 🚀",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "242657",
    "entreprise": "SQUARE",
    "intitule": "Consultant (H/F)",
@@ -2320,6 +2362,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "248260",
+   "entreprise": "TOTALENERGIES MARKETING SERVICES",
+   "intitule": "Chargé de projets RH & Développement Business H/F – Luxembourg (H/F)",
+   "lieu": "LUXEMBOURG - WICKRANGE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/248260",
+   "extrait": "Contexte et environnement Vous souhaitez démarrer votre parcours international avec une mission qui vous permette de comprendre le fonctionnement d’une entreprise dans sa globalité, à l’interface entre People, Business et Performance ? Rejoignez TotalEnergies au Luxembourg pour un VIE particulièreme",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },

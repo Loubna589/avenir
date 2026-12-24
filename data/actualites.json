@@ -1,9 +1,15 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ACL Recrutement": [],
   "ANAP": [
+   {
+    "titre": "« Il ne s’agit pas de faire des économies de bout de chandelle » : Olivier Falorni défend le projet de futur hôpital de La Rochelle face aux incertitudes financières",
+    "source": "inf-info.fr",
+    "date": "2026-12-24",
+    "url": "https://inf-info.fr/il-ne-sagit-pas-de-faire-des-economies-de-bout-de-chandelle-olivier-falorni-defend-le-projet-de-futur-hopital-de-la-rochelle-face-aux-incertitudes-financieres/"
+   },
    {
     "titre": "Un mode d'emploi est donné pour organiser un réseau opérationnel sur le don d'organes",
     "source": "HOSPIMEDIA",
@@ -21,6 +27,12 @@
     "source": "ticsante",
     "date": "2026-12-17",
     "url": "https://www.ticsante.com/story?ID=8578"
+   },
+   {
+    "titre": "Restitution du rapport de l'ANAP : un diagnostic qui appelle des actions rapides et structurelles pour l'avenir des hôpitaux de Digne-les-Bains et de Manosque",
+    "source": "paca.ars.sante",
+    "date": "2026-07-10",
+    "url": "https://www.paca.ars.sante.fr/restitution-du-rapport-de-lanap-un-diagnostic-qui-appelle-des-actions-rapides-et-structurelles-pour"
    }
   ],
   "Achil.": [
@@ -31,16 +43,16 @@
     "url": "https://www.journaldesfemmes.fr/prenoms/achil/prenom-64199"
    },
    {
+    "titre": "ACHIL KOMODO",
+    "source": "Infoconcert.com",
+    "date": "2026-04-25",
+    "url": "https://www.infoconcert.com/artiste/achil-komodo-34314/concerts"
+   },
+   {
     "titre": "Monocoque habitable | Achil 1300 Alu",
     "source": "voilesetvoiliers.ouest-france",
     "date": "2024-01-15",
     "url": "https://voilesetvoiliers.ouest-france.fr/bateau/fiche-technique/voilier-monocoque-habitable-achil-1300-alu-v66/"
-   },
-   {
-    "titre": "Accueil Economie Économie Achil peut faire la queue dans les magasins pour vous",
-    "source": "A la Une",
-    "date": "2022-09-04",
-    "url": "https://www.estrepublicain.fr/economie/2022/09/05/achil-peut-faire-la-queue-dans-les-magasins-pour-vous"
    },
    {
     "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
@@ -57,37 +69,36 @@
   ],
   "Ajinomoto": [
    {
+    "titre": "AJINOMOTO CO INC",
+    "source": "Finanznachrichten",
+    "date": "2026-12-23",
+    "url": "https://www.finanznachrichten.de/nachrichten-aktien/ajinomoto-co-inc.htm"
+   },
+   {
+    "titre": "ABF（Ajinomoto Build-up Film）基板市場分析レポート（2026年）：2032年20794百万米ドル到達予測",
+    "source": "CNET Japan",
+    "date": "2026-12-20",
+    "url": "https://japan.cnet.com/release/31234722/"
+   },
+   {
     "titre": "Ajinomoto completa portfólio de nutrição para provas de resistência com lançamento de pré-treino",
     "source": "Máquina do Esporte",
     "date": "2026-12-18",
     "url": "https://maquinadoesporte.com.br/mercado/ajinomoto-completa-portfolio-de-nutricao-para-provas-de-resistencia-com-lancamento-de-pre-treino/"
    },
    {
-    "titre": "À Nesle, le japonais Ajinomoto fait des projets innovants et engagés",
-    "source": "lagazettefrance",
-    "date": "2026-09-01",
-    "url": "https://www.lagazettefrance.fr/article/a-nesle-le-japonais-ajinomoto-fait-des-projets-innovants-et-engages"
+    "titre": "2802 - Ajinomoto Co., Inc.",
+    "source": "Investing",
+    "date": "2026-11-25",
+    "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
    },
    {
-    "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
-    "source": "agfeed.com.br",
-    "date": "2025-11-12",
-    "url": "https://agfeed.com.br/negocios/na-receita-da-ajinomoto-plano-e-repetir-melhor-ano-da-historia-nos-fertilizantes/"
-   },
-   {
-    "titre": "Cours Ajinomoto Co., Inc.",
-    "source": "Zonebourse",
-    "date": "2025-01-31",
-    "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
-   },
-   {
-    "titre": "Ajinomoto veut faire du Neubourg un pilier de sa production de gyozas",
-    "source": "actu",
-    "date": "2023-06-08",
-    "url": "https://actu.fr/normandie/le-neubourg_27428/ajinomoto-veut-faire-du-neubourg-un-pilier-de-sa-production-de-gyozas_59703131.html"
+    "titre": "Ajinomoto lança solução para aprimorar formulações à base de cacau",
+    "source": "gironews.com",
+    "date": "2026-11-23",
+    "url": "https://gironews.com/food-service/ajinomoto-lanca-solucao-para-aprimorar-formulacoes-a-base-de-cacau/"
    }
   ],
-  "CAISSE PRIMAIRE D ASSURANCE MALADIE DU H": [],
   "Coactis Santé": [
    {
     "titre": "SantéBD : l’information médicale pour tous",
@@ -122,6 +133,18 @@
   ],
   "DAYTONA": [
    {
+    "titre": "Doriane Pin va disputer les 24 heures de Daytona en LMP2 avec United Autosports",
+    "source": "L'Équipe",
+    "date": "2026-12-24",
+    "url": "https://www.lequipe.fr/Sport-auto/Actualites/Doriane-pin-va-disputer-les-24-heures-de-daytona-en-lmp2-avec-united-autosports/1753043"
+   },
+   {
+    "titre": "Pin va disputer les 24 heures de Daytona en LMP2",
+    "source": "L'Équipe via MSN",
+    "date": "2026-12-24",
+    "url": "https://www.msn.com/fr-fr/actualite/other/pin-va-disputer-les-24-heures-de-daytona-en-lmp2/ar-AA2kgRty"
+   },
+   {
     "titre": "Après Daytona, Max Verstappen envisage de disputer les 24 Heures de Spa en 2027",
     "source": "F1i Magazine",
     "date": "2026-12-22",
@@ -138,35 +161,79 @@
     "source": "AutoHebdo",
     "date": "2026-12-15",
     "url": "https://www.autohebdo.fr/actualites/endurance/leffet-verstappen-daytona-rajoute-des-billets-pour-les-24-heures.html"
-   },
-   {
-    "titre": "24 Heures de Daytona 2027. Bourdais, Estre, Pin, Martins… Quinze pilotes français figurent sur la liste des engagés",
-    "source": "Ouest-France",
-    "date": "2026-12-10",
-    "url": "https://www.ouest-france.fr/sport/auto/endurance-imsa/24-heures-de-daytona-2027-bourdais-estre-pin-martins-quinze-pilotes-francais-figurent-sur-la-liste-des-engages-9d87fe16-f46f-11f1-9da8-b471bf7a4477"
-   },
-   {
-    "titre": "VIDÉO. 24 Heures de Daytona : Max Verstappen dévoile sa Mercedes-AMG GT3 aux couleurs de Red Bull et découvre le circuit",
-    "source": "Ouest-France",
-    "date": "2026-12-10",
-    "url": "https://www.ouest-france.fr/sport/formule-1/max-verstappen/video-24-heures-de-daytona-max-verstappen-devoile-sa-mercedes-amg-gt3-aux-couleurs-de-red-bull-et-decouvre-le-circuit-2c7ab82a-e506-3018-a3ea-86bb2196a946"
    }
   ],
   "DIGITAL MED": [],
-  "E consulting RH": [],
-  "ECOUTER VOIR": [],
+  "E consulting RH": [
+   {
+    "titre": "E-consulting RH",
+    "source": "agence-api.ouest-france",
+    "date": "2026-07-01",
+    "url": "https://agence-api.ouest-france.fr/annuaire/societe/e-consulting-rh-3ca6cb18-e76b-43b1-9742-00af3f97dec1"
+   },
+   {
+    "titre": "Faut-il manager les surdoués différemment ?",
+    "source": "courriercadres.com",
+    "date": "2019-05-06",
+    "url": "https://courriercadres.com/faut-il-manager-les-surdoues-differemment/"
+   },
+   {
+    "titre": "Big data : une assistance pour les RH et une éthique à respecter",
+    "source": "ITespresso.fr",
+    "date": "2016-10-07",
+    "url": "https://www.itespresso.fr/big-data-assistance-rh-ethique-respecter-139993.html"
+   },
+   {
+    "titre": "E-consulting RH recherche responsable des ressources humaines H/F – CDI",
+    "source": "nicepremium",
+    "date": "2009-09-10",
+    "url": "https://www.nicepremium.fr/breves/e-consulting-rh-recherche-responsable-des-ressources-humaines-h-f-cdi134/"
+   },
+   {
+    "titre": "Trois acteurs du recrutement fondent l’association GP2S",
+    "source": "rhmatin",
+    "date": "2008-07-02",
+    "url": "https://www.rhmatin.com/recrutement-talents/interim/trois-acteurs-du-recrutement-fondent-l-association-gp2s.html"
+   }
+  ],
+  "ECOUTER VOIR": [
+   {
+    "titre": "Écouter Voir a le Père Noël à l’œil",
+    "source": "CB News",
+    "date": "2026-12-21",
+    "url": "https://www.cbnews.fr/marques/ecouter-voir-pere-noel-oeil"
+   },
+   {
+    "titre": "Espalion. \"Écouter Voir\" inaugure ses nouveaux espaces",
+    "source": "Centre Presse Aveyron",
+    "date": "2026-12-14",
+    "url": "https://www.centrepresseaveyron.fr/2026/12/14/ecouter-voir-inaugure-ses-nouveaux-espaces-13703249.php"
+   },
+   {
+    "titre": "ÉCOUTER VOIR RÉVEILLE NOS SENS AVEC SA NOUVELLE SAGA ORCHESTRÉE PAR HAVAS PARIS - Écouter Voir - Havas Paris - agence Publicité / communication / 360",
+    "source": "lareclame.fr",
+    "date": "2026-03-04",
+    "url": "https://lareclame.fr/havasparis/realisations/ecouter-voir-reveille-nos-sens-avec-sa-nouvelle-saga-orchestree-par-havas-paris"
+   },
+   {
+    "titre": "Le service Écouter Voir Mobile VYV³ Terres d’Oc est disponible pour tous !",
+    "source": "occitanie.mutualite",
+    "date": "2025-09-10",
+    "url": "https://occitanie.mutualite.fr/actualites/le-service-ecouter-voir-mobile-vyv%c2%b3-terres-doc-est-disponible-pour-tous/"
+   },
+   {
+    "titre": "Musique des pubs Ecouter Voir, Opticiens Mutualistes",
+    "source": "buzzwebzine",
+    "date": "2023-02-19",
+    "url": "https://www.buzzwebzine.fr/musique-pubs-ecouter-voir-opticiens-mutualistes/"
+   }
+  ],
   "FHF": [
    {
     "titre": "La FHF lance un programme pour la licence C de la Concacaf",
     "source": "Le Nouvelliste",
     "date": "2026-12-22",
     "url": "https://lenouvelliste.com/article/275172/la-fhf-lance-un-programme-pour-la-licence-c-de-la-concacaf"
-   },
-   {
-    "titre": "La ministre de la Santé veut dégeler 160 M€ de crédits pour soutenir les hôpitaux",
-    "source": "HOSPIMEDIA",
-    "date": "2026-12-22",
-    "url": "https://www.hospimedia.fr/actualite/articles/20261222-economie-la-ministre-de-la-sante-veut-degeler"
    },
    {
     "titre": "La newsletter FHF",
@@ -185,6 +252,12 @@
     "source": "TF1 INFO",
     "date": "2026-12-18",
     "url": "https://www.tf1info.fr/sante/pris-tot-il-y-a-des-trajectoires-qui-peuvent-changer-la-psychiatrie-face-a-la-detresse-des-jeunes-2483396.html"
+   },
+   {
+    "titre": "PLFSS 2027 : une adoption nécessaire, des moyens toujours insuffisants, une campagne budgétaire et tarifaire désormais déterminante",
+    "source": "fhf",
+    "date": "2026-12-18",
+    "url": "https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-une-adoption-necessaire-des-moyens-toujours-insuffisants-une-campagne-budgetaire-et"
    }
   ],
   "FONDATION MERIEUX": [
@@ -195,10 +268,10 @@
     "url": "https://yop.l-frii.com/la-fondation-merieux-recrute-pour-ce-poste-canditatez-des-maintenant-19-mars-2026/"
    },
    {
-    "titre": "Dorothée Lintner nommée à la direction de la Fondation Mérieux",
-    "source": "lyondecideurs",
-    "date": "2025-10-22",
-    "url": "https://lyondecideurs.com/2025/10/les-decideurs/ils-bougent/dorothee-lintner-nommee-a-la-direction-de-la-fondation-merieux/"
+    "titre": "La Fondation Mérieux recrute pour ce poste (20 février 2025)",
+    "source": "yop.l-frii",
+    "date": "2025-02-20",
+    "url": "https://yop.l-frii.com/la-fondation-merieux-recrute-pour-ce-poste-20-fevrier-2025/"
    },
    {
     "titre": "Le président de la Fondation Mérieux et son épouse en visite au centre de santé mères-enfants de Amel",
@@ -213,22 +286,52 @@
     "url": "https://www.cio-online.com/actualites/lire-la-fondation-merieux-unifie-et-digitalise-ses-processus-grace-a-un-systeme-d-information-cloud-12815.html"
    },
    {
-    "titre": "La Fondation Mérieux unifie et digitalise ses processus grâce à un système d'information cloud",
-    "source": "Le Monde Informatique",
-    "date": "2021-01-14",
-    "url": "https://www.lemondeinformatique.fr/it-direction/2021-01-15-la-fondation-merieux-unifie-et-digitalise-ses-processus-grace-a-un-systeme-d-information-cloud"
+    "titre": "La fondation Mérieux veut faire barrage au Covid-19 dans les pays en voie de développement",
+    "source": "Les Echos Patrimoine",
+    "date": "2020-05-14",
+    "url": "https://www.lesechos.fr/industrie-services/services-conseils/la-fondation-merieux-veut-faire-barrage-au-covid-19-dans-les-pays-en-voie-de-developpement-1203065"
    }
   ],
   "Fed Business": [
    {
-    "titre": "Marketing digital : un marché de l’emploi saturé ou en croissance ?",
-    "source": "Emarketing",
-    "date": "2023-03-15",
-    "url": "https://www.e-marketing.fr/Thematique/management-1090/salaires-profils-2247/Breves/Marketing-digital-un-marche-de-l-emploi-sature-ou-en-379844.htm"
+    "titre": "L’inflation américaine ralentit, mais la persistance de l’inflation sous-jacente complique la politique monétaire de la Fed",
+    "source": "Business AM",
+    "date": "2026-12-23",
+    "url": "https://fr.businessam.be/linflation-americaine-ralentit-mais-la-persistance-de-linflation-sous-jacente-complique-la-politique-monetaire-de-la-fed/"
+   },
+   {
+    "titre": "An independent but unpredictable Fed",
+    "source": "Cayman Compass",
+    "date": "2026-12-23",
+    "url": "https://www.caymancompass.com/2026/12/24/an-independent-but-unpredictable-fed/"
+   },
+   {
+    "titre": "Markets decline in early trade amid rate hike fears by US Fed",
+    "source": "DT Next",
+    "date": "2026-12-23",
+    "url": "https://www.dtnext.in/news/business/markets-decline-in-early-trade-amid-rate-hike-fears-by-us-fed"
+   },
+   {
+    "titre": "Dollar Retreats on Reduced Liquidity Demand as Stocks Soar",
+    "source": "Yahoo Finance",
+    "date": "2026-12-17",
+    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-retreats-reduced-liquidity-demand-203423647.html"
+   },
+   {
+    "titre": "Dollar Falls as Stocks Surge",
+    "source": "Yahoo Finance",
+    "date": "2026-12-17",
+    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-falls-stocks-surge-153747206.html"
    }
   ],
   "Forums Talents Handicap": [],
   "GENOWAY": [
+   {
+    "titre": "Agenda genOway",
+    "source": "Zonebourse",
+    "date": "2026-12-23",
+    "url": "https://www.zonebourse.com/cours/action/GENOWAY-50015/agenda/"
+   },
    {
     "titre": "La CRO genOway accélère à l’international",
     "source": "actulabo.com",
@@ -252,47 +355,54 @@
     "source": "ActusNews",
     "date": "2026-09-23",
     "url": "https://www.actusnews.com/fr/genoway/cp/2026/09/23/genoway-annonce-un-accord-de-distribution-strategique-exclusif-avec-taconic-biosciences-pour-devenir-le-leader-des-modeles"
-   },
-   {
-    "titre": "Genoway: genOway s'allie à Taconic Biosciences pour accélérer aux Etats-Unis",
-    "source": "Trading Sat",
-    "date": "2026-09-23",
-    "url": "https://www.tradingsat.com/genoway-FR0004053510/actualites/genoway-genoway-s-allie-a-taconic-biosciences-pour-accelerer-aux-etats-unis-1170661.html"
    }
   ],
   "GLOBAL D": [
    {
-    "titre": "Signature d'un paquet global d’accords avec la Suisse: le Conseil donne son feu vert",
-    "source": "consilium.europa",
-    "date": "2026-02-24",
-    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/02/24/council-greenlights-signing-of-package-of-agreements-with-switzerland/"
+    "titre": "Finances publiques : toujours l’austérité des « efforts »",
+    "source": "Force Ouvrière",
+    "date": "2026-12-23",
+    "url": "https://www.force-ouvriere.fr/finances-publiques-toujours-l-austerite-des-efforts"
    },
    {
-    "titre": "Naxicap offre à Global D son indépendance",
-    "source": "capitalfinance.lesechos",
-    "date": "2024-11-13",
-    "url": "https://capitalfinance.lesechos.fr/deals/lbo/naxicap-offre-a-global-d-son-independance-2131351"
-   },
-   {
-    "titre": "Global D",
-    "source": "dentaire365",
-    "date": "2022-10-05",
-    "url": "https://www.dentaire365.fr/exposant/global-d/"
-   },
-   {
-    "titre": "Global D",
-    "source": "Caducee",
-    "date": "2016-10-05",
-    "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
-   },
-   {
-    "titre": "Global D – TRANSFERTS NUMERIQUES GLOBAL D",
-    "source": "dentaire365",
-    "date": "2014-11-24",
-    "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
+    "titre": "En novembre 2026, le solde global d’opinions des chefs d’entreprise a enregistré un léger recul par rapport à octobre",
+    "source": "Lequodienrdc",
+    "date": "2026-12-21",
+    "url": "https://lequotidienrdc.com/en-novembre-2026-le-solde-global-dopinions-des-chefs-dentreprise-a-enregistre-un-leger-recul-par-rapport-a-octobre/"
    }
   ],
-  "Groupe Lactalis": [],
+  "Groupe Lactalis": [
+   {
+    "titre": "Vesoul « Au litre, ça fait 1,43 centime » : la hausse du prix du lait annoncée par Lactalis jugée insuffisante",
+    "source": "L'Est Républicain",
+    "date": "2026-12-16",
+    "url": "https://www.estrepublicain.fr/economie/2026/12/16/au-litre-ca-fait-1-43-centime-la-hausse-du-prix-du-lait-annoncee-par-lactalis-jugee-insuffisante"
+   },
+   {
+    "titre": "Le Groupe Lactalis S.A. finalise l'acquisition des activités Grand Public, Ingrédients Laitiers et Restauration Hors Foyer de Fonterra Co-operative Group Limited (NZSE:FCG).",
+    "source": "Zonebourse",
+    "date": "2026-03-30",
+    "url": "https://www.zonebourse.com/actualite-bourse/le-groupe-lactalis-s-a-finalise-l-acquisition-des-activites-grand-public-ingredients-laitiers-et-r-ce7e51dfd88cf625"
+   },
+   {
+    "titre": "Le groupe Lactalis envisage une pause dans les acquisitions",
+    "source": "Les Echos Patrimoine",
+    "date": "2024-04-17",
+    "url": "https://www.lesechos.fr/industrie-services/conso-distribution/le-groupe-lactalis-envisage-une-pause-dans-les-acquisitions-2089533"
+   },
+   {
+    "titre": "Siège de Lactalis envahi : cinq choses à savoir sur le géant de l’industrie agroalimentaire",
+    "source": "La Croix",
+    "date": "2024-02-22",
+    "url": "https://www.la-croix.com/economie/siege-de-lactalis-envahi-cinq-choses-a-savoir-sur-le-geant-de-l-industrie-agroalimentaire-20240222"
+   },
+   {
+    "titre": "Jura En pleine croissance, Lactalis recrute 15 personnes chez Président",
+    "source": "Le Progrès",
+    "date": "2024-02-19",
+    "url": "https://www.leprogres.fr/economie/2024/02/20/le-groupe-lactalis-recrute-15-collaborateurs-chez-president-pour-poursuivre-sa-croissance"
+   }
+  ],
   "HACARE": [],
   "HORIBA ABX SAS": [
    {
@@ -330,12 +440,6 @@
   "INNOTHERA CORPORATE SERVICES": [],
   "L'Etincelle RH": [
    {
-    "titre": "« La transparence du refus répond à la méfiance des candidats envers l’IA »",
-    "source": "Helloworkplace",
-    "date": "2026-12-14",
-    "url": "https://www.helloworkplace.fr/transparence-refus-etienne-ageneau-interview-tendances-2027/"
-   },
-   {
     "titre": "Pour ses quinze ans, L’Étincelle RH s’implante à La Roche-sur-Yon",
     "source": "informateurjudiciaire",
     "date": "2025-06-19",
@@ -358,6 +462,12 @@
     "source": "agence-api.ouest-france",
     "date": "2021-06-23",
     "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/rh-letincelle-rh-accueille-un-haut-cadre-de-oui-care-a-son-capital-f851488f-7028-4bbb-b4e2-7fb9c21151d2"
+   },
+   {
+    "titre": "L'étincelle RH on X: \"On recherche un·e Assistant·e Commercial·e ⚠️ Job Alert Rien que pour toi #Business #PortesDuParadis #i4emploi https://t.co/89dIVTZso1\"",
+    "source": "x",
+    "date": "2020-08-31",
+    "url": "https://x.com/letincellerh/status/1300395915069607936"
    }
   ],
   "LABORATOIRES URGO HEALTHCARE": [
@@ -377,9 +487,9 @@
   "LHH RECRUITMENT SOLUTIONS": [
    {
     "titre": "LHH Recruitment Solutions Earns Highest Rating on Business Insider’s America’s Top Recruiting Firms 2027 List",
-    "source": "USA TODAY",
+    "source": "Detroit Free Press",
     "date": "2026-12-07",
-    "url": "https://www.usatoday.com/press-release/story/61786/lhh-recruitment-solutions-earns-highest-rating-on-business-insiders-americas-top-recruiting-firms-2027-list/"
+    "url": "https://www.freep.com/press-release/story/280595/lhh-recruitment-solutions-earns-highest-rating-on-business-insiders-americas-top-recruiting-firms-2027-list/"
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
@@ -394,16 +504,16 @@
     "url": "https://www.usatoday.com/press-release/story/39419/lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-u-s-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026/"
    },
    {
-    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
-    "source": "financialcontent",
-    "date": "2026-08-06",
-    "url": "https://www.financialcontent.com/article/accwirecq-2026-8-6-lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026"
-   },
-   {
     "titre": "LHH Recruitment Solutions",
     "source": "agence-api.ouest-france",
     "date": "2026-07-01",
     "url": "https://agence-api.ouest-france.fr/annuaire/societe/lhh-recruitment-solutions-247b41d0-b7de-4e3f-b3e8-587e7af549db"
+   },
+   {
+    "titre": "LHH Recruitment Solutions Named Leader in Everest’s US Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2025",
+    "source": "USA Today",
+    "date": "2025-07-31",
+    "url": "https://www.usatoday.com/press-release/story/11454/lhh-recruitment-solutions-named-leader-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2025/"
    }
   ],
   "Laboratoire Aguettant": [
@@ -414,28 +524,28 @@
     "url": "https://www.lemondedudroit.fr/deals/11660-mercure-avocats-a-conseille-le-laboratoire-aguettant.html"
    },
    {
+    "titre": "Prise en application des articles L. 5311-1, L. 5312-4-3, L. 5313-1 du code de la santé publique",
+    "source": "ansm.sante",
+    "date": "2026-02-22",
+    "url": "https://ansm.sante.fr/actualites/injonction-ndeg-2025-medchim-083-inj-du-03-02-2026-portant-sur-letablissement-de-la-societe-laboratoire-aguettant-situe-a-champagne-ardeche-au-lieu-dit-chantecaille"
+   },
+   {
     "titre": "Aucun numéro d'alerte n'a été attribué",
     "source": "ansm.sante",
     "date": "2026-01-21",
     "url": "https://ansm.sante.fr/informations-de-securite/ketoprofene-aguettant-100-mg-solution-pour-perfusion-laboratoire-aguettant"
    },
    {
+    "titre": "Le laboratoire Aguettant s'appuie sur France Relance pour doper sa production d'anesthésiants",
+    "source": "La Tribune",
+    "date": "2021-01-22",
+    "url": "https://www.latribune.fr/strategie/sante/2021-01-22/laboratoire-aguettant-un-projet-de-45-millions-pour-repondre-a-la-pandemie-873822.html"
+   },
+   {
     "titre": "Ardèche Champagne : le laboratoire Aguettant mobilisé dans le cadre du plan de relance",
     "source": "Le Dauphiné Libéré",
     "date": "2020-12-09",
     "url": "https://www.ledauphine.com/economie/2020/12/10/champagne-le-laboratoire-aguettant-mobilise-dans-le-cadre-du-plan-de-relance"
-   },
-   {
-    "titre": "Le Laboratoire Aguettant choisit une solution de supervision en SaaS",
-    "source": "CIO Online",
-    "date": "2020-07-26",
-    "url": "https://www.cio-online.com/actualites/lire-le-laboratoire-aguettant-choisit-une-solution-de-supervision-en-saas-12404.html"
-   },
-   {
-    "titre": "champagne Laboratoire Aguettant : se moderniser pour grandir encore",
-    "source": "Le Dauphiné Libéré",
-    "date": "2019-06-27",
-    "url": "https://www.ledauphine.com/ardeche/2019/06/28/laboratoire-aguettant-se-moderniser-pour-grandir-encore"
    }
   ],
   "Laboratoires Thea": [
@@ -473,6 +583,12 @@
   "Le Mercato de l'Emploi": [],
   "MANPOWER": [
    {
+    "titre": "Manpower Deutschland",
+    "source": "XING",
+    "date": "2026-12-17",
+    "url": "https://www.xing.com/pages/manpower-deutschland"
+   },
+   {
     "titre": "Aéronautique et Défense : la pénurie de compétences freinera-t-elle la montée en puissance industrielle ?",
     "source": "Aerocontact",
     "date": "2026-12-16",
@@ -493,16 +609,10 @@
   ],
   "MAYOLY": [
    {
-    "titre": "CODEINE-ERYSIMUM MAYOLY SPINDLER SANS SUCRE, sirop",
-    "source": "vidal",
-    "date": "2026-11-18",
-    "url": "https://www.vidal.fr/medicaments/codeine-erysimum-mayoly-spindler-sirop-sans-sucre-6456.html"
-   },
-   {
-    "titre": "MACROGOL 3350 MAYOLY SPINDLER 8,5 g, poudre pour solution buvable en sachet",
-    "source": "vidal",
-    "date": "2026-11-18",
-    "url": "https://www.vidal.fr/medicaments/macrogol-3350-mayoly-spindler-8-5-g-pdre-p-sol-buv-en-sachet-183822.html"
+    "titre": "La petite église enchantée",
+    "source": "La Dépêche",
+    "date": "2026-12-23",
+    "url": "https://www.ladepeche.fr/2026/12/24/la-petite-eglise-enchantee-13718194.php"
    },
    {
     "titre": "Suppositoire A La Glycerine Mayoly Spindler : posologie, effets secondaires, équivalents",
@@ -517,10 +627,16 @@
     "url": "https://www.lemonde.fr/economie/article/2026/06/23/le-laboratoire-mayoly-relocalise-en-france-la-production-de-colchicine-un-medicament-essentiel-contre-la-goutte_6708616_3234.html"
    },
    {
-    "titre": "Produire ce médicament essentiel en France lui coûtera deux fois plus cher : pourquoi Mayoly fait le pari audacieux de la relocalisation",
-    "source": "Challenges",
-    "date": "2026-06-22",
-    "url": "https://www.challenges.fr/entreprise/sante/produire-ce-medicament-essentiel-en-france-lui-coutera-deux-fois-plus-cher-pourquoi-mayoly-fait-le-pari-audacieux-de-la-relocalisation_644389"
+    "titre": "Mayoly mise sur la France",
+    "source": "pharmaceutiques",
+    "date": "2025-11-21",
+    "url": "https://pharmaceutiques.com/actualites/entreprises/mayoly-mise-sur-la-france/"
+   },
+   {
+    "titre": "L'entreprise Mayoly inaugure une nouvelle ligne de production sur son site de L'Isle-sur-la-Sorgue",
+    "source": "La Provence",
+    "date": "2025-10-29",
+    "url": "https://www.laprovence.com/article/economie/62981805332726/lentreprise-mayoly-inaugure-une-nouvelle-ligne-de-production-sur-son-site-de-lisle-sur-la-sorgue"
    }
   ],
   "MEGA BIO PHARMA": [],
@@ -611,6 +727,12 @@
   "Red Hot Talents": [],
   "SANTE PUBLIQUE FRANCE": [
    {
+    "titre": "Grippe : le pic de l'épidémie est-il passé ? Ce que dit Santé publique France",
+    "source": "Cosmopolitan via MSN",
+    "date": "2026-12-24",
+    "url": "https://www.msn.com/fr-fr/actualite/other/grippe-le-pic-de-l%C3%A9pid%C3%A9mie-est-il-pass%C3%A9-ce-que-dit-sant%C3%A9-publique-france/ar-AA2kfQHR"
+   },
+   {
     "titre": "Pic de grippe attendu pendant les vacances, appel à la vigilance des autorités... La France aborde le marathon des fêtes dans un contexte sanitaire tendu",
     "source": "CNEWS",
     "date": "2026-12-23",
@@ -618,31 +740,75 @@
    },
    {
     "titre": "Grippe, Covid, bronchiolite toujours en ascension avant les fêtes, pas plus qu'en 2025",
-    "source": "France 24",
+    "source": "Notre Temps",
     "date": "2026-12-23",
-    "url": "https://www.france24.com/fr/info-en-continu/20261223-grippe-covid-bronchiolite-toujours-en-ascension-avant-les-f%C3%AAtes-pas-plus-qu-en-2025"
+    "url": "https://www.notretemps.com/depeches/grippe-covid-bronchiolite-toujours-en-ascension-avant-les-fetes-pas-plus-qu-en-2025-145219"
    },
    {
-    "titre": "Grippe : le pic est-il imminent ? L'épidémie est \"encore en phase ascendante\" selon le directeur de Santé publique France",
-    "source": "Linternaute.com",
-    "date": "2026-12-22",
-    "url": "https://www.linternaute.com/sante/guide-de-la-sante/1353255-grippe-epidemie-ascendante/"
+    "titre": "Covid : circulation du virus région par région, tranches d'âges concernées...les derniers chiffres officiels",
+    "source": "Femme Actuelle",
+    "date": "2026-12-23",
+    "url": "https://www.femmeactuelle.fr/sante/sante-pratique/le-covid-en-nette-augmentation-voici-les-3-regions-francaises-les-plus-touchees-2213392"
    },
    {
     "titre": "Grippe, bronchiolite, Covid : prudence avant Noël, les épidémies progressent et n’ont pas atteint leur pic",
     "source": "Midi Libre",
     "date": "2026-12-22",
     "url": "https://www.midilibre.fr/2026/12/23/grippe-bronchiolite-covid-prudence-avant-noel-les-epidemies-progressent-et-nont-pas-atteint-leur-pic-13716358.php"
-   },
-   {
-    "titre": "Grippe : tout l'Hexagone est en épidémie, le pic est attendu cette semaine de Noël",
-    "source": "Linternaute.com",
-    "date": "2026-12-21",
-    "url": "https://www.linternaute.com/sante/guide-de-la-sante/1353255-grippe-epidemie-pic-noel/"
    }
   ],
-  "Talents Commerciaux": [],
-  "UCANSS": [],
+  "Talents Commerciaux": [
+   {
+    "titre": "[Les Benchmarks du Business 2026] Les solutions de recrutement de talents commerciaux",
+    "source": "Actionco",
+    "date": "2026-04-01",
+    "url": "https://www.actionco.fr/strategie-commerciale-1218/les-benchmarks-du-business-2026-les-solutions-de-recrutement-de-talents-commerciaux-43007"
+   },
+   {
+    "titre": "Emploi Technico-commercial - Elven (56)",
+    "source": "cadremploi",
+    "date": "2025-08-01",
+    "url": "https://www.cadremploi.fr/emploi/liste_offres?fct=30112&ville=elven-56"
+   },
+   {
+    "titre": "Atelier | Comment attirer les talents commerciaux ?",
+    "source": "Actionco",
+    "date": "2025-04-22",
+    "url": "https://www.actionco.fr/Thematique/rh-1217/Breves/atelier-club-action-co-comment-attirer-talents-473287.htm"
+   }
+  ],
+  "UCANSS": [
+   {
+    "titre": "« Nous savions que ça allait être un gros chantier » : les tensions persistent après l'attribution à Alan du mégacontrat de la Sécu",
+    "source": "Les Echos",
+    "date": "2026-12-18",
+    "url": "https://www.lesechos.fr/finance-marches/banque-assurances/nous-savions-que-ca-allait-etre-un-gros-chantier-les-tensions-persistent-apres-lattribution-a-alan-du-megacontrat-de-la-secu-2268768"
+   },
+   {
+    "titre": "Sécurité sociale : les agents retraités devraient avoir du temps pour le transfert de leur couverture santé, Alan et l’Ucanss seraient sur le point de trouver un accord ...",
+    "source": "L'Argus de l'assurance",
+    "date": "2026-12-17",
+    "url": "https://www.argusdelassurance.com/assurance-de-personnes/sante/complementaire-sante/securite-sociale-les-agents-retraites-auront-du-temps-pour-le-transfert-de-leur-couverture-sante-alan-et-allianz-france-ont-finalement-trouve-un-accord-avec-les-assureurs-actuels.AHQ57GMZIBF3VF5G7XMNLUTRYM.html"
+   },
+   {
+    "titre": "Contrat santé de la Sécu : la justice tranche en faveur d'Alan et Allianz",
+    "source": "Les Echos",
+    "date": "2026-12-02",
+    "url": "https://www.lesechos.fr/finance-marches/banque-assurances/contrat-sante-de-la-secu-la-justice-tranche-en-faveur-dalan-et-allianz-2265841"
+   },
+   {
+    "titre": "La Gendarmerie et les 300 organismes de Sécurité Sociale représentés par l’UCANSS s’engagent pour favoriser l’accès à l’emploi des conjoints de gendarme.",
+    "source": "gendarmerie.interieur.gouv.fr",
+    "date": "2025-06-17",
+    "url": "https://www.gendarmerie.interieur.gouv.fr/reconversion/actualites/la-gendarmerie-et-les-300-organismes-de-securite-sociale-representes-par-l-ucanss-s-engagent-pour-favoriser-l-acces-a-l-emploi-des-conjoints-de-gen"
+   },
+   {
+    "titre": "Les trois accords signés avec l’UCANSS sur les classifications des employés et Cadres : qu’en est-il ?",
+    "source": "Miroir Social",
+    "date": "2024-07-04",
+    "url": "https://www.miroirsocial.com/index.php/participatif/les-trois-accords-signes-avec-lucanss-sur-les-classifications-des-employes-et-cadres"
+   }
+  ],
   "Yalink": [
    {
     "titre": "[Communiqué] Gironde : Yalink, une plate-forme bordelaise de mise en relation entre professionnels",

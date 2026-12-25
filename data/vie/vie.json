@@ -1,12 +1,12 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 79,
-   "lues": 79,
-   "sante": 13
+   "annoncees": 77,
+   "lues": 77,
+   "sante": 12
   },
   {
    "recherche": "pharma",
@@ -16,9 +16,9 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 35,
-   "lues": 35,
-   "sante": 11
+   "annoncees": 34,
+   "lues": 34,
+   "sante": 10
   },
   {
    "recherche": "chef de produit",
@@ -28,8 +28,8 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 134,
- "nb_sante": 28,
+ "nb_offres": 131,
+ "nb_sante": 26,
  "nb_sante_marketing": 9,
  "nb_fonctions": 50,
  "offres": [
@@ -1145,22 +1145,6 @@
    "marketing": false
   },
   {
-   "id": "249784",
-   "entreprise": "CEVA SANTE ANIMALE",
-   "intitule": "VIE Buyer OPEX/Capex - North America (M/F) (H/F)",
-   "lieu": "ETATS-UNIS - LENEXA -KS-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249784",
-   "extrait": "• Reporting to the North America Purchasing Team, the VIE Buyer will support the management of indirect (OPEX/Capex) purchasing categories and contribute to sourcing projects aimed at generating value, reducing costs, and strengthening supplier partnerships across North America. • Main Responsibilit",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
    "id": "245853",
    "entreprise": "EFE INTERNATIONAL",
    "intitule": "Ingénieur logiciel IA, Member of Technical Staff (H/F)",
@@ -1315,22 +1299,6 @@
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249380",
    "extrait": "About the job As Biostatistician VIE within our Quality Control team, you will provide statistical expertise that supports the development, validation, and quality of vaccine products. You will support design studies, analyze and interpret data, and build and maintain validated statistical tools, so",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248714",
-   "entreprise": "SANOFI WINTHROP INDUSTRIE",
-   "intitule": "Bench Scientist - Mass Spectrometry (H/F)",
-   "lieu": "ALLEMAGNE - FRANKFURT AM MAIN",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248714",
-   "extrait": "About the job As Bench Scientist - Mass Spectrometry VIE within our Discovery and Translational Sciences, you will work hands-on in the laboratory with high end mass spectrometry to assess metabolic liabilities of complex modalities and thus, support research from early discovery up to First-in-Huma",
    "sante": true,
    "fonctions": [],
    "recherches": [
@@ -1898,22 +1866,6 @@
    "recherches": [
     "marketing",
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249124",
-   "entreprise": "HYDROGENE DE FRANCE",
-   "intitule": "Business developer (H/F)",
-   "lieu": "ETATS-UNIS - MIAMI -FL-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249124",
-   "extrait": "HDF Energy développe des centrales électriques à hydrogène et assemble des piles à combustible PEM de forte puissance. Pour accompagner son développement aux États-Unis, sa filiale HDF Energy Inc. recrute une ou un VIE. Contrat : VIE de 18 mois Démarrage : dès que possible...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
    ],
    "marketing": false
   },

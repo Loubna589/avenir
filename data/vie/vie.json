@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 77,
-   "lues": 77,
+   "annoncees": 76,
+   "lues": 76,
    "sante": 12
   },
   {
@@ -22,13 +22,13 @@
   },
   {
    "recherche": "chef de produit",
-   "annoncees": 28,
-   "lues": 28,
+   "annoncees": 26,
+   "lues": 26,
    "sante": 5
   }
  ],
  "incompletes": [],
- "nb_offres": 131,
+ "nb_offres": 128,
  "nb_sante": 26,
  "nb_sante_marketing": 9,
  "nb_fonctions": 50,
@@ -1484,22 +1484,6 @@
    "marketing": false
   },
   {
-   "id": "248723",
-   "entreprise": "AMCOR FLEXIBLE CAPSULES FRANCE",
-   "intitule": "Product Analyst (H/F)",
-   "lieu": "ESPAGNE - BARCELONE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248723",
-   "extrait": "MISSION OVERVIEW: The Product Analyst plays a central role in enabling Product Line performance by transforming data, market insights, and operational information into actionable recommendations. The role ensures accurate execution of product line analytics, supports pricing and portfolio positionin",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "249840",
    "entreprise": "AMUNDI ASSET MANAGEMENT",
    "intitule": "Fixed Income Investment Specialist (H/F)",
@@ -1705,38 +1689,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "232756",
-   "entreprise": "EFE INTERNATIONAL",
-   "intitule": "INGENIEUR QUALITE H/F (H/F)",
-   "lieu": "BELGIQUE - BRUXELLES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/232756",
-   "extrait": "Présentation de la société : Coengi est une société de conseil en ingénierie en pleine expansion, spécialisée dans l’accompagnement de projets techniques ambitieux et innovants. Notre mission ? Apporter des solutions sur mesure à nos clients en mettant à leur disposition l’expertise et la créativité",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "230224",
-   "entreprise": "EFE INTERNATIONAL",
-   "intitule": "ADJOINT CHEF DE FERME H/F (H/F)",
-   "lieu": "ROUMANIE - BRAILA",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/230224",
-   "extrait": "Description de la mission proposée : Présent en Roumanie depuis une dizaine d’années, l’entreprise familiale ALSAGRO produit des céréales sur 4600 hectares répartis sur plusieurs fermes et a comme objectif d’atteindre les 10000 hectares d’ici quelques années. La Roumanie n’a de cesse de se modernise",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "chef de produit"
    ],
    "marketing": false
   },

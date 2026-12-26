@@ -1,15 +1,9 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ACL Recrutement": [],
   "ANAP": [
-   {
-    "titre": "« Il ne s’agit pas de faire des économies de bout de chandelle » : Olivier Falorni défend le projet de futur hôpital de La Rochelle face aux incertitudes financières",
-    "source": "inf-info.fr",
-    "date": "2026-12-24",
-    "url": "https://inf-info.fr/il-ne-sagit-pas-de-faire-des-economies-de-bout-de-chandelle-olivier-falorni-defend-le-projet-de-futur-hopital-de-la-rochelle-face-aux-incertitudes-financieres/"
-   },
    {
     "titre": "L'Anap met en ligne une \"boîte à outils\" pour déployer de l'IA dans les établissements",
     "source": "ticsante",
@@ -33,9 +27,46 @@
     "source": "ticsante",
     "date": "2026-12-17",
     "url": "https://www.ticsante.com/story?ID=8578"
+   },
+   {
+    "titre": "Restitution du rapport de l'ANAP : un diagnostic qui appelle des actions rapides et structurelles pour l'avenir des hôpitaux de Digne-les-Bains et de Manosque",
+    "source": "paca.ars.sante",
+    "date": "2026-07-10",
+    "url": "https://www.paca.ars.sante.fr/restitution-du-rapport-de-lanap-un-diagnostic-qui-appelle-des-actions-rapides-et-structurelles-pour"
    }
   ],
-  "Achil.": [],
+  "Achil.": [
+   {
+    "titre": "Prénom Achil (garçon) : signification, origine, caractère, saint, avis",
+    "source": "journaldesfemmes",
+    "date": "2026-07-24",
+    "url": "https://www.journaldesfemmes.fr/prenoms/achil/prenom-64199"
+   },
+   {
+    "titre": "Monocoque habitable | Achil 1300 Alu",
+    "source": "voilesetvoiliers.ouest-france",
+    "date": "2024-01-15",
+    "url": "https://voilesetvoiliers.ouest-france.fr/bateau/fiche-technique/voilier-monocoque-habitable-achil-1300-alu-v66/"
+   },
+   {
+    "titre": "Accueil Economie Économie Achil peut faire la queue dans les magasins pour vous",
+    "source": "A la Une",
+    "date": "2022-09-04",
+    "url": "https://www.estrepublicain.fr/economie/2022/09/05/achil-peut-faire-la-queue-dans-les-magasins-pour-vous"
+   },
+   {
+    "titre": "L'Achil Café débranche ses guitares et ferme son rideau",
+    "source": "Ladepeche.fr",
+    "date": "2019-03-01",
+    "url": "https://www.ladepeche.fr/2019/03/01/lachil-cafe-debranche-ses-guitares-et-ferme-son-rideau,8044098.php"
+   },
+   {
+    "titre": "Prénom Achil, masculin, grec, mixte : signification",
+    "source": "Le Figaro",
+    "date": "2012-06-25",
+    "url": "https://madame.lefigaro.fr/prenoms/prenom/garcon/achil"
+   }
+  ],
   "Ajinomoto": [
    {
     "titre": "Consensus Ajinomoto Co., Inc.",
@@ -56,16 +87,16 @@
     "url": "https://br.investing.com/equities/ajinomoto-co.,-inc."
    },
    {
+    "titre": "Ajinomoto lança solução para aprimorar formulações à base de cacau",
+    "source": "gironews.com",
+    "date": "2026-11-23",
+    "url": "https://gironews.com/food-service/ajinomoto-lanca-solucao-para-aprimorar-formulacoes-a-base-de-cacau/"
+   },
+   {
     "titre": "Graphiques Ajinomoto Co., Inc.",
     "source": "Zonebourse",
     "date": "2026-09-25",
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/graphiques/"
-   },
-   {
-    "titre": "À Nesle, le japonais Ajinomoto fait des projets innovants et engagés",
-    "source": "lagazettefrance",
-    "date": "2026-09-01",
-    "url": "https://www.lagazettefrance.fr/article/a-nesle-le-japonais-ajinomoto-fait-des-projets-innovants-et-engages"
    }
   ],
   "Coactis Santé": [
@@ -102,16 +133,22 @@
   ],
   "DAYTONA": [
    {
-    "titre": "Doriane Pin chez United Autosports pour les 24 Heures de Daytona",
-    "source": "AutoHebdo",
-    "date": "2026-12-24",
-    "url": "https://www.autohebdo.fr/actualites/endurance/doriane-pin-chez-united-autosports-pour-les-24-heures-de-daytona.html"
+    "titre": "Doriane Pin disputera les 24 Heures de Daytona avec United Autosports",
+    "source": "f1news",
+    "date": "2026-12-26",
+    "url": "https://f1news.fr/doriane-pin-daytona-united-autosports-lmp2-2027"
    },
    {
     "titre": "Endurance. Doriane Pin va faire son retour aux 24 heures de Daytona au volant d’une LMP2",
     "source": "Ouest-France via MSN",
     "date": "2026-12-24",
     "url": "https://www.msn.com/fr-fr/sport/g%C3%A9n%C3%A9ral/endurance-doriane-pin-va-faire-son-retour-aux-24-heures-de-daytona-au-volant-d-une-lmp2/ar-AA2kh3nh"
+   },
+   {
+    "titre": "Doriane Pin chez United Autosports pour les 24 Heures de Daytona",
+    "source": "AutoHebdo",
+    "date": "2026-12-24",
+    "url": "https://www.autohebdo.fr/actualites/endurance/doriane-pin-chez-united-autosports-pour-les-24-heures-de-daytona.html"
    },
    {
     "titre": "Doriane Pin va disputer les 24 heures de Daytona en LMP2 avec United Autosports",
@@ -124,15 +161,16 @@
     "source": "L'Équipe via MSN",
     "date": "2026-12-24",
     "url": "https://www.msn.com/fr-fr/actualite/other/pin-va-disputer-les-24-heures-de-daytona-en-lmp2/ar-AA2kgRty"
-   },
-   {
-    "titre": "Après Daytona, Max Verstappen envisage de disputer les 24 Heures de Spa en 2027",
-    "source": "F1i Magazine",
-    "date": "2026-12-22",
-    "url": "https://f1i.autojournal.fr/infos/endurance-infos/apres-daytona-max-verstappen-envisage-de-disputer-les-24-heures-de-spa-en-2027/"
    }
   ],
-  "DIGITAL MED": [],
+  "DIGITAL MED": [
+   {
+    "titre": "Personal medical data goes digital",
+    "source": "Boston University",
+    "date": "2005-09-26",
+    "url": "https://www.bu.edu/articles/2005/personal-medical-data-goes-digital/"
+   }
+  ],
   "E consulting RH": [
    {
     "titre": "E-consulting RH",
@@ -153,25 +191,50 @@
     "url": "https://www.cadremploi.fr/editorial/actualites/actu-emploi/detail/article/entretien-avec-eric-lecamus.html"
    }
   ],
-  "ECOUTER VOIR": [],
+  "ECOUTER VOIR": [
+   {
+    "titre": "Écouter Voir a le Père Noël à l’œil",
+    "source": "CB News",
+    "date": "2026-12-21",
+    "url": "https://www.cbnews.fr/marques/ecouter-voir-pere-noel-oeil"
+   },
+   {
+    "titre": "Écouter Voir prescrit de nouvelles lunettes au Père Noël",
+    "source": "Stratégies",
+    "date": "2026-12-17",
+    "url": "https://www.strategies.fr/actualites/marques/LQ7078218C/ecouter-voir-prescrit-de-nouvelles-lunettes-au-pere-noel.html"
+   },
+   {
+    "titre": "Bien vu : dans l’Hérault, on collecte les lunettes inutilisées pour leur donner une seconde vie",
+    "source": "Actu.fr",
+    "date": "2026-12-17",
+    "url": "https://actu.fr/occitanie/montpellier_34172/bien-vu-dans-l-herault-on-collecte-les-lunettes-inutilisees-pour-leur-donner-une-seconde-vie_65162746.html"
+   },
+   {
+    "titre": "Espalion. \"Écouter Voir\" inaugure ses nouveaux espaces",
+    "source": "Centre Presse Aveyron",
+    "date": "2026-12-14",
+    "url": "https://www.centrepresseaveyron.fr/2026/12/14/ecouter-voir-inaugure-ses-nouveaux-espaces-13703249.php"
+   },
+   {
+    "titre": "ÉCOUTER VOIR RÉVEILLE NOS SENS AVEC SA NOUVELLE SAGA ORCHESTRÉE PAR HAVAS PARIS - Écouter Voir - Havas Paris - agence Publicité / communication / 360",
+    "source": "lareclame.fr",
+    "date": "2026-03-04",
+    "url": "https://lareclame.fr/havasparis/realisations/ecouter-voir-reveille-nos-sens-avec-sa-nouvelle-saga-orchestree-par-havas-paris"
+   }
+  ],
   "FHF": [
+   {
+    "titre": "Foot– Sanction : Le FICA conteste la décision de la FHF !",
+    "source": "Haiti-Tempo",
+    "date": "2026-12-25",
+    "url": "https://haititempo.com/foot-sanction-le-fica-conteste-la-decision-de-la-fhf/"
+   },
    {
     "titre": "Les hôpitaux publics livrent 50 propositions pour construire la cancérologie de demain",
     "source": "HOSPIMEDIA",
     "date": "2026-12-24",
     "url": "https://www.hospimedia.fr/actualite/articles/20261224-politique-de-sante-les-hopitaux-publics-livrent-50"
-   },
-   {
-    "titre": "Haïti : la FHF ouvre le chantier de la formation avec le lancement du séminaire pour la Licence C de la Concacaf",
-    "source": "Rezo Nòdwès",
-    "date": "2026-12-24",
-    "url": "https://rezonodwes.com/2026/12/haiti-la-fhf-ouvre-le-chantier-de-la-formation-avec-le-lancement-du-seminaire-pour-la-licence-c-de-la-concacaf/"
-   },
-   {
-    "titre": "iciHaïti - Football : Lancement officiel du programme de formation des entraîneurs",
-    "source": "iciHaiti",
-    "date": "2026-12-24",
-    "url": "https://www.icihaiti.com/article-49184-icihaiti-football-lancement-officiel-du-programme-de-formation-des-entraineurs.html"
    },
    {
     "titre": "La FHF lance un programme pour la licence C de la Concacaf",
@@ -184,20 +247,26 @@
     "source": "Journal International de Médecine",
     "date": "2026-12-20",
     "url": "https://www.jim.fr/viewarticle/plfss-2027-fhf-juge-moyens-hospitaliers-encore-insuffisants-2026a1001di7"
+   },
+   {
+    "titre": "\"Pris tôt, il y a des trajectoires qui peuvent changer\" : la psychiatrie face à la détresse des jeunes",
+    "source": "TF1 INFO",
+    "date": "2026-12-18",
+    "url": "https://www.tf1info.fr/sante/pris-tot-il-y-a-des-trajectoires-qui-peuvent-changer-la-psychiatrie-face-a-la-detresse-des-jeunes-2483396.html"
    }
   ],
   "FONDATION MERIEUX": [
-   {
-    "titre": "Candidatez pour ce nouveau poste à la Fondation Mérieux – 15 octobre 2026",
-    "source": "yop.l-frii",
-    "date": "2026-12-22",
-    "url": "https://yop.l-frii.com/candidatez-pour-ce-nouveau-poste-a-la-fondation-merieux-15-octobre-2026/"
-   },
    {
     "titre": "La Fondation Mérieux recrute pour ce poste : canditatez dès maintenant (19 mars 2026)",
     "source": "yop.l-frii",
     "date": "2026-03-19",
     "url": "https://yop.l-frii.com/la-fondation-merieux-recrute-pour-ce-poste-canditatez-des-maintenant-19-mars-2026/"
+   },
+   {
+    "titre": "LA FONDATION MERIEUX recrute pour ce poste (03 Janvier 2023)",
+    "source": "yop.l-frii",
+    "date": "2023-01-02",
+    "url": "https://yop.l-frii.com/la-fondation-merieux-recrute-pour-ce-poste-03-janvier-2023/"
    },
    {
     "titre": "Le président de la Fondation Mérieux et son épouse en visite au centre de santé mères-enfants de Amel",
@@ -212,64 +281,53 @@
     "url": "https://www.cio-online.com/actualites/lire-la-fondation-merieux-unifie-et-digitalise-ses-processus-grace-a-un-systeme-d-information-cloud-12815.html"
    },
    {
-    "titre": "La fondation Mérieux veut faire barrage au Covid-19 dans les pays en voie de développement",
-    "source": "Les Echos Patrimoine",
-    "date": "2020-05-14",
-    "url": "https://www.lesechos.fr/industrie-services/services-conseils/la-fondation-merieux-veut-faire-barrage-au-covid-19-dans-les-pays-en-voie-de-developpement-1203065"
+    "titre": "La Fondation Mérieux unifie et digitalise ses processus grâce à un système d'information cloud",
+    "source": "Le Monde Informatique",
+    "date": "2021-01-14",
+    "url": "https://www.lemondeinformatique.fr/it-direction/2021-01-15-la-fondation-merieux-unifie-et-digitalise-ses-processus-grace-a-un-systeme-d-information-cloud"
    }
   ],
-  "Fed Business": [],
+  "Fed Business": [
+   {
+    "titre": "L’inflation américaine ralentit, mais la persistance de l’inflation sous-jacente complique la politique monétaire de la Fed",
+    "source": "Business AM",
+    "date": "2026-12-23",
+    "url": "https://fr.businessam.be/linflation-americaine-ralentit-mais-la-persistance-de-linflation-sous-jacente-complique-la-politique-monetaire-de-la-fed/"
+   },
+   {
+    "titre": "An independent but unpredictable Fed",
+    "source": "Cayman Compass",
+    "date": "2026-12-23",
+    "url": "https://www.caymancompass.com/2026/12/24/an-independent-but-unpredictable-fed/"
+   },
+   {
+    "titre": "Dollar Retreats on Reduced Liquidity Demand as Stocks Soar",
+    "source": "Yahoo Finance",
+    "date": "2026-12-17",
+    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-retreats-reduced-liquidity-demand-203423647.html"
+   },
+   {
+    "titre": "Dollar Falls as Stocks Surge",
+    "source": "Yahoo Finance",
+    "date": "2026-12-17",
+    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-falls-stocks-surge-153747206.html"
+   }
+  ],
   "Forums Talents Handicap": [],
   "GLOBAL D": [
    {
-    "titre": "Signature d'un paquet global d’accords avec la Suisse: le Conseil donne son feu vert",
-    "source": "consilium.europa",
-    "date": "2026-02-24",
-    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/02/24/council-greenlights-signing-of-package-of-agreements-with-switzerland/"
-   },
-   {
-    "titre": "Naxicap offre à Global D son indépendance",
-    "source": "capitalfinance.lesechos",
-    "date": "2024-11-13",
-    "url": "https://capitalfinance.lesechos.fr/deals/lbo/naxicap-offre-a-global-d-son-independance-2131351"
-   },
-   {
-    "titre": "Global D",
-    "source": "dentaire365",
-    "date": "2022-10-05",
-    "url": "https://www.dentaire365.fr/exposant/global-d/"
-   },
-   {
-    "titre": "Global D",
-    "source": "Caducee",
-    "date": "2016-10-05",
-    "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
-   },
-   {
-    "titre": "Global D – TRANSFERTS NUMERIQUES GLOBAL D",
-    "source": "dentaire365",
-    "date": "2014-11-24",
-    "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
+    "titre": "En novembre 2026, le solde global d’opinions des chefs d’entreprise a enregistré un léger recul par rapport à octobre",
+    "source": "Lequodienrdc",
+    "date": "2026-12-21",
+    "url": "https://lequotidienrdc.com/en-novembre-2026-le-solde-global-dopinions-des-chefs-dentreprise-a-enregistre-un-leger-recul-par-rapport-a-octobre/"
    }
   ],
   "Groupe Lactalis": [
-   {
-    "titre": "Vesoul « Au litre, ça fait 1,43 centime » : la hausse du prix du lait annoncée par Lactalis jugée insuffisante",
-    "source": "L'Est Républicain",
-    "date": "2026-12-16",
-    "url": "https://www.estrepublicain.fr/economie/2026/12/16/au-litre-ca-fait-1-43-centime-la-hausse-du-prix-du-lait-annoncee-par-lactalis-jugee-insuffisante"
-   },
    {
     "titre": "Le Groupe Lactalis S.A. finalise l'acquisition des activités Grand Public, Ingrédients Laitiers et Restauration Hors Foyer de Fonterra Co-operative Group Limited (NZSE:FCG).",
     "source": "Zonebourse",
     "date": "2026-03-30",
     "url": "https://www.zonebourse.com/actualite-bourse/le-groupe-lactalis-s-a-finalise-l-acquisition-des-activites-grand-public-ingredients-laitiers-et-r-ce7e51dfd88cf625"
-   },
-   {
-    "titre": "Le Groupe Lactalis S.A. a acquis Dairy Partners Americas Brasil Ltda. auprès de Fonterra Co-operative Group Limited (NZSE:FCG) et de Nestlé S.A. (SWX:NESN).",
-    "source": "Zonebourse",
-    "date": "2023-10-31",
-    "url": "https://www.zonebourse.com/cours/action/FONTERRA-CO-OPERATIVE-GRO-20702460/actualite/Le-Groupe-Lactalis-S-A-a-acquis-Dairy-Partners-Americas-Brasil-Ltda-aupres-de-Fonterra-Co-operati-45232619/"
    },
    {
     "titre": "Doubs Vercel : une fromagerie du groupe Lactalis écope d’une amende de 100 000 €",
@@ -282,6 +340,18 @@
     "source": "Le Journal du Dimanche",
     "date": "2023-02-16",
     "url": "https://www.lejdd.fr/societe/lait-infantile-contamine-le-groupe-lactalis-mis-en-examen-132711"
+   },
+   {
+    "titre": "France: Le groupe Lactalis mis en examen dans l'affaire du lait infantile contaminé",
+    "source": "Boursorama",
+    "date": "2023-02-16",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/france-le-groupe-lactalis-mis-en-examen-dans-l-affaire-du-lait-infantile-contamine-cac51b7d931b5e0080c20657da699df3"
+   },
+   {
+    "titre": "Lait infantile contaminé : le groupe Lactalis convoqué par la justice ce jeudi",
+    "source": "Sud Ouest",
+    "date": "2023-02-15",
+    "url": "https://www.sudouest.fr/justice/lait-infantile-contamine-le-groupe-lactalis-convoque-par-la-justice-ce-jeudi-14073719.php"
    }
   ],
   "HACARE": [],
@@ -317,15 +387,40 @@
     "url": "https://www.biospace.com/b-horiba-abx-b-introduces-laboratory-automation-systems"
    }
   ],
-  "IN SITU TRAINING": [],
+  "IN SITU TRAINING": [
+   {
+    "titre": "Bio-inspired backpropagation-free training for optical neural networks",
+    "source": "EurekAlert!",
+    "date": "2026-09-18",
+    "url": "https://www.eurekalert.org/news-releases/1144668"
+   },
+   {
+    "titre": "A new method for training optical neural networks based on Pavlov’s experiment",
+    "source": "EurekAlert!",
+    "date": "2026-03-14",
+    "url": "https://www.eurekalert.org/news-releases/1120018"
+   },
+   {
+    "titre": "Tsinghua University makes breakthrough in photonic computing",
+    "source": "ECNS",
+    "date": "2024-08-09",
+    "url": "https://www.ecns.cn/news/sci-tech/2024-08-09/detail-iheeyrtw7464348.shtml"
+   },
+   {
+    "titre": "Tsinghua University makes breakthrough in photonic computing, showing path to more energy-efficient AI model training",
+    "source": "Global Times",
+    "date": "2024-08-08",
+    "url": "https://www.globaltimes.cn/page/202408/1317695.shtml"
+   },
+   {
+    "titre": "In Situ Backpropagation Strategy That Progressively Updates Neural Network Layers Directly in HW (TU Eindhoven)",
+    "source": "Semiconductor Engineering",
+    "date": "2024-07-16",
+    "url": "https://semiengineering.com/in-situ-backpropagation-strategy-that-progressively-updates-neural-network-layers-directly-in-hw-tu-eindhoven/"
+   }
+  ],
   "INNOTHERA CORPORATE SERVICES": [],
   "L'Etincelle RH": [
-   {
-    "titre": "« La transparence du refus répond à la méfiance des candidats envers l’IA »",
-    "source": "Helloworkplace",
-    "date": "2026-12-14",
-    "url": "https://www.helloworkplace.fr/transparence-refus-etienne-ageneau-interview-tendances-2027/"
-   },
    {
     "titre": "Pour ses quinze ans, L’Étincelle RH s’implante à La Roche-sur-Yon",
     "source": "informateurjudiciaire",
@@ -349,14 +444,40 @@
     "source": "agence-api.ouest-france",
     "date": "2021-06-23",
     "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/loire-atlantique/rh-letincelle-rh-accueille-un-haut-cadre-de-oui-care-a-son-capital-f851488f-7028-4bbb-b4e2-7fb9c21151d2"
+   },
+   {
+    "titre": "L'étincelle RH on X: \"On recherche un·e Assistant·e Commercial·e ⚠️ Job Alert Rien que pour toi #Business #PortesDuParadis #i4emploi https://t.co/89dIVTZso1\"",
+    "source": "x",
+    "date": "2020-08-31",
+    "url": "https://x.com/letincellerh/status/1300395915069607936"
+   }
+  ],
+  "LABORATOIRE PAUL HARTMANN": [
+   {
+    "titre": "Intérêt d’un set de pansement post-op avec ôte-agrafes",
+    "source": "infirmiers.com",
+    "date": "2019-06-19",
+    "url": "https://www.infirmiers.com/profession-ide/interet-dun-set-de-pansement-post-op-avec-ote-agrafes"
+   },
+   {
+    "titre": "JOURNÉE des INFIRMIER(E)S : La meilleure des formations est au chevet du patient",
+    "source": "Santé log",
+    "date": "2017-06-15",
+    "url": "https://www.santelog.com/actualites/journee-des-infirmieres-la-meilleure-des-formations-est-au-chevet-du-patient"
+   },
+   {
+    "titre": "La cicatrisation des plaies : un symposium pour en parler",
+    "source": "infirmiers.com",
+    "date": "2017-01-12",
+    "url": "https://www.infirmiers.com/profession-ide/la-cicatrisation-des-plaies-un-symposium-pour-en-parler"
    }
   ],
   "LHH RECRUITMENT SOLUTIONS": [
    {
-    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
-    "source": "Yahoo Finance",
-    "date": "2026-08-06",
-    "url": "https://finance.yahoo.com/small-business/articles/lhh-recruitment-solutions-named-leader-170700427.html"
+    "titre": "LHH Recruitment Solutions Earns Highest Rating on Business Insider’s America’s Top Recruiting Firms 2027 List",
+    "source": "AZ Central",
+    "date": "2026-12-07",
+    "url": "https://www.azcentral.com/press-release/story/160118/lhh-recruitment-solutions-earns-highest-rating-on-business-insiders-americas-top-recruiting-firms-2027-list/"
    },
    {
     "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest’s U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
@@ -371,16 +492,16 @@
     "url": "https://www.financialcontent.com/article/accwirecq-2026-8-6-lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026"
    },
    {
-    "titre": "LHH Recruitment Solutions",
-    "source": "agence-api.ouest-france",
-    "date": "2026-07-01",
-    "url": "https://agence-api.ouest-france.fr/annuaire/societe/lhh-recruitment-solutions-247b41d0-b7de-4e3f-b3e8-587e7af549db"
+    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
+    "source": "markets.financialcontent",
+    "date": "2026-08-06",
+    "url": "https://markets.financialcontent.com/wss/article/accwirecq-2026-8-6-lhh-recruitment-solutions-named-leader-and-star-performer-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026"
    },
    {
-    "titre": "LHH Recruitment Solutions Named Leader in Everest’s US Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2025",
-    "source": "USA Today",
-    "date": "2025-07-31",
-    "url": "https://www.usatoday.com/press-release/story/11454/lhh-recruitment-solutions-named-leader-in-everests-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2025/"
+    "titre": "LHH Recruitment Solutions Named Leader and Star Performer in Everest's U.S. Contingent Talent and Strategic Solutions PEAK Matrix Assessment 2026",
+    "source": "Big News Network.com",
+    "date": "2026-08-06",
+    "url": "https://www.bignewsnetwork.com/news/279225236/lhh-recruitment-solutions-named-leader-and-star-performer-in-everest-us-contingent-talent-and-strategic-solutions-peak-matrix-assessment-2026"
    }
   ],
   "Laboratoire Aguettant": [
@@ -476,6 +597,12 @@
     "url": "https://www.ladepeche.fr/2026/12/24/la-petite-eglise-enchantee-13718194.php"
    },
    {
+    "titre": "Suppositoire A La Glycerine Mayoly Spindler : posologie, effets secondaires, équivalents",
+    "source": "sante.journaldesfemmes",
+    "date": "2026-09-15",
+    "url": "https://sante.journaldesfemmes.fr/medicaments/suppositoire-a-la-glycerine-mayoly-spindler/medicament-9109"
+   },
+   {
     "titre": "Le laboratoire Mayoly relocalise en France la production de colchicine, un médicament essentiel contre la goutte",
     "source": "Le Monde.fr",
     "date": "2026-06-23",
@@ -492,27 +619,27 @@
     "source": "La Provence",
     "date": "2025-10-29",
     "url": "https://www.laprovence.com/article/economie/62981805332726/lentreprise-mayoly-inaugure-une-nouvelle-ligne-de-production-sur-son-site-de-lisle-sur-la-sorgue"
-   },
-   {
-    "titre": "À L’Isle-sur-la-Sorgue, Mayoly associe innovation industrielle et croissance",
-    "source": "mesinfos",
-    "date": "2025-10-16",
-    "url": "https://mesinfos.fr/84800-lisle-sur-la-sorgue/a-l-isle-sur-la-sorgue-mayoly-associe-innovation-industrielle-et-croissance-231852.html"
    }
   ],
   "MEGA BIO PHARMA": [],
   "Michael Page": [
    {
+    "titre": "Résultats du tournoi ALF League : Khamzat Chimaev bat Michael Page (vidéo)",
+    "source": "Zamin.uz",
+    "date": "2026-12-26",
+    "url": "https://zamin.uz/fr/sport/230867-resultats-du-tournoi-alf-league-khamzat-chimaev-bat-michael-page-video.html"
+   },
+   {
+    "titre": "Khamzat Chimaev s’impose face à Michael Page en grappling, tous les résultats de l’ALF League",
+    "source": "ActuMMA",
+    "date": "2026-12-25",
+    "url": "https://www.actumma.com/khamzat-chimaev-simpose-face-a-michael-page-en-grappling-tous-les-resultats-de-lalf-league/196168/"
+   },
+   {
     "titre": "Khamzat Chimaev et Michael Page s’affronteront à Tbilissi",
     "source": "Zamin.uz",
     "date": "2026-12-08",
     "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
-   },
-   {
-    "titre": "Michael Page plc maintient ses prévisions de bénéfices pour l’exercice 2026",
-    "source": "Zonebourse",
-    "date": "2026-10-13",
-    "url": "https://www.zonebourse.com/actualite-bourse/michael-page-plc-maintient-ses-previsions-de-benefices-pour-la-exercice-2026-ce785ddddc8ef12d"
    },
    {
     "titre": "UFC Paris : Michael Page neutralise Nursulton Ruziboev et décroche une décision unanime étriquée",
@@ -521,16 +648,10 @@
     "url": "https://www.ufc-fr.com/ufc-paris-michael-page-neutralise-nursulton-ruziboev-et-decroche-une-decision-unanime-etriquee-14454.html"
    },
    {
-    "titre": "PARIS : Frédéric BENAY : « Nous avons fait le choix de la simplicité et de la cohérence »",
-    "source": "presseagence",
-    "date": "2026-08-14",
-    "url": "https://presseagence.fr/paris-frederic-benay-nous-avons-fait-le-choix-de-la-simplicite-et-de-la-coherence/"
-   },
-   {
-    "titre": "PageGroup devient Michael Page et regroupe toutes ses expertises sous une marque unique",
-    "source": "business-times",
-    "date": "2026-08-11",
-    "url": "https://business-times.fr/pagegroup-devient-michael-page-et-regroupe-toutes-ses-expertises-sous-une-marque-unique/"
+    "titre": "La carte de l’UFC Londres est officielle : duel d’invaincus, retour de Michael Page et d’un Français",
+    "source": "actumma",
+    "date": "2026-02-03",
+    "url": "https://www.actumma.com/la-carte-de-l-ufc-londres-est-officielle-avec-un-duel-dinvaincus-en-main-event-et-le-retour-dun-francais/172338/"
    }
   ],
   "NOVO NORDISK PRODUCTION SAS": [
@@ -588,16 +709,16 @@
   "Red Hot Talents": [],
   "SANTE PUBLIQUE FRANCE": [
    {
-    "titre": "Grippe en Île-de-France : alors que le pic épidémique approche, un signal inquiétant du côté des décès",
-    "source": "Actu.fr",
-    "date": "2026-12-24",
-    "url": "https://actu.fr/societe/grippe-en-ile-de-france-alors-que-le-pic-epidemique-approche-un-signal-inquietant-du-cote-des-deces_65220665.html"
-   },
-   {
     "titre": "Grippe : le pic de l'épidémie est-il passé ? Ce que dit Santé publique France",
     "source": "Cosmopolitan via MSN",
     "date": "2026-12-24",
     "url": "https://www.msn.com/fr-fr/actualite/other/grippe-le-pic-de-l%C3%A9pid%C3%A9mie-est-il-pass%C3%A9-ce-que-dit-sant%C3%A9-publique-france/ar-AA2kfQHR"
+   },
+   {
+    "titre": "Grippe en Île-de-France : alors que le pic épidémique approche, un signal inquiétant du côté des décès",
+    "source": "Actu.fr",
+    "date": "2026-12-24",
+    "url": "https://actu.fr/societe/grippe-en-ile-de-france-alors-que-le-pic-epidemique-approche-un-signal-inquietant-du-cote-des-deces_65220665.html"
    },
    {
     "titre": "Grippe : le pic est-il vraiment passé ? Ce que Santé publique France vous recommande pour rester protégé",
@@ -618,7 +739,6 @@
     "url": "https://www.notretemps.com/depeches/grippe-covid-bronchiolite-toujours-en-ascension-avant-les-fetes-pas-plus-qu-en-2025-145219"
    }
   ],
-  "Talents Commerciaux": [],
   "UCANSS": [
    {
     "titre": "Sécurité sociale : les agents retraités devraient avoir du temps pour le transfert de leur couverture santé, Alan et l’Ucanss seraient sur le point de trouver un accord ...",
@@ -645,10 +765,10 @@
     "url": "https://www.mind.eu.com/fintech/article/alan-et-allianz-remportent-un-contrat-a-3-milliards-deuros-aupres-de-lucanss/"
    },
    {
-    "titre": "Sécurité sociale : l’Etat écarte les partenaires sociaux pour l’attribution du marché de la couverture santé des agents, Alan a engagé plusieurs contentieux",
-    "source": "l'Argus de l'assurance",
-    "date": "2026-10-20",
-    "url": "https://www.argusdelassurance.com/assurance-de-personnes/sante/direction-de-la-securite-sociale-dss/securite-sociale-letat-ecarte-les-partenaires-sociaux-pour-lattribution-du-marche-de-la-couverture-sante-des-agents-alan-a-engage-plusieurs-contentieux.EMJPKI3LLFH7VPSTAMGYBA5V3M.html"
+    "titre": "Lutte contre les violences sexistes et sexuelles : à l’UCANSS, la CFTC signe un accord d’entreprise pour protéger les travailleurs",
+    "source": "cftc",
+    "date": "2026-07-23",
+    "url": "https://www.cftc.fr/actualites/lutte-contre-les-violences-sexistes-et-sexuelles-a-lucanss-la-cftc-signe-un-accord-dentreprise-pour-proteger-les-travailleurs"
    }
   ],
   "Yalink": [

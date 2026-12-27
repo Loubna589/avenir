@@ -1,23 +1,23 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 76,
-   "lues": 76,
+   "annoncees": 73,
+   "lues": 73,
    "sante": 12
   },
   {
    "recherche": "pharma",
-   "annoncees": 8,
-   "lues": 8,
+   "annoncees": 7,
+   "lues": 7,
    "sante": 5
   },
   {
    "recherche": "santé",
-   "annoncees": 34,
-   "lues": 34,
+   "annoncees": 32,
+   "lues": 32,
    "sante": 10
   },
   {
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 128,
+ "nb_offres": 122,
  "nb_sante": 26,
  "nb_sante_marketing": 9,
- "nb_fonctions": 50,
+ "nb_fonctions": 47,
  "offres": [
   {
    "id": "247270",
@@ -418,27 +418,6 @@
    "marketing": true
   },
   {
-   "id": "247605",
-   "entreprise": "CARREFOUR MANAGEMENT",
-   "intitule": "Chargé(e) de mission E-Commerce & Quick Commerce (H/F)",
-   "lieu": "ARGENTINE - BUENOS AIRES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247605",
-   "extrait": "V.I.E Chargé.e de mission E-Commerce & Quick Commerce (F/H) - Argentine 📍Date : Mars 2027 🌎Ville/Pays : Buenos Aires, Argentine ⏱️Durée : 12 mois renouvelables (24 mois au total) Participer à l’aventure d’un groupe en pleine transformation, ça te tente ? Créateur de l’hypermarché, deuxième...",
-   "sante": false,
-   "fonctions": [
-    "digital"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-10-28",
-   "expire": "2026-11-27",
-   "debut": "2027-02-01",
-   "marketing": true
-  },
-  {
    "id": "249304",
    "entreprise": "CIE ENGRENAGES REDUCTEURS MESSIAN DURAND",
    "intitule": "Ingénieur Commercial (H/F)",
@@ -478,27 +457,6 @@
    "publiee": "2026-12-09",
    "expire": "2027-01-08",
    "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
-   "id": "248757",
-   "entreprise": "CNH INDUSTRIAL FRANCE",
-   "intitule": "Operational Marketing Specialist (H/F)",
-   "lieu": "ITALIE - TURIN",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248757",
-   "extrait": "The VIE – Operational Marketing Specialist “Parts & Service” MEA – Turkey – Caucasus – Central Asia will drive measurable Parts & Service business growth by taking operational marketing responsibility for assigned markets and dealer relationships, while supporting the Regional Parts Marketing Manage",
-   "sante": false,
-   "fonctions": [
-    "marketing"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-26",
-   "expire": "2026-12-26",
-   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -920,27 +878,6 @@
    "publiee": "2026-12-18",
    "expire": "2027-01-17",
    "debut": "2027-04-01",
-   "marketing": true
-  },
-  {
-   "id": "248785",
-   "entreprise": "OPTIMETRIKS",
-   "intitule": "Sales Lead - FieldPro Detect (H/F)",
-   "lieu": "VIET NAM - HO CHI MINH",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248785",
-   "extrait": "As Sales Lead of the FieldPro Detect business unit, you will drive new revenue for our AI products: FieldPro Detect (image recognition for retail audits: on-shelf availability, share of shelf, out-of-stock, planogram and POSM compliance) and the new AI products we bring to market. You...",
-   "sante": false,
-   "fonctions": [
-    "commercial"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-26",
-   "expire": "2026-12-26",
-   "debut": "2027-02-01",
    "marketing": true
   },
   {
@@ -1741,22 +1678,6 @@
    "marketing": false
   },
   {
-   "id": "248693",
-   "entreprise": "EXTIA INGENIERIE",
-   "intitule": "Ingénieur HVAC H/F (H/F)",
-   "lieu": "BELGIQUE - BRUXELLES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248693",
-   "extrait": "D'abord QUI ? - Ingénieux, votre imagination débordante vient à bout de chaque problématique - Team player, vous êtes convaincu que “seul, on va plus vite, ensemble, on va plus loin” - Passionné, vous vous réveillez chaque matin avec l’envie d’en savoir plus Ensuite QUOI...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
-   ],
-   "marketing": false
-  },
-  {
    "id": "249560",
    "entreprise": "FAURECIA CLARION ELECTRONICS EUROPE",
    "intitule": "Planificateur de matériaux (H/F)",
@@ -1898,38 +1819,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "250054",
-   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
-   "intitule": "Chargé/e de mission coopération technique (société civile) (H/F)",
-   "lieu": "LAOS - VIENTIANE",
-   "type": "VIA",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/250054",
-   "extrait": "Sous la responsabilité de l’attaché de coopération, le/la chargé/e de mission coopération technique en charge de la société civile exercera les missions suivantes : 1/ Veiller à la finalisation du premier appel à projets, dans le cadre du programme Fonds Equipe France (FEF) OSC 2026,...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "250053",
-   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
-   "intitule": "Chargé/e de mission coopération technique (santé) (H/F)",
-   "lieu": "LAOS - VIENTIANE",
-   "type": "VIA",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/250053",
-   "extrait": "Sous l’autorité hiérarchique directe de l’Attaché de Coopération et sous la direction de la Conseillère de coopération et d’Action Culturelle (COCAC), le/la VIA exercera les missions suivantes : a/ Contribuer à promouvoir l’expertise scientifique française et valoriser la coopération en santé - Conc",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },

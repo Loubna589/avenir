@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
@@ -16,8 +16,8 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 32,
-   "lues": 32,
+   "annoncees": 34,
+   "lues": 34,
    "sante": 10
   },
   {
@@ -28,7 +28,7 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 122,
+ "nb_offres": 124,
  "nb_sante": 26,
  "nb_sante_marketing": 9,
  "nb_fonctions": 47,
@@ -1819,6 +1819,38 @@
    "fonctions": [],
    "recherches": [
     "marketing"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "250054",
+   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
+   "intitule": "Chargé/e de mission coopération technique (société civile) (H/F)",
+   "lieu": "LAOS - VIENTIANE",
+   "type": "VIA",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/250054",
+   "extrait": "Sous la responsabilité de l’attaché de coopération, le/la chargé/e de mission coopération technique en charge de la société civile exercera les missions suivantes : 1/ Veiller à la finalisation du premier appel à projets, dans le cadre du programme Fonds Equipe France (FEF) OSC 2026,...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "250053",
+   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
+   "intitule": "Chargé/e de mission coopération technique (santé) (H/F)",
+   "lieu": "LAOS - VIENTIANE",
+   "type": "VIA",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/250053",
+   "extrait": "Sous l’autorité hiérarchique directe de l’Attaché de Coopération et sous la direction de la Conseillère de coopération et d’Action Culturelle (COCAC), le/la VIA exercera les missions suivantes : a/ Contribuer à promouvoir l’expertise scientifique française et valoriser la coopération en santé - Conc",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "santé"
    ],
    "marketing": false
   },

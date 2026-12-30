@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
@@ -16,8 +16,8 @@
   },
   {
    "recherche": "santé",
-   "annoncees": 34,
-   "lues": 34,
+   "annoncees": 32,
+   "lues": 32,
    "sante": 10
   },
   {
@@ -28,7 +28,7 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 124,
+ "nb_offres": 122,
  "nb_sante": 26,
  "nb_sante_marketing": 9,
  "nb_fonctions": 47,
@@ -286,29 +286,6 @@
    "publiee": "2026-12-10",
    "expire": "2027-01-09",
    "debut": "2027-05-01",
-   "marketing": true
-  },
-  {
-   "id": "249794",
-   "entreprise": "AKUR8",
-   "intitule": "Event and Content Marketing (H/F)",
-   "lieu": "CANADA - MONTREAL -QC",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249794",
-   "extrait": "Akur8 is looking for an Event and Content Marketing for the U.S. and Canada. You'll join our Marketing team and help plan and run the conferences and events where we meet insurers and actuaries across the region. You'll also help create the content that brings...",
-   "sante": false,
-   "fonctions": [
-    "marketing",
-    "digital",
-    "événementiel"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-12-17",
-   "expire": "2027-01-16",
-   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -691,6 +668,28 @@
    "marketing": true
   },
   {
+   "id": "250026",
+   "entreprise": "KUMULUS",
+   "intitule": "Chargé·e de Marketing & Contenu (H/F)",
+   "lieu": "TUNISIE - TUNIS",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/250026",
+   "extrait": "The role We are looking for a hands-on Marketing Manager to orchestrate all marketing activities and turn the company’s strategy into consistent execution. Reporting directly to the CEO, the Marketing Manager will own the day-to-day marketing agenda across content, website, social media, product mar",
+   "sante": false,
+   "fonctions": [
+    "marketing",
+    "digital"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-30",
+   "expire": "2027-01-29",
+   "debut": "2027-03-01",
+   "marketing": true
+  },
+  {
    "id": "247013",
    "entreprise": "KYKA GROUP",
    "intitule": "Growth Manager (H/F)",
@@ -1049,22 +1048,6 @@
    "marketing": false
   },
   {
-   "id": "249313",
-   "entreprise": "BIOCODEX",
-   "intitule": "Financial Business Partner - All Genders (H/F)",
-   "lieu": "ETATS-UNIS - BEDMINSTER -NJ-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249313",
-   "extrait": "Act with purpose. Innovate with care. At Biocodex, we believe we can be global without being impersonal, demanding without being rigid, and innovative without losing sight of care. As a human-sized pharmaceutical company, we operate with high standards, a strong team mindset, and a clear...",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "249283",
    "entreprise": "BOIRON FRERES",
    "intitule": "V.I.E. UK Foodservice Market Development Assistant H/F (H/F)",
@@ -1176,6 +1159,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "250154",
+   "entreprise": "MOON SURGICAL",
+   "intitule": "Clinical account manager (H/F)",
+   "lieu": "ALLEMAGNE - FRANCFORT",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/250154",
+   "extrait": "Job Summary : The Clinical Account Manager (CAM) is responsible to develop the use of Maestro systems by increasing the number of surgeries performed with the device and participating in the creation of projects aimed at expanding the installed base of Maestro systems in equipped...",
+   "sante": true,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -1353,22 +1352,6 @@
    "fonctions": [],
    "recherches": [
     "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249252",
-   "entreprise": "AIRBUS",
-   "intitule": "2027_VIE Canada Communications Advisor - H/F (H/F)",
-   "lieu": "CANADA - FORT ERIE",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249252",
-   "extrait": "Description du poste : Le Volontariat International en Entreprise est un programme unique au monde sponsorisé par les Ministères français de l’Europe et des Affaires Etrangères, du Ministère de l’Economie et des Finances et du Ministère de la Transition écologique et de la Cohésion des...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
    ],
    "marketing": false
   },
@@ -1562,6 +1545,22 @@
    "fonctions": [],
    "recherches": [
     "santé"
+   ],
+   "marketing": false
+  },
+  {
+   "id": "250150",
+   "entreprise": "CAR DATA",
+   "intitule": "Juriste droit des Affaires & contrats commerciaux - RGPD (h/f)",
+   "lieu": "ESPAGNE - BARCELONE",
+   "type": "VIE",
+   "duree": "12 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/250150",
+   "extrait": "Juriste Droit des affaires & Contrats – RGPD (V.I.E) Département : Juridique Lieu : Barcelone (Passeig de Gràcia) Contrat : V.I.E – Volontariat International en Entreprise, 12 mois renouvelable 12 mois Début : 01/02/2027 Qui sommes-nous ? Dataventure Group aide les annonceurs à exploiter leur...",
+   "sante": false,
+   "fonctions": [],
+   "recherches": [
+    "marketing"
    ],
    "marketing": false
   },
@@ -1819,38 +1818,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "250054",
-   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
-   "intitule": "Chargé/e de mission coopération technique (société civile) (H/F)",
-   "lieu": "LAOS - VIENTIANE",
-   "type": "VIA",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/250054",
-   "extrait": "Sous la responsabilité de l’attaché de coopération, le/la chargé/e de mission coopération technique en charge de la société civile exercera les missions suivantes : 1/ Veiller à la finalisation du premier appel à projets, dans le cadre du programme Fonds Equipe France (FEF) OSC 2026,...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "250053",
-   "entreprise": "MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES",
-   "intitule": "Chargé/e de mission coopération technique (santé) (H/F)",
-   "lieu": "LAOS - VIENTIANE",
-   "type": "VIA",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/250053",
-   "extrait": "Sous l’autorité hiérarchique directe de l’Attaché de Coopération et sous la direction de la Conseillère de coopération et d’Action Culturelle (COCAC), le/la VIA exercera les missions suivantes : a/ Contribuer à promouvoir l’expertise scientifique française et valoriser la coopération en santé - Conc",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },

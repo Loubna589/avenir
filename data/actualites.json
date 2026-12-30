@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ACL Recrutement": [],
@@ -71,7 +71,7 @@
    {
     "titre": "Cours Ajinomoto Co., Inc.",
     "source": "Zonebourse",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/"
    },
    {
@@ -87,16 +87,16 @@
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/graphiques/"
    },
    {
-    "titre": "À Nesle, le japonais Ajinomoto fait des projets innovants et engagés",
-    "source": "lagazettefrance",
-    "date": "2026-09-01",
-    "url": "https://www.lagazettefrance.fr/article/a-nesle-le-japonais-ajinomoto-fait-des-projets-innovants-et-engages"
-   },
-   {
     "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
     "source": "agfeed.com.br",
     "date": "2025-11-12",
     "url": "https://agfeed.com.br/negocios/na-receita-da-ajinomoto-plano-e-repetir-melhor-ano-da-historia-nos-fertilizantes/"
+   },
+   {
+    "titre": "Ajinomoto aposta na ciência dos aminoácidos para promover bem-estar",
+    "source": "exame",
+    "date": "2025-04-23",
+    "url": "https://exame.com/negocios/ajinomoto-aposta-na-ciencia-dos-aminoacidos-para-promover-bem-estar/"
    }
   ],
   "Biotech Dental": [
@@ -129,6 +129,38 @@
     "source": "Le Journal des Entreprises",
     "date": "2023-03-03",
     "url": "https://www.lejournaldesentreprises.com/breve/biotech-dental-inaugure-la-green-innovation-station-2056287"
+   }
+  ],
+  "Cegedim": [
+   {
+    "titre": "Cegedim Santé va tester un outil d'aide à la lecture des analyses médicales auprès de vingt médecins",
+    "source": "Idéal Investisseur",
+    "date": "2026-12-18",
+    "url": "https://www.ideal-investisseur.fr/actions-b/cegedim-sante-va-tester-un-outil-daide-a-la-lecture-des-analyses-medicales-aupres-de-vingt-medecins/32025.html"
+   },
+   {
+    "titre": "Après le CHU de Bordeaux, les pirates frappent un géant français de la santé",
+    "source": "LEBIGDATA.FR",
+    "date": "2026-12-14",
+    "url": "https://www.lebigdata.fr/apres-le-chu-de-bordeaux-les-pirates-frappent-un-geant-francais-de-la-sante"
+   },
+   {
+    "titre": "Cegedim: Cegedim met en service son 5e datacenter en France",
+    "source": "Trading Sat",
+    "date": "2026-11-19",
+    "url": "https://www.tradingsat.com/cegedim-FR0000053506/actualites/cegedim-cegedim-met-en-service-son-5e-datacenter-en-france-1174095.html"
+   },
+   {
+    "titre": "Cegedim : Just a migré ses prestations santé vers 'Beyond by Cegedim'",
+    "source": "boursier.com",
+    "date": "2026-09-30",
+    "url": "https://www.boursier.com/actions/actualites/news/cegedim-just-a-migre-ses-prestations-sante-vers-beyond-by-cegedim-994944.html"
+   },
+   {
+    "titre": "Cegedim : résultat net de 4,2 M€ au premier semestre 2026, la rentabilité s'améliore",
+    "source": "Idéal Investisseur",
+    "date": "2026-09-25",
+    "url": "https://www.ideal-investisseur.fr/actions-b/cegedim-resultat-net-de-42-m-au-premier-semestre-2026-la-rentabilite-sameliore/25780.html"
    }
   ],
   "Coactis Santé": [
@@ -165,6 +197,18 @@
   ],
   "DAYTONA": [
    {
+    "titre": "La Rolex Daytona “Giraffe” de Lamine Yamal coûte 230 000 euros",
+    "source": "GQ France",
+    "date": "2026-12-29",
+    "url": "https://www.gqmagazine.fr/article/rolex-daytona-giraffe-lamine-yamal-coute-230-000-euros"
+   },
+   {
+    "titre": "Dakar, Monte-Carlo, Daytona : les rendez-vous à ne pas manquer en janvier 2027",
+    "source": "AutoHebdo",
+    "date": "2026-12-28",
+    "url": "https://www.autohebdo.fr/actualites/autres-courses/rallye-raid/dakar/dakar-monte-carlo-daytona-les-rendez-vous-a-ne-pas-manquer-en-janvier-2027.html"
+   },
+   {
     "titre": "DAYTONA BEACH, DESTINATION INCONTOURNABLE POUR LES PASSIONNÉS DE COURSES AUTOMOBILES",
     "source": "Le Soleil de la Floride",
     "date": "2026-12-28",
@@ -177,32 +221,33 @@
     "url": "https://f1news.fr/doriane-pin-daytona-united-autosports-lmp2-2027"
    },
    {
-    "titre": "24 heures de Daytona : Verstappen Racing prépare un coup spectaculaire avec Max pour les deux dernières heures",
-    "source": "Sports Auto Moto via MSN",
-    "date": "2026-12-26",
-    "url": "https://www.msn.com/fr-fr/sport/auto_moto/24-heures-de-daytona-verstappen-racing-pr%C3%A9pare-un-coup-spectaculaire-avec-max-pour-les-deux-derni%C3%A8res-heures/ar-AA2knoW3"
-   },
-   {
     "titre": "Endurance. Doriane Pin va faire son retour aux 24 heures de Daytona au volant d’une LMP2",
     "source": "Ouest-France via MSN",
     "date": "2026-12-24",
-    "url": "https://www.msn.com/fr-fr/actualite/other/endurance-doriane-pin-va-faire-son-retour-aux-24-heures-de-daytona-au-volant-d-une-lmp2/ar-AA2kh3nh"
-   },
-   {
-    "titre": "Doriane Pin va disputer les 24 heures de Daytona en LMP2 avec United Autosports",
-    "source": "L'Équipe",
-    "date": "2026-12-24",
-    "url": "https://www.lequipe.fr/Sport-auto/Actualites/Doriane-pin-va-disputer-les-24-heures-de-daytona-en-lmp2-avec-united-autosports/1753043"
+    "url": "https://www.msn.com/fr-fr/sport/g%C3%A9n%C3%A9ral/endurance-doriane-pin-va-faire-son-retour-aux-24-heures-de-daytona-au-volant-d-une-lmp2/ar-AA2kh3nh"
    }
   ],
-  "E consulting RH": [],
-  "FHF": [
+  "E consulting RH": [
    {
-    "titre": "Foot– Sanction : Le FICA conteste la décision de la FHF !",
-    "source": "Haiti-Tempo",
-    "date": "2026-12-25",
-    "url": "https://haititempo.com/foot-sanction-le-fica-conteste-la-decision-de-la-fhf/"
+    "titre": "E-consulting RH",
+    "source": "agence-api.ouest-france",
+    "date": "2026-07-01",
+    "url": "https://agence-api.ouest-france.fr/annuaire/societe/e-consulting-rh-3ca6cb18-e76b-43b1-9742-00af3f97dec1"
    },
+   {
+    "titre": "consulting RH ouvre une agence à Nantes",
+    "source": "agence-api.ouest-france",
+    "date": "2008-04-17",
+    "url": "https://agence-api.ouest-france.fr/pays-de-la-loire/consulting-rh-ouvre-une-agence-a-nantes-8ee20f07-89d9-42bc-8627-9756fc7531ff"
+   },
+   {
+    "titre": "Entretien avec Eric Lecamus, Fondateur, E-consulting RH",
+    "source": "cadremploi",
+    "date": "2007-04-09",
+    "url": "https://www.cadremploi.fr/editorial/actualites/actu-emploi/detail/article/entretien-avec-eric-lecamus.html"
+   }
+  ],
+  "FHF": [
    {
     "titre": "Les hôpitaux publics livrent 50 propositions pour construire la cancérologie de demain",
     "source": "HOSPIMEDIA",
@@ -210,22 +255,28 @@
     "url": "https://www.hospimedia.fr/actualite/articles/20261224-politique-de-sante-les-hopitaux-publics-livrent-50"
    },
    {
-    "titre": "Haïti : la FHF ouvre le chantier de la formation avec le lancement du séminaire pour la Licence C de la Concacaf",
-    "source": "Rezo Nòdwès",
-    "date": "2026-12-24",
-    "url": "https://rezonodwes.com/2026/12/haiti-la-fhf-ouvre-le-chantier-de-la-formation-avec-le-lancement-du-seminaire-pour-la-licence-c-de-la-concacaf/"
-   },
-   {
-    "titre": "La FHF lance un programme pour la licence C de la Concacaf",
-    "source": "Le Nouvelliste",
-    "date": "2026-12-22",
-    "url": "https://lenouvelliste.com/article/275172/la-fhf-lance-un-programme-pour-la-licence-c-de-la-concacaf"
-   },
-   {
     "titre": "PLFSS 2027 : la FHF juge les moyens hospitaliers encore insuffisants",
     "source": "Journal International de Médecine",
     "date": "2026-12-20",
     "url": "https://www.jim.fr/viewarticle/plfss-2027-fhf-juge-moyens-hospitaliers-encore-insuffisants-2026a1001di7"
+   },
+   {
+    "titre": "\"La loi grand âge n'a pas vu le jour faute de financement. Pourtant, il y a de l'argent à récupérer\" (Séverine Laboue, FHF)",
+    "source": "AEF info",
+    "date": "2026-12-15",
+    "url": "https://www.aefinfo.fr/depeche/762126-la-loi-grand-age-na-pas-vu-le-jour-faute-de-financement-pourtant-il-y-a-de-largent-a-recuperer-severine-laboue-fhf"
+   },
+   {
+    "titre": "La FHF propose une série d’outils pour découvrir les GHT",
+    "source": "Weka",
+    "date": "2026-09-21",
+    "url": "https://www.weka.fr/actualite/sante/article/la-fhf-propose-une-serie-d-outils-pour-decouvrir-les-ght-218976/"
+   },
+   {
+    "titre": "Baromètre IA à l'hôpital : “Nous lançons une base de référence agnostique et commune pour mesurer l'évolution réelle de l'IA dans les hôpitaux”",
+    "source": "acteurspublics",
+    "date": "2026-05-20",
+    "url": "https://acteurspublics.fr/webtv/emissions/santexpo-2026/barometre-ia-a-lhopital-nous-lancons-une-base-de-reference-agnostique-et-commune-pour-mesurer-levolution-reelle-de-lia-dans-les-hopitaux/"
    }
   ],
   "FONDATION MERIEUX": [
@@ -234,12 +285,6 @@
     "source": "yop.l-frii",
     "date": "2026-03-19",
     "url": "https://yop.l-frii.com/la-fondation-merieux-recrute-pour-ce-poste-canditatez-des-maintenant-19-mars-2026/"
-   },
-   {
-    "titre": "Dorothée Lintner nommée à la direction de la Fondation Mérieux",
-    "source": "lyondecideurs",
-    "date": "2025-10-22",
-    "url": "https://lyondecideurs.com/2025/10/les-decideurs/ils-bougent/dorothee-lintner-nommee-a-la-direction-de-la-fondation-merieux/"
    },
    {
     "titre": "LA FONDATION MERIEUX recrute pour ce poste (03 Janvier 2023)",
@@ -252,6 +297,12 @@
     "source": "L'Orient-Le Jour",
     "date": "2022-12-15",
     "url": "https://www.lorientlejour.com/article/1321726/le-president-de-la-fondation-merieux-et-son-epouse-en-visite-au-centre-de-sante-meres-enfants-de-amel.html"
+   },
+   {
+    "titre": "L’IRD et la Fondation Mérieux renouvellent leur accord et renforcent leur coopération",
+    "source": "destimed",
+    "date": "2021-07-09",
+    "url": "https://www.destimed.fr/L-IRD-et-la-Fondation-Merieux-renouvellent-leur-accord-et-renforcent-leur/"
    },
    {
     "titre": "Le président de la Fondation Mérieux en tournée dans les centres de Amel Association International dans la Békaa",
@@ -327,10 +378,10 @@
     "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
    },
    {
-    "titre": "Global D – TRANSFERTS NUMERIQUES GLOBAL D",
+    "titre": "GLOBAL D - Retour sur leur symposium ADF 2015",
     "source": "dentaire365",
-    "date": "2014-11-24",
-    "url": "https://www.dentaire365.fr/actualites/global-d-stand-3l07-transferts-numeriques-global-d/"
+    "date": "2015-12-09",
+    "url": "https://www.dentaire365.fr/actualites/global-d-retour-sur-leur-symposium-adf-2015/"
    }
   ],
   "Groupe Lactalis": [
@@ -353,31 +404,31 @@
     "url": "https://www.zonebourse.com/cours/action/FONTERRA-CO-OPERATIVE-GRO-20702460/actualite/Le-Groupe-Lactalis-S-A-a-acquis-Dairy-Partners-Americas-Brasil-Ltda-aupres-de-Fonterra-Co-operati-45232619/"
    },
    {
-    "titre": "Lait infantile contaminé : le groupe Lactalis mis en examen",
-    "source": "Le Journal du Dimanche",
-    "date": "2023-02-16",
-    "url": "https://www.lejdd.fr/societe/lait-infantile-contamine-le-groupe-lactalis-mis-en-examen-132711"
+    "titre": "Doubs Vercel : une fromagerie du groupe Lactalis écope d’une amende de 100 000 €",
+    "source": "A la Une",
+    "date": "2023-06-01",
+    "url": "https://www.estrepublicain.fr/environnement/2023/06/01/vercel-une-fromagerie-du-groupe-lactalis-ecope-d-une-amende-de-100-000"
    },
    {
-    "titre": "France: Le groupe Lactalis mis en examen dans l'affaire du lait infantile contaminé",
-    "source": "Boursorama",
+    "titre": "Lait infantile contaminé: Le groupe Lactalis mis en examen pour tromperie aggravée et blessures involontaires",
+    "source": "Jeanmarcmorandini.com",
     "date": "2023-02-16",
-    "url": "https://www.boursorama.com/actualite-economique/actualites/france-le-groupe-lactalis-mis-en-examen-dans-l-affaire-du-lait-infantile-contamine-cac51b7d931b5e0080c20657da699df3"
+    "url": "https://www.jeanmarcmorandini.com/article-527430-lait-infantile-contamine-le-groupe-lactalis-mis-en-examen-pour-tromperie-aggravee-et-blessures-involontaires.html"
    }
   ],
   "HACARE": [],
   "HORIBA ABX SAS": [
    {
+    "titre": "Horiba ABX SAS",
+    "source": "Nature",
+    "date": "2025-07-31",
+    "url": "https://www.nature.com/nature-index/institution-outputs/france/horiba-abx-sas/5614a88c140ba05b7f8b456c"
+   },
+   {
     "titre": "Information destinée aux laboratoires d'analyses de biologie médicale",
     "source": "ansm.sante",
     "date": "2024-04-08",
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
-   },
-   {
-    "titre": "Horiba ABX SAS",
-    "source": "Nature",
-    "date": "2024-03-31",
-    "url": "https://www.nature.com/nature-index/institution-outputs/France/Horiba%20ABX%20SAS/5614a88c140ba05b7f8b456c"
    },
    {
     "titre": "Horiba ABX Pentra 60C+ User manual",
@@ -386,16 +437,16 @@
     "url": "https://archive.org/details/manual_Horiba_ABX_Pentra_60C_User_manual"
    },
    {
+    "titre": "Horiba ABX Micros 60 User Manual",
+    "source": "archive",
+    "date": "2020-05-18",
+    "url": "https://archive.org/details/manual_Horiba_ABX_Micros_60_User_Manual"
+   },
+   {
     "titre": "Hématologie - Automate Yumizen H2500 - Horiba ABX SAS - Information de sécurité",
     "source": "ansm.sante",
     "date": "2018-07-22",
     "url": "https://ansm.sante.fr/informations-de-securite/hematologie-automate-yumizen-h2500-horiba-abx-sas"
-   },
-   {
-    "titre": "HORIBA ABX Introduces Laboratory Automation Systems",
-    "source": "BioSpace",
-    "date": "2008-10-30",
-    "url": "https://www.biospace.com/b-horiba-abx-b-introduces-laboratory-automation-systems"
    }
   ],
   "IN SITU TRAINING": [],
@@ -414,12 +465,6 @@
     "url": "https://www.lejournaldesentreprises.com/breve/le-cabinet-de-recrutement-nantais-letincelle-rh-simplante-la-roche-sur-yon-pour-ses-15-ans-2121790"
    },
    {
-    "titre": "L'étincelle RH on X: \"Hola @medicoop_63 Merci pour le follow Joie sur toi. Pour toute la semaine. Minimum. Le mois, l'année même \"",
-    "source": "x",
-    "date": "2021-07-27",
-    "url": "https://x.com/letincellerh/status/1420038983816470528"
-   },
-   {
     "titre": "RH. L’Étincelle RH accueille un haut-cadre de Oui Care à son capital",
     "source": "agence-api.ouest-france",
     "date": "2021-06-23",
@@ -430,6 +475,12 @@
     "source": "x",
     "date": "2020-08-31",
     "url": "https://x.com/letincellerh/status/1300395915069607936"
+   },
+   {
+    "titre": "Services. L'étincelle RH a progressé de 22% en 2017",
+    "source": "agence-api.ouest-france",
+    "date": "2018-02-02",
+    "url": "https://agence-api.ouest-france.fr/services/services-l-etincelle-rh-a-progresse-de-22-pourcent-en-2017-102d0af5-9767-42af-b803-2129c53c5a7d"
    }
   ],
   "LABORATOIRE PAUL HARTMANN": [
@@ -466,19 +517,13 @@
     "url": "https://ansm.sante.fr/informations-de-securite/glucose-5-proamp-solution-injectable-laboratoire-aguettant"
    },
    {
-    "titre": "Le Laboratoire Aguettant choisit une solution de supervision en SaaS",
-    "source": "CIO Online",
-    "date": "2020-07-26",
-    "url": "https://www.cio-online.com/actualites/lire-le-laboratoire-aguettant-choisit-une-solution-de-supervision-en-saas-12404.html"
+    "titre": "Le laboratoire Aguettant s'appuie sur France Relance pour doper sa production d'anesthésiants",
+    "source": "La Tribune",
+    "date": "2021-01-22",
+    "url": "https://www.latribune.fr/strategie/sante/2021-01-22/laboratoire-aguettant-un-projet-de-45-millions-pour-repondre-a-la-pandemie-873822.html"
    }
   ],
   "Laboratoires Thea": [
-   {
-    "titre": "Laboratoires Théa x ASM Clermont Auvergne",
-    "source": "asm-rugby.com",
-    "date": "2026-03-02",
-    "url": "https://www.asm-rugby.com/actus/2026-09-18-15-15-59-laboratoires-thea-x-asm-clermont-auvergne"
-   },
    {
     "titre": "Les Laboratoires Théa musclent leur gestion des achats",
     "source": "Décisions Achats",
@@ -502,6 +547,12 @@
     "source": "Le Monde du Droit",
     "date": "2024-01-08",
     "url": "https://www.lemondedudroit.fr/deals/90713-dentons-conseille-laboratoires-thea-acquisition-actifs-ophtalmologiques-sepofarsen-ultevursen-aupres-biotech-proqr-therapeutics.html"
+   },
+   {
+    "titre": "Les Laboratoires Théa S.A.S. ont acquis les actifs ophtalmologiques Sepofarsen et Ultevursen de ProQR Therapeutics N.V. (NasdaqCM:PRQR).",
+    "source": "Zonebourse",
+    "date": "2023-12-06",
+    "url": "https://www.zonebourse.com/cours/action/PROQR-THERAPEUTICS-N-V-17916812/actualite/Les-Laboratoires-Thea-S-A-S-ont-acquis-les-actifs-ophtalmologiques-Sepofarsen-et-Ultevursen-de-Pro-45533810/"
    }
   ],
   "Le Mercato de l'Emploi": [],
@@ -511,6 +562,12 @@
     "source": "Aerocontact",
     "date": "2026-12-16",
     "url": "https://www.aerocontact.com/actualite-aeronautique-spatiale/100798-aeronautique-et-defense-la-penurie-de-competences-freinera-t-elle-la-montee-en-puissance-industrielle"
+   },
+   {
+    "titre": "« On veut passer de fournisseur à partenaire » : comment Manpower repense l'intérim à l'ère de l'IA",
+    "source": "Les Echos Patrimoine",
+    "date": "2026-11-09",
+    "url": "https://www.lesechos.fr/industrie-services/services-conseils/on-veut-passer-de-fournisseur-a-partenaire-comment-manpower-repense-linterim-a-lere-de-lia-2261741"
    }
   ],
   "MAYOLY": [
@@ -545,6 +602,38 @@
     "url": "https://mesinfos.fr/84800-lisle-sur-la-sorgue/a-l-isle-sur-la-sorgue-mayoly-associe-innovation-industrielle-et-croissance-231852.html"
    }
   ],
+  "MICHAEL PAGE": [
+   {
+    "titre": "Résultats du tournoi ALF League : Khamzat Chimaev bat Michael Page (vidéo)",
+    "source": "Zamin.uz",
+    "date": "2026-12-26",
+    "url": "https://zamin.uz/fr/sport/230867-resultats-du-tournoi-alf-league-khamzat-chimaev-bat-michael-page-video.html"
+   },
+   {
+    "titre": "Khamzat Chimaev s’impose face à Michael Page en grappling, tous les résultats de l’ALF League",
+    "source": "ActuMMA",
+    "date": "2026-12-26",
+    "url": "https://www.actumma.com/khamzat-chimaev-simpose-face-a-michael-page-en-grappling-tous-les-resultats-de-lalf-league/196168/"
+   },
+   {
+    "titre": "Khamzat Chimaev et Michael Page s’affronteront à Tbilissi",
+    "source": "Zamin.uz",
+    "date": "2026-12-08",
+    "url": "https://zamin.uz/fr/sport/229243-khamzat-chimaev-et-michael-page-saffronteront-a-tbilissi.html"
+   },
+   {
+    "titre": "La carte de l’UFC Londres est officielle : duel d’invaincus, retour de Michael Page et d’un Français",
+    "source": "actumma",
+    "date": "2026-02-03",
+    "url": "https://www.actumma.com/la-carte-de-l-ufc-londres-est-officielle-avec-un-duel-dinvaincus-en-main-event-et-le-retour-dun-francais/172338/"
+   },
+   {
+    "titre": "Fabrice lacombe",
+    "source": "Le Figaro",
+    "date": "2022-06-22",
+    "url": "https://www.lefigaro.fr/tag/fabrice-lacombe"
+   }
+  ],
   "Michael Page": [
    {
     "titre": "Résultats du tournoi ALF League : Khamzat Chimaev bat Michael Page (vidéo)",
@@ -577,14 +666,39 @@
     "url": "https://www.lefigaro.fr/tag/fabrice-lacombe"
    }
   ],
-  "NOVO NORDISK PRODUCTION SAS": [],
-  "Randstad professional": [
+  "NOVO NORDISK PRODUCTION SAS": [
    {
-    "titre": "FORMATION INSPECTEUR QUALITE QLS 2027 (H/F)",
-    "source": "Aérocontact",
-    "date": "2026-12-14",
-    "url": "https://www.aerocontact.com/emploi-aeronautique/formation-inspecteur-qualite-qls-2027-hf~1220336.html"
+    "titre": "Féminisation des métiers de l’industrie : Novo Nordisk Production montre l’exemple !",
+    "source": "Letudiant.fr",
+    "date": "2026-06-10",
+    "url": "https://www.letudiant.fr/orientation/feminisation-des-metiers-de-l-industrie-novo-nordisk-production-montre-l-exemple.html"
    },
+   {
+    "titre": "NOVO NORDISK PRODUCTION SAS",
+    "source": "petitesaffiches",
+    "date": "2023-07-05",
+    "url": "https://www.petitesaffiches.fr/vie-des-societes/annonces-legales/novo-nordisk-production-sas-1017832206.html"
+   },
+   {
+    "titre": "Novo Nordisk Production SAS",
+    "source": "emploi-environnement",
+    "date": "2021-03-11",
+    "url": "https://www.emploi-environnement.com/recrutement/novo-nordisk-production-sas/9369/"
+   },
+   {
+    "titre": "Novo Nordisk Production",
+    "source": "emploi-environnement",
+    "date": "2021-03-07",
+    "url": "https://www.emploi-environnement.com/recrutement/novo-nordisk-production/16246/"
+   },
+   {
+    "titre": "Chartres : Deux remises de chèques de la part de Novo Nordisk Production",
+    "source": "l'Echo Républicain",
+    "date": "2016-12-10",
+    "url": "https://www.lechorepublicain.fr/chartres-28000/actualites/chartres-deux-remises-de-cheques-de-la-part-de-novo-nordisk-production_12204466/"
+   }
+  ],
+  "Randstad professional": [
    {
     "titre": "Expectra devient Randstad Professional : une nouvelle étape dans le recrutement spécialisé",
     "source": "Aérocontact",
@@ -619,16 +733,16 @@
     "url": "https://www.vosgesmatin.fr/sante/2026/12/27/apres-son-accouchement-une-mere-de-rambervillers-raconte-sa-depression-post-partum-je-n-ai-plus-plaisir-a-grand-chose"
    },
    {
-    "titre": "Foie gras, viande, poisson… Combien de jours peut-on conserver les restes de Noël ?",
-    "source": "Top Santé via MSN",
-    "date": "2026-12-26",
-    "url": "https://www.msn.com/fr-be/actualite/other/foie-gras-viande-poisson-combien-de-jours-peut-on-conserver-les-restes-de-no%C3%ABl/ar-AA2knCsc"
-   },
-   {
     "titre": "Une huître fraîche peut donner la gastro, car le virus en cause ne dépend pas de la fraîcheur du coquillage",
     "source": "JeChange",
     "date": "2026-12-26",
     "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/gastro-huitres-reveillon-virus-pas-fraicheur-46-pourcent-intoxications-collectives-decembre-2023"
+   },
+   {
+    "titre": "Foie gras, viande, poisson… Combien de jours peut-on conserver les restes de Noël ?",
+    "source": "Top Santé via MSN",
+    "date": "2026-12-26",
+    "url": "https://www.msn.com/fr-be/actualite/other/foie-gras-viande-poisson-combien-de-jours-peut-on-conserver-les-restes-de-no%C3%ABl/ar-AA2knCsc"
    },
    {
     "titre": "Grippe : le pic de l'épidémie est-il passé ? Ce que dit Santé publique France",

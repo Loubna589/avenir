@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "Bing Actualités, flux RSS public (un par entreprise)",
  "entreprises": {
   "ACL Recrutement": [],
@@ -87,24 +87,24 @@
     "url": "https://www.zonebourse.com/cours/action/AJINOMOTO-CO-INC-6491152/graphiques/"
    },
    {
+    "titre": "À Nesle, le japonais Ajinomoto fait des projets innovants et engagés",
+    "source": "lagazettefrance",
+    "date": "2026-09-01",
+    "url": "https://www.lagazettefrance.fr/article/a-nesle-le-japonais-ajinomoto-fait-des-projets-innovants-et-engages"
+   },
+   {
     "titre": "Na receita da Ajinomoto, plano é repetir “melhor ano da história” nos fertilizantes",
     "source": "agfeed.com.br",
     "date": "2025-11-12",
     "url": "https://agfeed.com.br/negocios/na-receita-da-ajinomoto-plano-e-repetir-melhor-ano-da-historia-nos-fertilizantes/"
-   },
-   {
-    "titre": "Ajinomoto aposta na ciência dos aminoácidos para promover bem-estar",
-    "source": "exame",
-    "date": "2025-04-23",
-    "url": "https://exame.com/negocios/ajinomoto-aposta-na-ciencia-dos-aminoacidos-para-promover-bem-estar/"
    }
   ],
   "Biotech Dental": [
    {
-    "titre": "Présidentielle 2027 : le dirigeant de Biotech Dental, Philippe Véran, prend ses distances avec Teddy Riner",
-    "source": "dentaire365",
-    "date": "2026-12-17",
-    "url": "https://www.dentaire365.fr/actualites/presidentielle-2027-le-dirigeant-de-biotech-dental-philippe-veran-prend-ses-distances-avec-teddy-riner/"
+    "titre": "Orthodontie : Biotech Dental investit deux millions d'euros pour développer sa production en France",
+    "source": "La Tribune",
+    "date": "2025-02-21",
+    "url": "https://www.latribune.fr/entreprises-finance/industrie/orthodontie-biotech-dental-investit-deux-millions-d-euros-pour-developper-sa-production-en-france-1018726.html"
    },
    {
     "titre": "Biotech Dental regroupe en France des productions américaines et asiatiques d’aligneurs dentaires",
@@ -133,6 +133,12 @@
   ],
   "Cegedim": [
    {
+    "titre": "Synlab : des données de santé et numéros de Sécu de patients volés",
+    "source": "iPhonote",
+    "date": "2026-12-30",
+    "url": "https://www.iphonote.com/actu/392095/synlab-fuite-donnees-sante-patients"
+   },
+   {
     "titre": "Cegedim Santé va tester un outil d'aide à la lecture des analyses médicales auprès de vingt médecins",
     "source": "Idéal Investisseur",
     "date": "2026-12-18",
@@ -143,12 +149,6 @@
     "source": "LEBIGDATA.FR",
     "date": "2026-12-14",
     "url": "https://www.lebigdata.fr/apres-le-chu-de-bordeaux-les-pirates-frappent-un-geant-francais-de-la-sante"
-   },
-   {
-    "titre": "Cegedim: Cegedim met en service son 5e datacenter en France",
-    "source": "Trading Sat",
-    "date": "2026-11-19",
-    "url": "https://www.tradingsat.com/cegedim-FR0000053506/actualites/cegedim-cegedim-met-en-service-son-5e-datacenter-en-france-1174095.html"
    },
    {
     "titre": "Cegedim : Just a migré ses prestations santé vers 'Beyond by Cegedim'",
@@ -197,6 +197,12 @@
   ],
   "DAYTONA": [
    {
+    "titre": "Endurance : Porsche Penske s'offre un renfort de choix pour défendre son titre à Daytona",
+    "source": "Sports Auto Moto via MSN",
+    "date": "2026-12-30",
+    "url": "https://www.msn.com/fr-fr/actualite/other/endurance-porsche-penske-soffre-un-renfort-de-choix-pour-d%C3%A9fendre-son-titre-%C3%A0-daytona/ar-AA2kDrlp"
+   },
+   {
     "titre": "La Rolex Daytona “Giraffe” de Lamine Yamal coûte 230 000 euros",
     "source": "GQ France",
     "date": "2026-12-29",
@@ -219,12 +225,6 @@
     "source": "f1news",
     "date": "2026-12-26",
     "url": "https://f1news.fr/doriane-pin-daytona-united-autosports-lmp2-2027"
-   },
-   {
-    "titre": "Endurance. Doriane Pin va faire son retour aux 24 heures de Daytona au volant d’une LMP2",
-    "source": "Ouest-France via MSN",
-    "date": "2026-12-24",
-    "url": "https://www.msn.com/fr-fr/sport/g%C3%A9n%C3%A9ral/endurance-doriane-pin-va-faire-son-retour-aux-24-heures-de-daytona-au-volant-d-une-lmp2/ar-AA2kh3nh"
    }
   ],
   "E consulting RH": [
@@ -267,59 +267,26 @@
     "url": "https://www.aefinfo.fr/depeche/762126-la-loi-grand-age-na-pas-vu-le-jour-faute-de-financement-pourtant-il-y-a-de-largent-a-recuperer-severine-laboue-fhf"
    },
    {
-    "titre": "La FHF propose une série d’outils pour découvrir les GHT",
-    "source": "Weka",
-    "date": "2026-09-21",
-    "url": "https://www.weka.fr/actualite/sante/article/la-fhf-propose-une-serie-d-outils-pour-decouvrir-les-ght-218976/"
-   },
-   {
     "titre": "Baromètre IA à l'hôpital : “Nous lançons une base de référence agnostique et commune pour mesurer l'évolution réelle de l'IA dans les hôpitaux”",
     "source": "acteurspublics",
     "date": "2026-05-20",
     "url": "https://acteurspublics.fr/webtv/emissions/santexpo-2026/barometre-ia-a-lhopital-nous-lancons-une-base-de-reference-agnostique-et-commune-pour-mesurer-levolution-reelle-de-lia-dans-les-hopitaux/"
+   },
+   {
+    "titre": "Hôpital : face à un déficit record de 3,5 milliards, la FHF met le gouvernement devant ses responsabilités",
+    "source": "Lequotidiendumedecin.fr",
+    "date": "2025-01-20",
+    "url": "https://www.lequotidiendumedecin.fr/hopital/politique-hospitaliere/hopital-face-un-deficit-record-de-35-milliards-la-fhf-met-le-gouvernement-devant-ses-responsabilites"
    }
   ],
-  "FONDATION MERIEUX": [
-   {
-    "titre": "La Fondation Mérieux recrute pour ce poste : canditatez dès maintenant (19 mars 2026)",
-    "source": "yop.l-frii",
-    "date": "2026-03-19",
-    "url": "https://yop.l-frii.com/la-fondation-merieux-recrute-pour-ce-poste-canditatez-des-maintenant-19-mars-2026/"
-   },
-   {
-    "titre": "LA FONDATION MERIEUX recrute pour ce poste (03 Janvier 2023)",
-    "source": "yop.l-frii",
-    "date": "2023-01-02",
-    "url": "https://yop.l-frii.com/la-fondation-merieux-recrute-pour-ce-poste-03-janvier-2023/"
-   },
-   {
-    "titre": "Le président de la Fondation Mérieux et son épouse en visite au centre de santé mères-enfants de Amel",
-    "source": "L'Orient-Le Jour",
-    "date": "2022-12-15",
-    "url": "https://www.lorientlejour.com/article/1321726/le-president-de-la-fondation-merieux-et-son-epouse-en-visite-au-centre-de-sante-meres-enfants-de-amel.html"
-   },
-   {
-    "titre": "L’IRD et la Fondation Mérieux renouvellent leur accord et renforcent leur coopération",
-    "source": "destimed",
-    "date": "2021-07-09",
-    "url": "https://www.destimed.fr/L-IRD-et-la-Fondation-Merieux-renouvellent-leur-accord-et-renforcent-leur/"
-   },
-   {
-    "titre": "Le président de la Fondation Mérieux en tournée dans les centres de Amel Association International dans la Békaa",
-    "source": "L'Orient-Le Jour",
-    "date": "2021-06-15",
-    "url": "https://www.lorientlejour.com/article/1265342/le-president-de-la-fondation-merieux-en-tournee-dans-les-centres-de-amel-association-international-dans-la-bekaa.html"
-   }
-  ],
-  "Fed Business": [
-   {
-    "titre": "Marketing digital : un marché de l’emploi saturé ou en croissance ?",
-    "source": "Emarketing",
-    "date": "2023-03-15",
-    "url": "https://www.e-marketing.fr/Thematique/management-1090/salaires-profils-2247/Breves/Marketing-digital-un-marche-de-l-emploi-sature-ou-en-379844.htm"
-   }
-  ],
+  "FONDATION MERIEUX": [],
   "Fizimed": [
+   {
+    "titre": "Femtech : 9 entreprises françaises qui s'attaquent aux maux des femmes",
+    "source": "Big média",
+    "date": "2026-12-29",
+    "url": "https://bigmedia.bpifrance.fr/nos-actualites/femtech-9-entreprises-francaises-qui-sattaquent-aux-maux-des-femmes"
+   },
    {
     "titre": "Rééducation périnéale : la révolution Fizimed",
     "source": "Le Figaro",
@@ -343,92 +310,24 @@
     "source": "Fusacq",
     "date": "2025-03-27",
     "url": "https://www.fusacq.com/buzz/fizimed-collecte-4-meur-pour-la-sante-feminine-a252456_be_"
-   },
-   {
-    "titre": "Fizimed lève 4M€ auprès du Fonds Patient Autonome géré par Bpifrance, UNIQA et UI Investissement afin d’accélérer son expansion internationale",
-    "source": "presse.bpifrance",
-    "date": "2025-03-13",
-    "url": "https://presse.bpifrance.fr/fizimed-leve-4meur-aupres-du-fonds-patient-autonome-gere-par-bpifrance-uniqa-et-ui-investissement-afin-daccelerer-son-expansion-internationale"
    }
   ],
   "Forums Talents Handicap": [],
-  "GLOBAL D": [
-   {
-    "titre": "Signature d'un paquet global d’accords avec la Suisse: le Conseil donne son feu vert",
-    "source": "consilium.europa",
-    "date": "2026-02-24",
-    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/02/24/council-greenlights-signing-of-package-of-agreements-with-switzerland/"
-   },
-   {
-    "titre": "Naxicap offre à Global D son indépendance",
-    "source": "capitalfinance.lesechos",
-    "date": "2024-11-13",
-    "url": "https://capitalfinance.lesechos.fr/deals/lbo/naxicap-offre-a-global-d-son-independance-2131351"
-   },
-   {
-    "titre": "Global D",
-    "source": "dentaire365",
-    "date": "2022-10-05",
-    "url": "https://www.dentaire365.fr/exposant/global-d/"
-   },
-   {
-    "titre": "Global D",
-    "source": "Caducee",
-    "date": "2016-06-09",
-    "url": "https://www.caducee.net/annuaire/f/3962/global-d.html"
-   },
-   {
-    "titre": "GLOBAL D - Retour sur leur symposium ADF 2015",
-    "source": "dentaire365",
-    "date": "2015-12-09",
-    "url": "https://www.dentaire365.fr/actualites/global-d-retour-sur-leur-symposium-adf-2015/"
-   }
-  ],
-  "Groupe Lactalis": [
-   {
-    "titre": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
-    "source": "France Info",
-    "date": "2026-12-04",
-    "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html"
-   },
-   {
-    "titre": "Le Groupe Lactalis S.A. finalise l'acquisition des activités Grand Public, Ingrédients Laitiers et Restauration Hors Foyer de Fonterra Co-operative Group Limited (NZSE:FCG).",
-    "source": "Zonebourse",
-    "date": "2026-03-30",
-    "url": "https://www.zonebourse.com/actualite-bourse/le-groupe-lactalis-s-a-finalise-l-acquisition-des-activites-grand-public-ingredients-laitiers-et-r-ce7e51dfd88cf625"
-   },
-   {
-    "titre": "Le Groupe Lactalis S.A. a acquis Dairy Partners Americas Brasil Ltda. auprès de Fonterra Co-operative Group Limited (NZSE:FCG) et de Nestlé S.A. (SWX:NESN).",
-    "source": "Zonebourse",
-    "date": "2023-10-31",
-    "url": "https://www.zonebourse.com/cours/action/FONTERRA-CO-OPERATIVE-GRO-20702460/actualite/Le-Groupe-Lactalis-S-A-a-acquis-Dairy-Partners-Americas-Brasil-Ltda-aupres-de-Fonterra-Co-operati-45232619/"
-   },
-   {
-    "titre": "Doubs Vercel : une fromagerie du groupe Lactalis écope d’une amende de 100 000 €",
-    "source": "A la Une",
-    "date": "2023-06-01",
-    "url": "https://www.estrepublicain.fr/environnement/2023/06/01/vercel-une-fromagerie-du-groupe-lactalis-ecope-d-une-amende-de-100-000"
-   },
-   {
-    "titre": "Lait infantile contaminé: Le groupe Lactalis mis en examen pour tromperie aggravée et blessures involontaires",
-    "source": "Jeanmarcmorandini.com",
-    "date": "2023-02-16",
-    "url": "https://www.jeanmarcmorandini.com/article-527430-lait-infantile-contamine-le-groupe-lactalis-mis-en-examen-pour-tromperie-aggravee-et-blessures-involontaires.html"
-   }
-  ],
+  "GLOBAL D": [],
+  "Groupe Lactalis": [],
   "HACARE": [],
   "HORIBA ABX SAS": [
-   {
-    "titre": "Horiba ABX SAS",
-    "source": "Nature",
-    "date": "2025-07-31",
-    "url": "https://www.nature.com/nature-index/institution-outputs/france/horiba-abx-sas/5614a88c140ba05b7f8b456c"
-   },
    {
     "titre": "Information destinée aux laboratoires d'analyses de biologie médicale",
     "source": "ansm.sante",
     "date": "2024-04-08",
     "url": "https://ansm.sante.fr/informations-de-securite/biochimie-reactif-abx-pentra-urea-cp-horiba-abx"
+   },
+   {
+    "titre": "Horiba ABX SAS",
+    "source": "Nature",
+    "date": "2024-03-31",
+    "url": "https://www.nature.com/nature-index/institution-outputs/France/Horiba%20ABX%20SAS/5614a88c140ba05b7f8b456c"
    },
    {
     "titre": "Horiba ABX Pentra 60C+ User manual",
@@ -437,16 +336,16 @@
     "url": "https://archive.org/details/manual_Horiba_ABX_Pentra_60C_User_manual"
    },
    {
-    "titre": "Horiba ABX Micros 60 User Manual",
-    "source": "archive",
-    "date": "2020-05-18",
-    "url": "https://archive.org/details/manual_Horiba_ABX_Micros_60_User_Manual"
-   },
-   {
     "titre": "Hématologie - Automate Yumizen H2500 - Horiba ABX SAS - Information de sécurité",
     "source": "ansm.sante",
     "date": "2018-07-22",
     "url": "https://ansm.sante.fr/informations-de-securite/hematologie-automate-yumizen-h2500-horiba-abx-sas"
+   },
+   {
+    "titre": "HORIBA ABX Introduces Laboratory Automation Systems",
+    "source": "BioSpace",
+    "date": "2008-10-30",
+    "url": "https://www.biospace.com/b-horiba-abx-b-introduces-laboratory-automation-systems"
    }
   ],
   "IN SITU TRAINING": [],
@@ -465,6 +364,12 @@
     "url": "https://www.lejournaldesentreprises.com/breve/le-cabinet-de-recrutement-nantais-letincelle-rh-simplante-la-roche-sur-yon-pour-ses-15-ans-2121790"
    },
    {
+    "titre": "L'étincelle RH on X: \"Hola @medicoop_63 Merci pour le follow Joie sur toi. Pour toute la semaine. Minimum. Le mois, l'année même \"",
+    "source": "x",
+    "date": "2021-07-27",
+    "url": "https://x.com/letincellerh/status/1420038983816470528"
+   },
+   {
     "titre": "RH. L’Étincelle RH accueille un haut-cadre de Oui Care à son capital",
     "source": "agence-api.ouest-france",
     "date": "2021-06-23",
@@ -475,12 +380,6 @@
     "source": "x",
     "date": "2020-08-31",
     "url": "https://x.com/letincellerh/status/1300395915069607936"
-   },
-   {
-    "titre": "Services. L'étincelle RH a progressé de 22% en 2017",
-    "source": "agence-api.ouest-france",
-    "date": "2018-02-02",
-    "url": "https://agence-api.ouest-france.fr/services/services-l-etincelle-rh-a-progresse-de-22-pourcent-en-2017-102d0af5-9767-42af-b803-2129c53c5a7d"
    }
   ],
   "LABORATOIRE PAUL HARTMANN": [
@@ -517,13 +416,19 @@
     "url": "https://ansm.sante.fr/informations-de-securite/glucose-5-proamp-solution-injectable-laboratoire-aguettant"
    },
    {
-    "titre": "Le laboratoire Aguettant s'appuie sur France Relance pour doper sa production d'anesthésiants",
-    "source": "La Tribune",
-    "date": "2021-01-22",
-    "url": "https://www.latribune.fr/strategie/sante/2021-01-22/laboratoire-aguettant-un-projet-de-45-millions-pour-repondre-a-la-pandemie-873822.html"
+    "titre": "Le Laboratoire Aguettant choisit une solution de supervision en SaaS",
+    "source": "CIO Online",
+    "date": "2020-07-26",
+    "url": "https://www.cio-online.com/actualites/lire-le-laboratoire-aguettant-choisit-une-solution-de-supervision-en-saas-12404.html"
    }
   ],
   "Laboratoires Thea": [
+   {
+    "titre": "Laboratoires Théa x ASM Clermont Auvergne",
+    "source": "asm-rugby.com",
+    "date": "2026-03-02",
+    "url": "https://www.asm-rugby.com/actus/2026-09-18-15-15-59-laboratoires-thea-x-asm-clermont-auvergne"
+   },
    {
     "titre": "Les Laboratoires Théa musclent leur gestion des achats",
     "source": "Décisions Achats",
@@ -547,22 +452,10 @@
     "source": "Le Monde du Droit",
     "date": "2024-01-08",
     "url": "https://www.lemondedudroit.fr/deals/90713-dentons-conseille-laboratoires-thea-acquisition-actifs-ophtalmologiques-sepofarsen-ultevursen-aupres-biotech-proqr-therapeutics.html"
-   },
-   {
-    "titre": "Les Laboratoires Théa S.A.S. ont acquis les actifs ophtalmologiques Sepofarsen et Ultevursen de ProQR Therapeutics N.V. (NasdaqCM:PRQR).",
-    "source": "Zonebourse",
-    "date": "2023-12-06",
-    "url": "https://www.zonebourse.com/cours/action/PROQR-THERAPEUTICS-N-V-17916812/actualite/Les-Laboratoires-Thea-S-A-S-ont-acquis-les-actifs-ophtalmologiques-Sepofarsen-et-Ultevursen-de-Pro-45533810/"
    }
   ],
   "Le Mercato de l'Emploi": [],
   "MANPOWER": [
-   {
-    "titre": "Aéronautique et Défense : la pénurie de compétences freinera-t-elle la montée en puissance industrielle ?",
-    "source": "Aerocontact",
-    "date": "2026-12-16",
-    "url": "https://www.aerocontact.com/actualite-aeronautique-spatiale/100798-aeronautique-et-defense-la-penurie-de-competences-freinera-t-elle-la-montee-en-puissance-industrielle"
-   },
    {
     "titre": "« On veut passer de fournisseur à partenaire » : comment Manpower repense l'intérim à l'ère de l'IA",
     "source": "Les Echos Patrimoine",
@@ -626,12 +519,6 @@
     "source": "actumma",
     "date": "2026-02-03",
     "url": "https://www.actumma.com/la-carte-de-l-ufc-londres-est-officielle-avec-un-duel-dinvaincus-en-main-event-et-le-retour-dun-francais/172338/"
-   },
-   {
-    "titre": "Fabrice lacombe",
-    "source": "Le Figaro",
-    "date": "2022-06-22",
-    "url": "https://www.lefigaro.fr/tag/fabrice-lacombe"
    }
   ],
   "Michael Page": [
@@ -658,12 +545,6 @@
     "source": "actumma",
     "date": "2026-02-03",
     "url": "https://www.actumma.com/la-carte-de-l-ufc-londres-est-officielle-avec-un-duel-dinvaincus-en-main-event-et-le-retour-dun-francais/172338/"
-   },
-   {
-    "titre": "Fabrice lacombe",
-    "source": "Le Figaro",
-    "date": "2022-06-22",
-    "url": "https://www.lefigaro.fr/tag/fabrice-lacombe"
    }
   ],
   "NOVO NORDISK PRODUCTION SAS": [
@@ -700,6 +581,12 @@
   ],
   "Randstad professional": [
    {
+    "titre": "FORMATION INSPECTEUR QUALITE QLS 2027 (H/F)",
+    "source": "Aérocontact",
+    "date": "2026-12-14",
+    "url": "https://www.aerocontact.com/emploi-aeronautique/formation-inspecteur-qualite-qls-2027-hf~1220336.html"
+   },
+   {
     "titre": "Expectra devient Randstad Professional : une nouvelle étape dans le recrutement spécialisé",
     "source": "Aérocontact",
     "date": "2026-04-27",
@@ -721,34 +608,34 @@
   "Red Hot Talents": [],
   "SANTE PUBLIQUE FRANCE": [
    {
-    "titre": "Les Français qui aèrent le plus ont moins de polluants éternels dans le sang : l'étude Esteban l'a mesuré chez 744 adultes",
-    "source": "JeChange",
-    "date": "2026-12-28",
-    "url": "https://www.jechange.fr/energie/electricite/news/aerer-logement-moins-polluants-eternels-sang-etude-esteban-744-adultes"
+    "titre": "Grippe, Covid-19, bronchiolite : quelle est la situation en France avant le Nouvel An ?",
+    "source": "TF1 INFO",
+    "date": "2026-12-30",
+    "url": "https://www.tf1info.fr/sante/grippe-covid-19-bronchiolite-epidemies-quelle-est-la-situation-en-france-avant-le-nouvel-an-2485663.html"
    },
    {
-    "titre": "Vosges Après son accouchement, une mère raconte sa dépression post-partum : « Je n’ai plus plaisir à grand-chose »",
-    "source": "Vosges Matin",
-    "date": "2026-12-27",
-    "url": "https://www.vosgesmatin.fr/sante/2026/12/27/apres-son-accouchement-une-mere-de-rambervillers-raconte-sa-depression-post-partum-je-n-ai-plus-plaisir-a-grand-chose"
+    "titre": "Santé : l’épidémie de grippe reste à un fort niveau mais marque le pas en France et le Covid-19 recule",
+    "source": "Sud Ouest",
+    "date": "2026-12-30",
+    "url": "https://www.sudouest.fr/sante/grippe/sante-l-epidemie-de-grippe-marque-le-pas-en-france-et-le-covid-19-recule-32065204.php"
    },
    {
-    "titre": "Une huître fraîche peut donner la gastro, car le virus en cause ne dépend pas de la fraîcheur du coquillage",
-    "source": "JeChange",
-    "date": "2026-12-26",
-    "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/gastro-huitres-reveillon-virus-pas-fraicheur-46-pourcent-intoxications-collectives-decembre-2023"
+    "titre": "L’épidémie de grippe marque le pas en France, le Covid recule, mais la bronchiolite continue sa progression",
+    "source": "Le Monde",
+    "date": "2026-12-30",
+    "url": "https://www.lemonde.fr/sante/article/2026/12/30/l-epidemie-de-grippe-marque-le-pas-en-france-le-covid-recule-mais-la-bronchiolite-continue-sa-progression_6826619_1651302.html"
    },
    {
-    "titre": "Foie gras, viande, poisson… Combien de jours peut-on conserver les restes de Noël ?",
-    "source": "Top Santé via MSN",
-    "date": "2026-12-26",
-    "url": "https://www.msn.com/fr-be/actualite/other/foie-gras-viande-poisson-combien-de-jours-peut-on-conserver-les-restes-de-no%C3%ABl/ar-AA2knCsc"
+    "titre": "L’épidémie de grippe a ralenti à Noël, une reprise redoutée à la rentrée dans les hôpitaux",
+    "source": "Libération via MSN",
+    "date": "2026-12-30",
+    "url": "https://www.msn.com/fr-fr/actualite/other/l-%C3%A9pid%C3%A9mie-de-grippe-a-ralenti-%C3%A0-no%C3%ABl-une-reprise-redout%C3%A9e-%C3%A0-la-rentr%C3%A9e-dans-les-h%C3%B4pitaux/ar-AA2kCHA6"
    },
    {
-    "titre": "Grippe : le pic de l'épidémie est-il passé ? Ce que dit Santé publique France",
-    "source": "Cosmopolitan",
-    "date": "2026-12-24",
-    "url": "https://www.cosmopolitan.fr/grippe-le-pic-de-l-epidemie-est-il-passe-ce-que-dit-sante-publique-france,2171079.asp"
+    "titre": "Le pic de la grippe semble passé, mais le virus circule toujours",
+    "source": "BFMTV",
+    "date": "2026-12-30",
+    "url": "https://www.bfmtv.com/sante/le-pic-de-la-grippe-semble-passe-mais-le-virus-circule-toujours_AV-202612300413.html"
    }
   ],
   "Splayce": [

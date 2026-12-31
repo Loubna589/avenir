@@ -1,24 +1,24 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 73,
-   "lues": 73,
+   "annoncees": 74,
+   "lues": 74,
    "sante": 12
   },
   {
    "recherche": "pharma",
-   "annoncees": 7,
-   "lues": 7,
-   "sante": 5
+   "annoncees": 6,
+   "lues": 6,
+   "sante": 4
   },
   {
    "recherche": "santé",
-   "annoncees": 32,
-   "lues": 32,
-   "sante": 10
+   "annoncees": 30,
+   "lues": 30,
+   "sante": 9
   },
   {
    "recherche": "chef de produit",
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 122,
- "nb_sante": 26,
+ "nb_offres": 120,
+ "nb_sante": 24,
  "nb_sante_marketing": 9,
- "nb_fonctions": 47,
+ "nb_fonctions": 49,
  "offres": [
   {
    "id": "247270",
@@ -479,6 +479,28 @@
    "marketing": true
   },
   {
+   "id": "250222",
+   "entreprise": "ELIOTT ET MARKUS",
+   "intitule": "V.I.E – Chef de projet communication corporate & BtoB (H/F)",
+   "lieu": "MAROC - CASABLANCA",
+   "type": "VIE",
+   "duree": "24 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/250222",
+   "extrait": "Présente à Paris et à Casablanca, Eliott & Markus est une agence indépendante de conseil en communication et en marketing, spécialisée dans les services professionnels et les marchés BtoB. L’agence accompagne des cabinets d’avocats, des sociétés de conseil, des acteurs de la finance et de...",
+   "sante": false,
+   "fonctions": [
+    "marketing",
+    "gestion de projet"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-30",
+   "expire": "2027-01-29",
+   "debut": "2027-04-01",
+   "marketing": true
+  },
+  {
    "id": "248873",
    "entreprise": "ESCAL ESCARGOT D'ALSACE",
    "intitule": "Chef de Produit Junior - Marchés Germanophones (H/F)",
@@ -729,6 +751,27 @@
    "publiee": "2026-11-13",
    "expire": "2026-12-13",
    "debut": "2027-01-01",
+   "marketing": true
+  },
+  {
+   "id": "250157",
+   "entreprise": "LA MINOTERIE DE COLAGNE",
+   "intitule": "TECHNICO COMMERCIAL EXPORT (H/F)",
+   "lieu": "ESPAGNE - MADRID",
+   "type": "VIE",
+   "duree": "6 mois",
+   "url": "https://mon-vie-via.businessfrance.fr/offres/250157",
+   "extrait": "Groupe alimentaire familial français recherche un(e) VIE afin d'accompagner le développement de ses activités sur le marché européen. Intégré(e) au sein d'un partenaire commercial majeur en Espagne et rattaché (e) au Directeur commercial , vous participerez activement au développement des ventes et ",
+   "sante": false,
+   "fonctions": [
+    "commercial"
+   ],
+   "recherches": [
+    "marketing"
+   ],
+   "publiee": "2026-12-31",
+   "expire": "2027-01-30",
+   "debut": "2027-03-01",
    "marketing": true
   },
   {
@@ -1195,22 +1238,6 @@
    "marketing": false
   },
   {
-   "id": "242951",
-   "entreprise": "QUALIFY LIFE SCIENCES",
-   "intitule": "INGÉNIEUR ASSURANCE QUALITÉ (H/F)",
-   "lieu": "BELGIQUE - BRUXELLES",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/242951",
-   "extrait": "Présentation de la société : QUALIFY Life Sciences (QLS) se distingue en tant que société d'ingénierie et de conseil de premier plan. Nous offrons une expertise spécialisée aux acteurs des industries pharmaceutique, biotechnologique et des dispositifs médicaux, les accompagnant dans le développement",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "santé"
-   ],
-   "marketing": false
-  },
-  {
    "id": "248805",
    "entreprise": "SANOFI WINTHROP INDUSTRIE",
    "intitule": "Junior Circular Economy Lead (H/F)",
@@ -1283,22 +1310,6 @@
    "type": "VIE",
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249069",
-   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "248975",
-   "entreprise": "UCB PHARMA",
-   "intitule": "Ingénieur(e) Amélioration Continue – Optimisation des Rendements (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248975",
    "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
    "sante": true,
    "fonctions": [],
@@ -1822,22 +1833,6 @@
    "marketing": false
   },
   {
-   "id": "248933",
-   "entreprise": "NAOS",
-   "intitule": "Graphic Designer (H/F)",
-   "lieu": "CANADA - MONTREAL -QC",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248933",
-   "extrait": "Le Graphic Designer – AI & Social Content est le moteur visuel des marques NAOS en Amérique du Nord. Ce rôle stratégique fusionne design graphique traditionnel, création de contenu social media et maîtrise avancée de l'intelligence artificielle pour produire des visuels innovants et performants à...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "249589",
    "entreprise": "NEVERHACK",
    "intitule": "Staffing Coordinator & Business Developer (H/F)",
@@ -2189,22 +2184,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "245999",
-   "entreprise": "TWYCE",
-   "intitule": "AGENT METHODE (H/F)",
-   "lieu": "CANADA - MONTREAL -QC",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/245999",
-   "extrait": "Poste et missions: • Travailler en étroite collaboration avec les fonctions de l’ingénierie, de la production, de la logistique et de la qualité. • Investiguer les causes racines de problèmes et analyser les solutions potentielles en évaluant les coûts, les impacts et les risques d’un...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },

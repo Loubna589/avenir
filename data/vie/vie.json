@@ -1,12 +1,12 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 74,
-   "lues": 74,
-   "sante": 12
+   "annoncees": 72,
+   "lues": 72,
+   "sante": 11
   },
   {
    "recherche": "pharma",
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 120,
- "nb_sante": 24,
- "nb_sante_marketing": 9,
- "nb_fonctions": 49,
+ "nb_offres": 118,
+ "nb_sante": 23,
+ "nb_sante_marketing": 8,
+ "nb_fonctions": 48,
  "offres": [
   {
    "id": "247270",
@@ -116,27 +116,6 @@
    ],
    "publiee": "2026-12-08",
    "expire": "2027-01-07",
-   "debut": "2027-04-01",
-   "marketing": true
-  },
-  {
-   "id": "248888",
-   "entreprise": "LABORATOIRES MAYOLY SPINDLER",
-   "intitule": "APAC Export Business Analyst & Project Manager (H/F)",
-   "lieu": "THAILANDE - BANGKOK",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/248888",
-   "extrait": "The APAC Export Business Analyst & Project Manager supports the development and execution of Mayoly’s export business across APAC markets. The role combines business analytics, operational performance monitoring, and project management to support regional partnerships, improve business planning and ",
-   "sante": true,
-   "fonctions": [
-    "gestion de projet"
-   ],
-   "recherches": [
-    "marketing"
-   ],
-   "publiee": "2026-11-30",
-   "expire": "2026-12-30",
    "debut": "2027-04-01",
    "marketing": true
   },
@@ -1503,22 +1482,6 @@
    "duree": "24 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/247931",
    "extrait": "As a VIE R&D Chemist, you will : - Contribute to the development, optimization, and validation of UV-curable adhesive systems and support the continuous improvement of existing products. - Assist in designing, performing, and analyzing laboratory experiments to develop new formulations and evaluate ",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "247376",
-   "entreprise": "BUSINESS FRANCE",
-   "intitule": "VIA Chargé(e) de développement Agro – Vins & Spiritueux (H/F) à San Francisco",
-   "lieu": "ETATS-UNIS - SAN FRANCISCO -CA-",
-   "type": "VIA",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/247376",
-   "extrait": "Au sein de l’équipe Agrotech Amérique du Nord et basé à San Francisco, le chargé de développement a comme mission principale de collaborer avec les entreprises françaises du secteur VSB souhaitant trouver des débouchés pour leurs produits aux Etats Unis, et notamment dans l’Ouest des...",
    "sante": false,
    "fonctions": [],
    "recherches": [

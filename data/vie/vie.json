@@ -1,23 +1,23 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "https://mon-vie-via.businessfrance.fr/offres/recherche (page publique, lue par navigateur automatique)",
  "recherches": [
   {
    "recherche": "marketing",
-   "annoncees": 72,
-   "lues": 72,
+   "annoncees": 69,
+   "lues": 69,
    "sante": 11
   },
   {
    "recherche": "pharma",
-   "annoncees": 6,
-   "lues": 6,
-   "sante": 4
+   "annoncees": 4,
+   "lues": 4,
+   "sante": 3
   },
   {
    "recherche": "santé",
-   "annoncees": 30,
-   "lues": 30,
+   "annoncees": 27,
+   "lues": 27,
    "sante": 9
   },
   {
@@ -28,10 +28,10 @@
   }
  ],
  "incompletes": [],
- "nb_offres": 118,
- "nb_sante": 23,
+ "nb_offres": 111,
+ "nb_sante": 22,
  "nb_sante_marketing": 8,
- "nb_fonctions": 48,
+ "nb_fonctions": 47,
  "offres": [
   {
    "id": "247270",
@@ -946,27 +946,6 @@
    "marketing": true
   },
   {
-   "id": "239998",
-   "entreprise": "SCALIAN",
-   "intitule": "PROJECT MANAGEMENT OFFICER AERONAUTIQUE (H/F)",
-   "lieu": "CANADA - MONTREAL -QC",
-   "type": "VIE",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/239998",
-   "extrait": "Vous êtes PMO en Europe et vous rêvez d'une expérience au Canada ! Si votre réponse est oui et que vous avez une première expérience dans le secteur aéronautique, c'est votre jour de chance car nous sommes à la recherche de candidats dynamiques et talentueux...",
-   "sante": false,
-   "fonctions": [
-    "gestion de projet"
-   ],
-   "recherches": [
-    "santé"
-   ],
-   "publiee": "2026-11-05",
-   "expire": "2026-12-05",
-   "debut": "2027-03-01",
-   "marketing": true
-  },
-  {
    "id": "247529",
    "entreprise": "SPRING COLLECTIVE",
    "intitule": "Chef de projet Marketing CRM (H/F)",
@@ -1282,22 +1261,6 @@
    "marketing": false
   },
   {
-   "id": "249069",
-   "entreprise": "UCB PHARMA",
-   "intitule": "Raw Materials Associate Scientist (H/F)",
-   "lieu": "BELGIQUE - BRAINE L ALLEUD",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249069",
-   "extrait": "UCB cherchant à développer son pôle biopharmaceutique en Belgique a besoin de ressources humaines aux compétences spécifiques afin de gérer depuis ce pôle la production de ses produits actifs dans le traitement des maladies auto-immunes. UCB France cherche dès lors à renforcer les compétences locale",
-   "sante": true,
-   "fonctions": [],
-   "recherches": [
-    "pharma"
-   ],
-   "marketing": false
-  },
-  {
    "id": "249716",
    "entreprise": "ACALY",
    "intitule": "INGENIEUR QUALITE FOURNISSEUR (H/F)",
@@ -1326,22 +1289,6 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249047",
-   "entreprise": "AFRICA MOBILITY SOLUTIONS FRANCE",
-   "intitule": "ADJOINT(E) PIÈCES & SERVICES (H/F)",
-   "lieu": "CONGO - POINTE NOIRE",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249047",
-   "extrait": "Présentation de la société : Le groupe CFAO contribue à la croissance du continent africain, à son industrialisation et à l'émergence de la classe moyenne. Avec un chiffre d'affaires de plus de 8,4 milliards d'euros, un accès à 45 des 54 pays du continent et...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "santé"
    ],
    "marketing": false
   },
@@ -1458,22 +1405,6 @@
    "marketing": false
   },
   {
-   "id": "249021",
-   "entreprise": "BEL",
-   "intitule": "Formulation Scientist (H/F)",
-   "lieu": "ETATS-UNIS - NAMPA -ID-",
-   "type": "VIE",
-   "duree": "18 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249021",
-   "extrait": "Job Description Summary The VIE Research and Development (R&D) Food Formulation Scientist will play a critical role in creating, improving, and optimizing innovative food products that align with consumer trends, regulatory standards, and company goals. This role involves leveraging advanced scienti",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
    "id": "247931",
    "entreprise": "BOSTIK SA",
    "intitule": "R&D Chemist - UV-Curable Adhesive Technologies (H/F)",
@@ -1486,23 +1417,6 @@
    "fonctions": [],
    "recherches": [
     "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249950",
-   "entreprise": "BUSINESS FRANCE",
-   "intitule": "VIA Chargé(e) de développement Santé - Export (H/F) à Boston",
-   "lieu": "ETATS-UNIS - BOSTON -MA-",
-   "type": "VIA",
-   "duree": "24 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249950",
-   "extrait": "MISSION ET ATTRIBUTIONS DU COLLABORATEUR : (contexte, hiérarchie, secteurs concernés, tâches spécifiques) Sous l’autorité de la Chef de pôle Conseil de la filière Santé, le ou la Chargé(e) de développement accompagne les entreprises françaises tout au long de leur stratégie de développement aux État",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "pharma",
-    "santé"
    ],
    "marketing": false
   },
@@ -1579,22 +1493,6 @@
    "duree": "12 mois",
    "url": "https://mon-vie-via.businessfrance.fr/offres/249962",
    "extrait": "📢 Rejoignez notre équipe Développement Produits & Procédés ! Vous souhaitez contribuer au développement de produits innovants tout en évoluant au cœur d'un environnement industriel ? Rejoignez Saint-Gobain ISOVER à Etten-Leur, aux Pays-Bas, et participez au développement et à l'amélioration de nos s",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249050",
-   "entreprise": "D2X EXPERTISE",
-   "intitule": "Talent Acquisition Specialist (H/F)",
-   "lieu": "BELGIQUE - WATERMAEL-BOITSFORT",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249050",
-   "extrait": "What you will do We are looking for a Talent Acquisition Officer to reinforce our growing organization. Based in Brussels, you will recruit for both Belgium and Switzerland. You are part of our Talent Management department and you work in close collaboration with the Business...",
    "sante": false,
    "fonctions": [],
    "recherches": [
@@ -1968,22 +1866,6 @@
    "fonctions": [],
    "recherches": [
     "chef de produit"
-   ],
-   "marketing": false
-  },
-  {
-   "id": "249019",
-   "entreprise": "SEB DEVELOPPEMENT",
-   "intitule": "VIE - Junior Analytical Engineer (H/F)",
-   "lieu": "ALLEMAGNE - FRANKFURT AM MAIN",
-   "type": "VIE",
-   "duree": "12 mois",
-   "url": "https://mon-vie-via.businessfrance.fr/offres/249019",
-   "extrait": "Tefal, WMF, Krups, Rowenta, Moulinex, Emsa… These brands are part of the daily life of millions of consumers in more than 150 countries. With 32,000 employees and €8,3 billion sales in 2024, Groupe SEB is the leading worldwide manufacturer of small domestic appliances and cookware...",
-   "sante": false,
-   "fonctions": [],
-   "recherches": [
-    "marketing"
    ],
    "marketing": false
   },
